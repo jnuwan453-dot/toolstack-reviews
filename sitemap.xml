@@ -2,6 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/</loc><priority>1.0</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/chatgpt.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/claude.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/jasper.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/copy-ai.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/writesonic.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/grammarly.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/prowritingaid.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/surfer-seo.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/canva.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/midjourney.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/leonardo-ai.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/ideogram.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/adobe-firefly.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/elevenlabs.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/descript.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/runway.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/capcut.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/pictory.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/zapier.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/make.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/n8n.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/ifttt.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/bardeen.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/notion.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/notion-ai.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/clickup.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/hubspot-crm.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/airtable.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/calendly.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools/loom.html</loc><priority>0.7</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/best-tools.html</loc><priority>0.8</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/comparisons.html</loc><priority>0.8</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/guides/ai-writing-tools.html</loc><priority>0.7</priority></url>
@@ -23,4 +53,11 @@
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/affiliate-disclosure.html</loc><priority>0.5</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/privacy.html</loc><priority>0.4</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/terms.html</loc><priority>0.4</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/categories.html</loc><priority>0.8</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/categories/ai-video-audio-content.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/categories/business-workflow-automation.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/categories/productivity-workspace.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/categories/marketing-seo-growth.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/categories/ai-coding-web-app-builders.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/categories/reviews-comparisons.html</loc><priority>0.7</priority></url>
 </urlset>

@@ -254,3 +254,33 @@ table.data th{background:var(--surface);font-weight:700}
 @media (max-width:760px){.facts-row{grid-template-columns:1fr 1fr}.pc-grid{grid-template-columns:1fr}.alt-grid{grid-template-columns:1fr}.tool-hero-logo{width:170px;height:120px}}
 
 .tool-card .details-link{font-weight:700;font-size:.95rem}
+
+/* Breadcrumb, last-updated line and FAQ on tool detail pages */
+.breadcrumb{font-size:.86rem;color:var(--muted);margin:2px 0 6px}
+.breadcrumb a{color:var(--cyan,#0891b2);font-weight:600;text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb span{color:#2c3a4a;font-weight:600}
+.last-updated{font-size:.84rem;color:var(--muted);margin:0 0 14px}
+.faq-section{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:6px 22px 14px;margin:22px 0 8px;box-shadow:var(--shadow)}
+.faq-section h2{margin-top:16px}
+.faq-section h3{font-size:1.02rem;margin:16px 0 5px;color:#0b2239}
+.faq-section p{color:#2c3a4a;margin:0 0 8px}
+
+/* Quick-picks summary tables (comparisons & guides) — added 2026-11-29 */
+.quick-picks{width:100%;border-collapse:collapse;margin:14px 0 10px;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.quick-picks th,.quick-picks td{padding:11px 13px;text-align:left;font-size:.96rem;border-bottom:1px solid var(--border);vertical-align:top}
+.quick-picks thead th{position:sticky;top:0;background:linear-gradient(180deg,var(--navy-2),var(--navy));color:#fff;font-weight:700;letter-spacing:.02em;border-bottom:2px solid var(--cyan);z-index:2}
+.quick-picks tbody tr:nth-child(even){background:var(--surface)}
+.quick-picks tbody tr:hover{background:var(--accent-soft)}
+.quick-picks tbody tr:last-child td{border-bottom:0}
+.quick-picks td:first-child{font-weight:700;white-space:nowrap}
+.quick-picks a{font-weight:600}
+
+/* Contact form (Web3Forms) — added 2026-11-29 */
+.contact-form{display:flex;flex-direction:column;gap:8px;max-width:560px;margin:14px 0 8px}
+.contact-form label{font-weight:700;font-size:.95rem;color:var(--navy-2)}
+.contact-form input,.contact-form textarea{padding:12px 14px;border:1px solid var(--border);border-radius:10px;font-size:1rem;font-family:inherit;background:#fff;color:var(--text)}
+.contact-form input:focus,.contact-form textarea:focus{outline:3px solid rgba(34,211,238,.5);outline-offset:1px;border-color:var(--cyan)}
+.contact-form textarea{resize:vertical}
+.contact-form button{align-self:flex-start;background:var(--grad);color:#fff;border:0;padding:12px 26px;border-radius:10px;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 8px 22px rgba(37,99,235,.3)}
+.contact-form button:hover{filter:brightness(1.1)}

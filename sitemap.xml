@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/</loc><priority>1.0</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tools.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/best-tools.html</loc><priority>0.8</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/comparisons.html</loc><priority>0.8</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/tool-finder.html</loc><priority>0.8</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/cost-calculator.html</loc><priority>0.8</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/deals.html</loc><priority>0.8</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/about.html</loc><priority>0.7</priority></url>
-  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/contact.html</loc><priority>0.6</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/review-methodology.html</loc><priority>0.7</priority></url>
+  <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/contact.html</loc><priority>0.6</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/affiliate-disclosure.html</loc><priority>0.5</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/privacy.html</loc><priority>0.4</priority></url>
   <url><loc>https://jnuwan453-dot.github.io/toolstack-reviews/terms.html</loc><priority>0.4</priority></url>

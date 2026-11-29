@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tool Finder Quiz — ToolStack Reviews</title>
+<meta name="description" content="Answer four questions — the job, your team size, your budget, and whether you need automation — and get a short, honest tool shortlist.">
+<link rel="canonical" href="https://jnuwan453-dot.github.io/toolstack-reviews/tool-finder.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><img src="favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="tools.html">Tools Directory</a>
+      <a href="best-tools.html">Best Tools</a>
+      <a href="comparisons.html">Comparisons</a>
+      <a href="deals.html">Deals</a>
+      <a href="tool-finder.html">Tool Finder</a>
+      <a href="review-methodology.html">Methodology</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-hero"><div class="container">
+<h1>Which tool should you pick?</h1>
+<p>Most "which tool" advice ignores the three things that actually decide it: the job, the size of your team, and what you can spend. Answer four questions and we will narrow the directory down to one or two sensible starting points — with the reasoning shown, not hidden.</p>
+</div></div>
+<section style="padding-top:18px"><div class="container" style="max-width:820px">
+<form id="finder-form">
+  <fieldset class="quiz-q">
+    <h3>1. What job do you need the tool for?</h3>
+    <div class="quiz-opts">
+      <label><input type="radio" name="job" value="writing"> Writing and content — posts, emails, articles, marketing copy</label>
+      <label><input type="radio" name="job" value="image"> Images and design — social graphics, illustrations, product visuals</label>
+      <label><input type="radio" name="job" value="video"> Video and voice — editing, narration, short-form video</label>
+      <label><input type="radio" name="job" value="automation"> Automating repetitive tasks between my apps</label>
+      <label><input type="radio" name="job" value="organize"> Organizing work — notes, projects, and tasks</label>
+      <label><input type="radio" name="job" value="customers"> Managing customers — contacts, sales pipeline, follow-ups</label>
+    </div>
+  </fieldset>
+  <fieldset class="quiz-q">
+    <h3>2. How many people will use it?</h3>
+    <div class="quiz-opts">
+      <label><input type="radio" name="team" value="solo"> Just me</label>
+      <label><input type="radio" name="team" value="small"> A small team (2–10 people)</label>
+      <label><input type="radio" name="team" value="larger"> A larger team (11 or more)</label>
+    </div>
+  </fieldset>
+  <fieldset class="quiz-q">
+    <h3>3. What is your budget?</h3>
+    <div class="quiz-opts">
+      <label><input type="radio" name="budget" value="free"> Free only, for now</label>
+      <label><input type="radio" name="budget" value="small"> A small monthly budget, if it clearly saves time</label>
+      <label><input type="radio" name="budget" value="best"> I will pay for the best fit</label>
+    </div>
+  </fieldset>
+  <fieldset class="quiz-q">
+    <h3>4. Do you need it to connect to and automate your other apps?</h3>
+    <div class="quiz-opts">
+      <label><input type="radio" name="auto" value="essential"> Yes — connecting my apps is essential</label>
+      <label><input type="radio" name="auto" value="nice"> Nice to have, not essential</label>
+      <label><input type="radio" name="auto" value="no"> Not really — I just need the tool itself</label>
+    </div>
+  </fieldset>
+  <button type="submit" class="btn" style="border:0;cursor:pointer;font-size:1rem">Show my shortlist</button>
+  <p class="updated" id="finder-error" style="color:#b3261e" hidden>Please answer all four questions so the shortlist can take your budget and team size into account.</p>
+</form>
+<div class="quiz-result" id="finder-result" hidden>
+  <h3>Your shortlist</h3>
+  <div id="rec-list"></div>
+  <p style="margin:14px 0 0">These are starting points, not verdicts — our hands-on reviews are in progress. Before paying for anything, run the free plan or trial on a real task from your own work. You can also browse the full <a href="tools.html">Tools Directory</a> or check what a paid stack would really cost in the <a href="cost-calculator.html">True Cost Calculator</a>.</p>
+  <p style="margin:10px 0 0"><button type="button" class="btn secondary small" id="finder-restart">Start again</button></p>
+</div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="tools.html">Tools Directory</a></li>
+          <li><a href="best-tools.html">Best Tools</a></li>
+          <li><a href="comparisons.html">Comparisons</a></li>
+          <li><a href="deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="review-methodology.html">Review Methodology</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<script>
+// Each candidate is scored against the four answers. "jobs" lists the quiz
+// job values it serves; "team" flags tools that suit bigger teams.
+var CANDIDATES = [
+  {name:"ChatGPT", jobs:["writing"], tag:"Free plan", team:false, auto:false, why:"a general-purpose AI assistant that covers drafting, editing, and brainstorming in one place", url:"https://chatgpt.com"},
+  {name:"Claude", jobs:["writing"], tag:"Free plan", team:false, auto:false, why:"an AI assistant readers often prefer for long documents and careful, natural-sounding drafts", url:"https://claude.ai"},
+  {name:"Jasper", jobs:["writing"], tag:"Free trial", team:true, auto:false, why:"a writing platform built for marketing teams that need shared brand voice and campaign workflows", url:"https://www.jasper.ai"},
+  {name:"Grammarly", jobs:["writing"], tag:"Free plan", team:true, auto:false, why:"a checking layer that sits on top of wherever you already write, rather than another app to learn", url:"https://www.grammarly.com"},
+  {name:"Canva", jobs:["image"], tag:"Free plan", team:true, auto:false, why:"a design tool with templates and AI image features that non-designers can use on day one", url:"https://www.canva.com"},
+  {name:"Midjourney", jobs:["image"], tag:"Paid only", team:false, auto:false, why:"an image generator people choose when output quality matters more than a free tier", url:"https://www.midjourney.com"},
+  {name:"Leonardo AI", jobs:["image"], tag:"Free plan", team:false, auto:false, why:"an image generator with a free plan, so you can judge the output before spending anything", url:"https://leonardo.ai"},
+  {name:"ElevenLabs", jobs:["video"], tag:"Free plan", team:false, auto:false, why:"AI voice generation for narration — the usual first stop for voiceovers and audio content", url:"https://elevenlabs.io"},
+  {name:"Descript", jobs:["video"], tag:"Free plan", team:true, auto:false, why:"editing audio and video by editing text, which makes it fast for podcasts and talking-head video", url:"https://www.descript.com"},
+  {name:"Runway", jobs:["video"], tag:"Free plan", team:false, auto:false, why:"AI video generation and editing for short clips and creative work", url:"https://runwayml.com"},
+  {name:"Zapier", jobs:["automation"], tag:"Free plan", team:true, auto:true, why:"the most established no-code way to connect apps, with the widest library of integrations", url:"https://zapier.com"},
+  {name:"Make", jobs:["automation"], tag:"Free plan", team:true, auto:true, why:"a visual automation builder that often works out cheaper for multi-step workflows", url:"https://www.make.com"},
+  {name:"n8n", jobs:["automation"], tag:"Free plan", team:false, auto:true, why:"automation you can self-host for free, suited to technical users who want full control", url:"https://n8n.io"},
+  {name:"Notion", jobs:["organize"], tag:"Free plan", team:true, auto:false, why:"one workspace for notes, documents, and light project tracking that scales from solo to team", url:"https://www.notion.com"},
+  {name:"ClickUp", jobs:["organize"], tag:"Free plan", team:true, auto:false, why:"task and project management with more structure than a notes app when work gets busy", url:"https://clickup.com"},
+  {name:"HubSpot CRM", jobs:["customers"], tag:"Free plan", team:true, auto:false, why:"a CRM with a real free tier, so you can organize contacts and deals before paying for sales tools", url:"https://www.hubspot.com"},
+  {name:"Airtable", jobs:["customers","organize"], tag:"Free plan", team:true, auto:false, why:"a flexible spreadsheet-database many small teams use as a lightweight CRM or tracker", url:"https://www.airtable.com"},
+  {name:"Calendly", jobs:["customers"], tag:"Free plan", team:true, auto:false, why:"removes the scheduling back-and-forth with clients by letting them book your free slots directly", url:"https://calendly.com"}
+];
+function pickValue(name){
+  var els = document.getElementsByName(name);
+  for (var i = 0; i < els.length; i++) if (els[i].checked) return els[i].value;
+  return null;
+}
+document.getElementById('finder-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  var job = pickValue('job'), team = pickValue('team'), budget = pickValue('budget'), auto = pickValue('auto');
+  var err = document.getElementById('finder-error');
+  if (!job || !team || !budget || !auto) { err.hidden = false; return; }
+  err.hidden = true;
+  var scored = CANDIDATES.map(function(c){
+    var score = 0; var reasons = [];
+    if (c.jobs.indexOf(job) !== -1) { score += 4; reasons.push('it is built for the job you picked'); }
+    if (budget === 'free') {
+      if (c.tag === 'Free plan') { score += 3; reasons.push('it has a free plan, matching your free-only budget'); }
+      else { score -= 4; }
+    }
+    if (budget === 'small' && c.tag === 'Free plan') { score += 1; reasons.push('you can start on its free plan and upgrade only if it earns its keep'); }
+    if (budget === 'best' && c.tag === 'Paid only') { score += 1; }
+    if ((team === 'small' || team === 'larger') && c.team) { score += 1; reasons.push('it is designed to be shared across a team'); }
+    if (team === 'solo' && !c.team) { score += 1; }
+    if (auto === 'essential' && c.auto) { score += 3; reasons.push('connecting and automating other apps is its core purpose'); }
+    if (auto === 'essential' && !c.auto && job !== 'automation') { score -= 1; }
+    return {c:c, score:score, reasons:reasons};
+  }).filter(function(r){ return r.c.jobs.indexOf(job) !== -1; })
+    .sort(function(a,b){ return b.score - a.score; });
+  var top = scored.slice(0, 2);
+  // If automation is essential but the job is not automation, add the best automation pick as a companion.
+  if (auto === 'essential' && job !== 'automation') {
+    var autoBest = CANDIDATES.filter(function(c){ return c.auto; })
+      .sort(function(a,b){
+        var sa = (a.tag === 'Free plan' ? 1 : 0), sb = (b.tag === 'Free plan' ? 1 : 0);
+        return sb - sa;
+      })[0];
+    if (autoBest && top.length && top[0].c.name !== autoBest.name) {
+      top = [top[0], {c:autoBest, score:0, reasons:['you said connecting your apps is essential — pair your main tool with a dedicated automation platform']}];
+    }
+  }
+  var html = top.map(function(r){
+    var reasonText = r.reasons.length ? ('Why this fits: ' + r.reasons.join('; ') + '.') : 'A sensible starting point for the job you picked.';
+    return '<div class="rec-card"><h3 style="margin:0">' + r.c.name + ' <span class="tag ' + (r.c.tag === 'Free plan' ? 'free' : (r.c.tag === 'Free trial' ? 'trial' : 'paid')) + '">' + r.c.tag + '</span></h3><p>Start here because ' + r.c.why + '. ' + reasonText + '</p><a class="visit-link" href="tools.html?q=' + encodeURIComponent(r.c.name) + '">See it in the directory →</a> &nbsp;·&nbsp; <a class="visit-link" href="' + r.c.url + '" target="_blank" rel="noopener nofollow sponsored">Visit site →</a></div>';
+  }).join('');
+  document.getElementById('rec-list').innerHTML = html;
+  var result = document.getElementById('finder-result');
+  result.hidden = false;
+  result.scrollIntoView({behavior:'smooth', block:'start'});
+});
+document.getElementById('finder-restart').addEventListener('click', function(){
+  document.getElementById('finder-form').reset();
+  document.getElementById('finder-result').hidden = true;
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+</script>
+</body>
+</html>

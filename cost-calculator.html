@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>True Cost Calculator — ToolStack Reviews</title>
+<meta name="description" content="Estimate the real first-year cost of a SaaS subscription: per-seat pricing, add-ons, usage overages, onboarding, and the annual-billing difference.">
+<link rel="canonical" href="https://jnuwan453-dot.github.io/toolstack-reviews/cost-calculator.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><img src="favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="tools.html">Tools Directory</a>
+      <a href="best-tools.html">Best Tools</a>
+      <a href="comparisons.html">Comparisons</a>
+      <a href="deals.html">Deals</a>
+      <a href="tool-finder.html">Tool Finder</a>
+      <a href="review-methodology.html">Methodology</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-hero"><div class="container">
+<h1>True Cost Calculator</h1>
+<p>The price on a vendor's homepage is the beginning of the bill, not the bill. Seats multiply it, add-ons and usage overages pad it, and onboarding quietly joins it. This estimator adds those pieces up so you can compare subscriptions on their real first-year cost.</p>
+</div></div>
+<section style="padding-top:18px"><div class="container">
+<div class="disclosure-box"><p><strong>Please read before using:</strong> this is an <strong>illustrative estimator, not any vendor's price list</strong>. The starting numbers below are editable sample defaults chosen to show how the math works — change every field to match a real quote or pricing page you are looking at. Your result is an estimate for planning and comparison, and the only price that counts is the one on the vendor's checkout page.</p></div>
+<div class="calc-wrap">
+  <form class="calc-panel" id="calc-form">
+    <div class="field">
+      <label for="calc-category">Tool category</label>
+      <select id="calc-category">
+        <option value="writing">AI writing &amp; content tools</option>
+        <option value="media">AI image &amp; video tools</option>
+        <option value="automation">Automation platforms</option>
+        <option value="pm">Project &amp; work management</option>
+        <option value="crm">CRM &amp; sales tools</option>
+      </select>
+      <p class="hint">Picking a category loads sample defaults for that kind of tool. They are examples, not real prices.</p>
+    </div>
+    <div class="field">
+      <label for="calc-seats">Number of seats / users</label>
+      <input type="number" id="calc-seats" min="1" step="1" value="3">
+      <p class="hint">Count everyone who needs their own login — including part-timers and contractors.</p>
+    </div>
+    <div class="field">
+      <label for="calc-rate">Sample per-seat price, per month (USD)</label>
+      <input type="number" id="calc-rate" min="0" step="1" value="20">
+      <p class="hint">Edit this to the per-seat monthly price from the pricing page you are evaluating.</p>
+    </div>
+    <div class="field">
+      <label for="calc-discount">Annual billing discount (%)</label>
+      <input type="number" id="calc-discount" min="0" max="90" step="1" value="20">
+      <p class="hint">Many vendors discount annual billing. Set this to 0 if the tool you are checking does not.</p>
+    </div>
+    <div class="field">
+      <label for="calc-addons">Add-ons, per month (USD)</label>
+      <input type="number" id="calc-addons" min="0" step="1" value="0">
+      <p class="hint">Paid extras such as AI add-ons, extra storage, or premium support, across the whole team.</p>
+    </div>
+    <div class="field">
+      <label for="calc-overage">Expected usage overages, per month (USD)</label>
+      <input type="number" id="calc-overage" min="0" step="1" value="0">
+      <p class="hint">Credits, tasks, or generations beyond your plan's allowance. Leave at 0 if you expect to stay inside the plan.</p>
+    </div>
+    <div class="field">
+      <label for="calc-onboarding">One-time setup / onboarding cost (USD)</label>
+      <input type="number" id="calc-onboarding" min="0" step="1" value="0">
+      <p class="hint">Paid onboarding, migration help, or training, if the vendor charges for it.</p>
+    </div>
+  </form>
+  <div class="calc-out" aria-live="polite">
+    <h3 style="margin-top:0">Your estimate</h3>
+    <table>
+      <tr><td>Paying month-to-month</td><td id="out-monthly">—</td></tr>
+      <tr><td>Paying annually (effective per month)</td><td id="out-annual-monthly">—</td></tr>
+      <tr><td>Saved per year by annual billing</td><td id="out-savings">—</td></tr>
+      <tr class="total"><td>First-year total (annual billing + setup)</td><td id="out-first-year">—</td></tr>
+    </table>
+    <p class="updated" style="margin-top:14px">How to read this: the first-year total is the number to compare against other tools and against doing the job by hand. If a tool's first-year total is more than the value of the hours it saves your team, the honest answer is to stay on the free plan — see our <a href="deals.html">Deals &amp; Free Tiers</a> page.</p>
+  </div>
+</div>
+
+<h2 style="margin-top:44px">The cost factors most buyers miss</h2>
+<div class="steps">
+  <div class="step"><h3>Seats multiply everything</h3><p>A modest per-seat price becomes a serious line item at ten or twenty seats. Count real users, and remove seats for people who have left before each renewal.</p></div>
+  <div class="step"><h3>Add-ons are a second subscription</h3><p>AI features, advanced reporting, and extra storage are increasingly sold as separate add-ons on top of the base plan. Price the stack you will actually use, not the entry tier.</p></div>
+  <div class="step"><h3>Usage overages arrive quietly</h3><p>Automation tasks, AI generations, and API calls beyond a plan's allowance are billed after the fact. If your usage is spiky, model a bad month, not an average one.</p></div>
+  <div class="step"><h3>Annual billing trades cash for commitment</h3><p>The discount is real, but so is the lock-in. Pay annually only for tools that have already proven themselves in daily use — never to "save money" on an untested tool.</p></div>
+</div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="tools.html">Tools Directory</a></li>
+          <li><a href="best-tools.html">Best Tools</a></li>
+          <li><a href="comparisons.html">Comparisons</a></li>
+          <li><a href="deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="review-methodology.html">Review Methodology</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<script>
+// Sample per-category defaults. These are illustrative starting points the
+// visitor is expected to edit — they are NOT any vendor's real prices.
+var SAMPLE_DEFAULTS = {
+  writing:    {rate: 20, discount: 20},
+  media:      {rate: 15, discount: 15},
+  automation: {rate: 30, discount: 20},
+  pm:         {rate: 10, discount: 20},
+  crm:        {rate: 25, discount: 20}
+};
+function num(id){
+  var v = parseFloat(document.getElementById(id).value);
+  return isNaN(v) || v < 0 ? 0 : v;
+}
+function money(v){
+  return '$' + v.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+}
+function calculate(){
+  var seats = Math.max(1, Math.floor(num('calc-seats')));
+  var rate = num('calc-rate');
+  var discount = Math.min(90, num('calc-discount'));
+  var addons = num('calc-addons');
+  var overage = num('calc-overage');
+  var onboarding = num('calc-onboarding');
+  var base = seats * rate;
+  var monthlyBilling = base + addons + overage;
+  var annualEffective = (base * (1 - discount / 100)) + addons + overage;
+  var firstYear = (annualEffective * 12) + onboarding;
+  var savings = (monthlyBilling - annualEffective) * 12;
+  document.getElementById('out-monthly').textContent = money(monthlyBilling) + ' / mo';
+  document.getElementById('out-annual-monthly').textContent = money(annualEffective) + ' / mo';
+  document.getElementById('out-savings').textContent = money(savings) + ' / yr';
+  document.getElementById('out-first-year').textContent = money(firstYear);
+}
+document.getElementById('calc-category').addEventListener('change', function(){
+  var d = SAMPLE_DEFAULTS[this.value];
+  if (d) {
+    document.getElementById('calc-rate').value = d.rate;
+    document.getElementById('calc-discount').value = d.discount;
+  }
+  calculate();
+});
+document.getElementById('calc-form').addEventListener('input', calculate);
+calculate();
+</script>
+</body>
+</html>

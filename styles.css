@@ -284,3 +284,41 @@ table.data th{background:var(--surface);font-weight:700}
 .contact-form textarea{resize:vertical}
 .contact-form button{align-self:flex-start;background:var(--grad);color:#fff;border:0;padding:12px 26px;border-radius:10px;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 8px 22px rgba(37,99,235,.3)}
 .contact-form button:hover{filter:brightness(1.1)}
+
+/* ===== Mobile premium pass — 2026-11-30 (390px audit) ===== */
+@media (max-width:760px){
+  /* Header: logo row + one scrollable nav row, taller tap targets */
+  .header-inner{flex-direction:column;align-items:stretch;gap:6px;padding:10px 16px 8px}
+  .header-inner>*{min-width:0;max-width:100%}
+  .logo{font-size:1.3rem}
+  .logo img{width:36px;height:36px}
+  .main-nav{flex-wrap:nowrap;overflow-x:auto;gap:4px;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .main-nav::-webkit-scrollbar{display:none}
+  .main-nav a{white-space:nowrap;padding:9px 10px;font-size:.9rem;border-bottom:0;border-radius:999px}
+  .main-nav a:hover{background:rgba(34,211,238,.12)}
+  /* Hero: deepen the overlay so the copy stays crisp over the photo */
+  .hero{background-image:radial-gradient(560px 300px at 82% 18%,rgba(124,58,237,.35),rgba(124,58,237,0) 70%),radial-gradient(520px 320px at 12% 110%,rgba(6,182,212,.28),rgba(6,182,212,0) 70%),linear-gradient(100deg,rgba(7,13,31,.97) 30%,rgba(7,13,31,.93) 62%,rgba(11,21,51,.88) 100%),url("images/hero-new.jpg")}
+  /* Tables scroll inside their own card instead of stretching the page */
+  table.data,.quick-picks{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.data th,table.data td,.quick-picks th,.quick-picks td{padding:9px 10px;font-size:.9rem}
+  .quick-picks td:first-child{white-space:normal}
+  /* Compact two-column card grids — app-style, much shorter pages */
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .grid.two{grid-template-columns:1fr}
+  .card-body{padding:14px 16px 16px}
+  .card h3{font-size:1rem}
+  .tool-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .tool-card .tool-body{padding:14px}
+  .tool-card h3{font-size:.98rem}
+  .tool-card p{font-size:.88rem}
+  .tool-card .tool-actions{flex-direction:column;align-items:flex-start;gap:2px}
+  .tool-logo-band{aspect-ratio:16/10;padding:16px}
+  /* Comfortable tap targets */
+  .btn{padding:13px 24px}
+  .chip{padding:9px 14px}
+  .footer-links a{display:inline-block;padding:4px 0}
+  .quiz-opts label{padding:13px 14px}
+}
+@media (max-width:400px){
+  .tool-card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+}

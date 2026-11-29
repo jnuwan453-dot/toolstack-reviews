@@ -24,9 +24,9 @@ h1,h2,h3{line-height:1.25}
 /* Header / nav — dark navy tech bar */
 .site-header{background:linear-gradient(180deg,var(--navy-2),var(--navy));border-bottom:1px solid rgba(34,211,238,.22);position:sticky;top:0;z-index:20;box-shadow:0 6px 24px rgba(7,13,31,.25)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:#fff}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.5rem;color:#fff}
 .logo:hover{text-decoration:none;color:#fff}
-.logo img{width:34px;height:34px}
+.logo img{width:42px;height:42px}
 .main-nav{display:flex;gap:16px;flex-wrap:wrap}
 .main-nav a{color:#c9d6ea;font-size:.93rem;font-weight:600;padding:4px 2px;border-bottom:2px solid transparent}
 .main-nav a:hover{color:var(--cyan-bright);text-decoration:none;border-bottom-color:var(--cyan)}

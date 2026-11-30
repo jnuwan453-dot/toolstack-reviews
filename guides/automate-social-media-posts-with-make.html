@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Automate Your Social Media Posts With Make (Step by Step) — ToolStack Reviews</title>
+<meta name="description" content="A step-by-step tutorial: use Make and a simple Google Sheet to publish social media posts to Facebook, LinkedIn and Instagram automatically — setup, scheduling, testing, common errors and what it costs.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="How to Automate Your Social Media Posts With Make (Step by Step) — ToolStack Reviews">
+<meta property="og:description" content="A step-by-step tutorial: use Make and a simple Google Sheet to publish social media posts to Facebook, LinkedIn and Instagram automatically — setup, scheduling, testing, common errors and what it costs.">
+<meta property="og:url" content="https://thetoolstackreviews.com/guides/automate-social-media-posts-with-make.html">
+<meta property="og:image" content="https://thetoolstackreviews.com/images/cat-automation.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Automate Your Social Media Posts With Make (Step by Step) — ToolStack Reviews">
+<meta name="twitter:description" content="A step-by-step tutorial: use Make and a simple Google Sheet to publish social media posts to Facebook, LinkedIn and Instagram automatically — setup, scheduling, testing, common errors and what it costs.">
+<link rel="canonical" href="https://thetoolstackreviews.com/guides/automate-social-media-posts-with-make.html">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Automate Your Social Media Posts With Make (Step by Step)",
+  "description": "A step-by-step tutorial: use Make and a simple Google Sheet to publish social media posts to Facebook, LinkedIn and Instagram automatically — setup, scheduling, testing, common errors and what it costs.",
+  "url": "https://thetoolstackreviews.com/guides/automate-social-media-posts-with-make.html",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "author": {
+    "@type": "Organization",
+    "name": "ToolStack Reviews",
+    "url": "https://thetoolstackreviews.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ToolStack Reviews",
+    "url": "https://thetoolstackreviews.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://thetoolstackreviews.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://thetoolstackreviews.com/best-tools.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Automate Your Social Media Posts With Make",
+      "item": "https://thetoolstackreviews.com/guides/automate-social-media-posts-with-make.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Make free for automating social media posts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, to a point. Make's free plan includes 1,000 credits a month with no time limit and no credit card required. Most module actions use 1 credit, so a simple post-to-two-platforms scenario uses roughly 3 credits per post (one to read the row, one per platform). That makes the free plan enough for a small posting schedule; heavier use is what the paid Core plan, from $9/month with 10,000 credits, is for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which social networks can Make post to directly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Make has native publishing modules for Facebook Pages (Create a Post, Create a Post with Photos), LinkedIn (Create a User Text Post and Create a Company Text Post, plus image and video variants) and Instagram for Business (Create a photo post, Create a reel post, Create a carousel post). Make discontinued its native X (formerly Twitter) app in 2025 — it left the app search on April 3, 2025 and existing X scenarios stopped working on May 30, 2025 — so X posting needs a different tool or an HTTP/API setup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my Make scenario stop running?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The most common reasons are: your credits ran out (Make stops scenarios when the credit balance is empty, and unused credits expire at the end of the term), the scenario's on/off toggle was switched off, a connected account's authorization expired and needs reconnecting, or the scenario was deactivated after repeated errors. Make's History view for the scenario shows the exact error for each failed run."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I schedule posts for exact times with Make?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Make schedules the scenario, not individual posts. You set how often the scenario runs — every 15 minutes by default, or on a daily schedule at set times — and it publishes any rows marked ready when it runs. For exact-time posting, add a date/time column to your sheet, run the scenario on a short interval, and add a filter so a row only posts once its scheduled time has arrived."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="../index.html"><img src="../favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../categories.html">Categories</a>
+      <a href="../tools.html">Tools Directory</a>
+      <a href="../best-tools.html">Best Tools</a>
+      <a href="../comparisons.html">Comparisons</a>
+      <a href="../deals.html">Deals</a>
+      <a href="../tool-finder.html">Tool Finder</a>
+      <a href="../review-methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-hero band"><div class="container">
+<h1>How to Automate Your Social Media Posts With Make (Step by Step)</h1>
+<p>Write your posts once in a spreadsheet — and let Make publish them to Facebook, LinkedIn and Instagram for you.</p>
+</div></div>
+<section style="padding-top:18px"><div class="container">
+<div class="prose" style="padding-top:0">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rarr; <a href="../best-tools.html">Guides</a> &rarr; <span>Automate Social Media Posts With Make</span></nav>
+<p class="last-updated">Last updated: 30 November 2026</p>
+<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial follows the steps and module names in Make's own published documentation, checked in November 2026. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
+<img class="card-img" src="../images/cat-automation.jpg" alt="Automation workflows connecting apps on a visual canvas" width="800" height="600" loading="lazy" style="border-radius:14px;margin-bottom:22px">
+
+<p>Posting to social media by hand looks like a small job and quietly eats your week: open each app, paste the same announcement three times, re-upload the same image, and by Friday two days got skipped because something more urgent came up. A simple automation fixes the repetitive half of that job — you keep writing the posts, but a tool does the copying, uploading and publishing.</p>
+<p>This tutorial builds exactly that, using <a href="../tools/make.html">Make</a>, the visual automation platform. By the end you will have a setup where you type posts into a Google Sheet — caption, image link and all — mark a row as ready, and Make publishes it to your Facebook Page and LinkedIn profile or company page. An optional step adds Instagram. No code is involved, the whole build uses Make's free plan, and it is aimed at owners, freelancers and solo marketers who post a few times a week.</p>
+
+<h2>What you need before you start</h2>
+<ul>
+<li><strong>A Make account.</strong> The free plan is enough for this tutorial: it includes 1,000 credits a month, has no time limit, and does not ask for a credit card.</li>
+<li><strong>A Google account</strong> for the content sheet. A free Google Sheets file is where your posts will live.</li>
+<li><strong>The social accounts you want to post to.</strong> For Facebook you need a Facebook <em>Page</em> (Make posts to Pages, not personal profiles). For LinkedIn you can post as yourself or as a company page you administer. For Instagram you need an Instagram <em>Business</em> account connected to a Facebook Page.</li>
+<li><strong>Your post content.</strong> A few captions written in advance, and for photo posts, image URLs that are publicly reachable on the web.</li>
+</ul>
+<p>One honest note before we begin: Make no longer has a native X (formerly Twitter) app — it was removed from the app search on April 3, 2025, and scenarios using it stopped working on May 30, 2025, because of X's API policies and pricing. This tutorial therefore covers Facebook, LinkedIn and Instagram; if X is essential, you will need a separate tool for that one network.</p>
+
+<h2>Step 1: Create your Make account and a new scenario</h2>
+<p>Sign up at make.com and confirm your email, then click <strong>Create a new scenario</strong>. Make calls each automation a <em>scenario</em>: a chain of <em>modules</em>, where each module is one action in one app — reading a spreadsheet row, publishing a post, and so on. You build on a visual canvas, clicking the large <strong>+</strong> button to add each module in order. Name it something recognizable, such as "Social posts from Sheet".</p>
+
+<h2>Step 2: Set up your content sheet</h2>
+<p>Create a Google Sheet with one row per post and these columns:</p>
+<ul>
+<li><strong>Post text</strong> — the caption, exactly as it should appear.</li>
+<li><strong>Image URL</strong> — a public link to the photo, or left blank for text-only posts.</li>
+<li><strong>Status</strong> — you will type <em>Ready</em> in this column when a post should go out. This one column is your safety switch: nothing publishes until you say so.</li>
+</ul>
+<p>Fill in two or three real rows now, including one marked Ready — Make reads a real row in the next step to show you which fields you can drop into your posts.</p>
+
+<h2>Step 3: Add the trigger — Google Sheets "Watch Rows"</h2>
+<p>Back in Make, click the <strong>+</strong> on the canvas, search for <strong>Google Sheets</strong>, and choose the <strong>Watch Rows</strong> trigger — the module that starts the scenario by checking your sheet for new rows each run. Connect your Google account when prompted, then select your spreadsheet and worksheet.</p>
+<p>Make will ask where to start reading. Choose to process rows <strong>from now on</strong>, not all existing rows — otherwise every old row could be treated as new and posted. Then click <strong>Run once</strong> on the module so Make pulls in your sample row; those values become the building blocks you map into the posting modules next.</p>
+<p><em>Prefer working from your blog?</em> Swap this trigger for the <strong>RSS</strong> module's <strong>Watch RSS Feed Items</strong> and point it at your site's feed; the posting steps below work the same way, using the feed's title and link instead of sheet columns.</p>
+
+<h2>Step 4: Add a filter so only "Ready" rows post</h2>
+<p>Click the link line between the trigger and the next module and add a <strong>filter</strong>: continue only when the <strong>Status</strong> column equals <strong>Ready</strong>. This turns your sheet into an approval queue — drafts sit untouched, and a row flows through only once you mark it Ready and the scenario next runs. Filters cost no credits, so there is no downside to being strict here.</p>
+
+<h2>Step 5: Add the Facebook Pages module</h2>
+<p>Click <strong>+</strong> after the trigger, search for <strong>Facebook Pages</strong>, and pick <strong>Create a Post</strong> for a text-and-link post, or <strong>Create a Post with Photos</strong> if your rows include images. Create a connection and sign in with the Facebook account that manages your Page, approving the permissions Make requests — it needs permission to publish to the Page on your behalf.</p>
+<p>Now select your Page and fill in the post. Click into the message field and, from the mapping panel, insert the <strong>Post text</strong> value from your sheet row; for a photo post, map the <strong>Image URL</strong> the same way. Mapping — rather than typing fixed text — is the whole point: each row's own words and picture flow into its post automatically.</p>
+
+<h2>Step 6: Add LinkedIn (and optionally Instagram) with a Router</h2>
+<p>To post the same row to a second network, add Make's built-in <strong>Router</strong> module right after the trigger. A router splits the scenario into parallel paths — one ending at Facebook, another at LinkedIn — and routers consume no credits.</p>
+<p>On the second path, add the <strong>LinkedIn</strong> module. For your personal profile choose <strong>Create a User Text Post</strong>; for a company page choose <strong>Create a Company Text Post</strong> (both have matching image and video variants). Connect your LinkedIn account, then map the same Post text from your sheet into the text field. Pick carefully — the wrong one posts under the wrong identity.</p>
+<p>For Instagram, add a third path with <strong>Instagram for Business → Create a photo post</strong> (reel and carousel variants also exist). Connect through Facebook, select the Page linked to your Instagram Business account, and map the image URL and caption. Two requirements catch people out: the account must be a Business account linked to that Page, and the image must sit at a public URL — a private cloud-drive link will fail.</p>
+
+<h2>Step 7: Test the scenario with "Run once"</h2>
+<p>Before switching anything on, click <strong>Run once</strong> and watch the scenario execute — each module shows a small bubble with the data it received and sent. Then check the real results: open your Facebook Page and LinkedIn and confirm the test post appeared with the right text and image. If something looks off, fix the mapping and run once more. A duplicate test post you can delete beats discovering a mistake after a week of scheduled runs.</p>
+
+<h2>Step 8: Set the schedule and switch the scenario on</h2>
+<p>Click the scheduling control on the scenario toolbar (it reads <strong>Every 15 minutes</strong> by default) and choose how often Make should check your sheet. Fifteen minutes is a sensible default; on the free plan it is also the shortest interval available. If you would rather post at set times, choose the <strong>Daily</strong> option and add your posting times — say 9:00 a.m. and 4:00 p.m. — and mark rows Ready ahead of time. Save the schedule, then flip the scenario's <strong>on/off toggle</strong> to on. Setting a schedule does not activate the scenario by itself; forgetting the toggle is the most common reason a finished scenario "does nothing". From now on the routine is simple: write posts in the sheet whenever you have ten spare minutes, mark them Ready, and let the scenario publish them.</p>
+
+<h2>Common errors and how to fix them</h2>
+<ul>
+<li><strong>Old posts published again (or a flood on first run).</strong> The trigger was set to read all existing rows. Open the trigger's settings and make sure it starts from new rows only; for Google Sheets, rows already processed are remembered, so this is mainly a first-run risk.</li>
+<li><strong>Facebook connection or "no access token" errors.</strong> A permission was declined during sign-in. Remove Make in Facebook's Business integrations settings, delete the connection in Make, and create a fresh one from the Facebook Pages module, approving all requested permissions.</li>
+<li><strong>Instagram rejects the image.</strong> The photo URL is not publicly accessible, or the account is not a Business account linked to a Facebook Page. Host the image at a public link and check the account type in Instagram's settings.</li>
+<li><strong>The scenario stopped on its own.</strong> Check your credit balance first — Make stops scenarios when credits run out, and unused credits expire at the end of each term. Then check the scenario's History tab, which shows the exact error message from the failing module.</li>
+<li><strong>A post went out twice.</strong> Usually two active scenarios (or a copied scenario) are reading the same sheet. Keep one publishing scenario per sheet, and use the Status filter so a processed row is not picked up again.</li>
+</ul>
+
+<h2>What this costs</h2>
+<p>You can run this entire setup on Make's free plan: 1,000 credits a month, no credit card. The math is friendly — most module actions consume 1 credit each, while routers and error handlers consume none, so one post published to Facebook and LinkedIn costs roughly 3 credits: one to read the row, one per network. Posting once a day uses only around 100 credits a month, plus a little for the scheduled checks. When you outgrow that, Make's paid plans start with Core at $9/month for 10,000 credits a month, with Pro at $16 and Teams at $29 at the same starting credit level. Those figures are from Make's official pricing, checked on 29 November 2026 for our <a href="../tools/make.html">Make review page</a>; confirm them on make.com before upgrading, as prices change.</p>
+
+<h2>The bottom line</h2>
+<p>A spreadsheet, one trigger, a filter and a posting module per network — that is the whole machine. Build it once, test it with Run once, and your only recurring job becomes the part that actually needs a human: writing posts worth reading. Start free, watch your credit usage for the first month, and expand only when the routine proves itself. For pricing tiers, pros and cons, and how Make stacks up against its best-known rival, see our <a href="../tools/make.html">Make profile</a> and the <a href="../comparisons/zapier-vs-make.html">Zapier vs Make comparison</a>.</p>
+
+<div class="faq-section">
+<h2>Frequently asked questions</h2>
+<h3>Is Make free for automating social media posts?</h3>
+<p>Yes, to a point. Make's free plan includes 1,000 credits a month with no time limit and no credit card required. Most module actions use 1 credit, so a simple post-to-two-platforms scenario uses roughly 3 credits per post (one to read the row, one per platform). That makes the free plan enough for a small posting schedule; heavier use is what the paid Core plan, from $9/month with 10,000 credits, is for.</p>
+<h3>Which social networks can Make post to directly?</h3>
+<p>Make has native publishing modules for Facebook Pages (Create a Post, Create a Post with Photos), LinkedIn (Create a User Text Post and Create a Company Text Post, plus image and video variants) and Instagram for Business (Create a photo post, Create a reel post, Create a carousel post). Make discontinued its native X (formerly Twitter) app in 2025 — it left the app search on April 3, 2025 and existing X scenarios stopped working on May 30, 2025 — so X posting needs a different tool or an HTTP/API setup.</p>
+<h3>Why did my Make scenario stop running?</h3>
+<p>The most common reasons are: your credits ran out (Make stops scenarios when the credit balance is empty, and unused credits expire at the end of the term), the scenario's on/off toggle was switched off, a connected account's authorization expired and needs reconnecting, or the scenario was deactivated after repeated errors. Make's History view for the scenario shows the exact error for each failed run.</p>
+<h3>Can I schedule posts for exact times with Make?</h3>
+<p>Make schedules the scenario, not individual posts. You set how often the scenario runs — every 15 minutes by default, or on a daily schedule at set times — and it publishes any rows marked ready when it runs. For exact-time posting, add a date/time column to your sheet, run the scenario on a short interval, and add a filter so a row only posts once its scheduled time has arrived.</p>
+</div>
+
+<p style="margin-top:26px"><a href="../best-tools.html">← Back to Best Tools guides</a> · See also the <a href="../tools/make.html">Make review page</a></p>
+</div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

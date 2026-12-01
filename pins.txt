@@ -6,6 +6,11 @@ PIN IMAGES (open each link, right-click the image, Save image as):
 3. https://thetoolstackreviews.com/images/pin-03-freelancers.png
 4. https://thetoolstackreviews.com/images/pin-04-starter-stack.png
 5. https://thetoolstackreviews.com/images/pin-05-best-ai-tools.png
+6. https://thetoolstackreviews.com/images/pin-06-pie.png
+7. https://thetoolstackreviews.com/images/pin-07-creatify-max.png
+8. https://thetoolstackreviews.com/images/pin-08-melius.png
+9. https://thetoolstackreviews.com/images/pin-09-telli.png
+10. https://thetoolstackreviews.com/images/pin-10-rankspot.png
 
 ==================================================
 PIN 1
@@ -41,6 +46,46 @@ Board: Best AI Tools for Small Business
 Title: Best AI Tools for Small Business — Compared Honestly
 Description: 85+ AI tools reviewed and compared with verified pricing, pros and cons, and best-for picks for small teams. Find the right tools without the hype.
 Link: https://thetoolstackreviews.com/best-tools.html
+
+==================================================
+PIN 6
+Board: Best AI Tools for Small Business
+Title: Pie AI Review: AI Search, Ads & Front Desk for Local Businesses
+Description: Pie brings AI search visibility, AI-managed local ads and a 24/7 AI front desk to brick-and-mortar businesses like salons, cafés and home services. See verified per-location pricing, pros and cons, and who should skip it.
+Link: https://thetoolstackreviews.com/tools/pie.html
+Tagged topics: Local business marketing · AI marketing tools · Small business tips · AI search · Salon marketing
+
+==================================================
+PIN 7
+Board: AI Video, Voice & Image Tools
+Title: Creatify Max: The AI Ad Agent That Asks Before It Spends
+Description: Creatify Max is an always-on AI ad agent that plans, launches and optimizes campaigns — with your approval at every step. Compare plans from the free tier up, check the credit limits, and see who it fits.
+Link: https://thetoolstackreviews.com/tools/creatify-max.html
+Tagged topics: AI advertising · Video ad maker · AI marketing tools · Digital marketing · Small business marketing
+
+==================================================
+PIN 8
+Board: AI Tools for Freelancers & Creators
+Title: Melius Review: One AI Canvas for Ads, Images & Video
+Description: Melius puts briefs, brand assets and the major image and video models into one AI creative canvas, with an agent that works to your budget. See the free plan, Creator and Growth pricing, pros and cons.
+Link: https://thetoolstackreviews.com/tools/melius.html
+Tagged topics: AI design tools · Ad creative · AI image generator · AI video tools · Marketing design
+
+==================================================
+PIN 9
+Board: Best AI Tools for Small Business
+Title: telli Review: AI Voice & Chat Agents for Support Teams
+Description: telli runs AI agents across voice, chat, SMS and WhatsApp for sales and support conversations, with Charlie, an AI coworker that helps build and test them. See how its custom pricing works and who it is built for.
+Link: https://thetoolstackreviews.com/tools/telli.html
+Tagged topics: Customer support software · AI chatbots · AI voice agents · Business automation · Customer service tips
+
+==================================================
+PIN 10
+Board: AI Writing Tools & Content Tips
+Title: RankSpot Review: Pay-As-You-Go SEO With No Subscription
+Description: RankSpot handles SEO execution on a pay-as-you-go basis — researched articles written and published for $3 each, AI visibility checks and backlink outreach, with no subscription. See the full per-action price list.
+Link: https://thetoolstackreviews.com/tools/rankspot.html
+Tagged topics: SEO tools · AI search · Content marketing · Blogging tips · Website traffic
 
 ==================================================
 BOARD DESCRIPTIONS (for later — Edit board)

@@ -241,7 +241,7 @@ function render(){
     var media = t.photo
       ? '<img class="card-img" src="' + t.photo + '" alt="' + t.name + ' — ' + t.cat + ' category" loading="lazy">'
       : '<div class="tool-logo-band"><img src="' + t.logo + '" alt="' + t.name + ' logo" loading="lazy"></div>';
-    return '<article class="tool-card has-img">' + media + '<div class="tool-body"><div class="tool-top"><div><span class="tool-cat">' + t.cat + '</span><h3>' + t.name + badge + '</h3></div><span class="tag ' + tagClass(t.tag) + '">' + t.tag + '</span></div><p>' + t.desc + '</p><div class="tool-actions"><a class="details-link" href="' + t.page + '">Full details →</a><a class="visit-link" href="' + t.url + '" target="_blank" rel="noopener nofollow sponsored">Visit site →</a></div></div></article>';
+    return '<article class="tool-card has-img">' + media + '<div class="tool-body"><div class="tool-top"><div><span class="tool-cat">' + t.cat + '</span><h3>' + t.name + badge + '</h3></div><span class="tag ' + tagClass(t.tag) + '">' + t.tag + '</span></div><p>' + t.desc + '</p><div class="tool-actions"><a class="details-link" href="' + t.page + '">Full details →</a><a class="visit-link" href="' + t.url + '" target="_blank" rel="noopener nofollow sponsored">Visit site →</a></div>' + '<div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/' + t.page + '" data-name="' + t.name + '" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/' + t.page + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div>' + '</div></article>';
   }).join('');
   countEl.textContent = 'Showing ' + shown.length + ' of ' + TOOLS.length + ' tools' + (activeCat !== 'All' ? ' in ' + activeCat : '') + (q ? ' matching "' + searchEl.value.trim() + '"' : '') + '.';
   emptyEl.hidden = shown.length !== 0;
@@ -271,5 +271,6 @@ searchEl.addEventListener('input', render);
 })();
 render();
 </script>
+<script src="share.js"></script>
 </body>
 </html>

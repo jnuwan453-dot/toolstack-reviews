@@ -324,3 +324,14 @@ table.data th{background:var(--surface);font-weight:700}
 @media (max-width:400px){
   .tool-card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 }
+
+/* Share / copy-link row on tool cards (powered by share.js) */
+.share-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding-top:11px;border-top:1px solid var(--border)}
+.share-btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.8rem;font-weight:600;line-height:1;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;cursor:pointer;transition:color .15s ease,background .15s ease,border-color .15s ease}
+.share-btn:hover{color:var(--accent-dark);background:var(--accent-soft);border-color:#bcd0f5}
+.share-btn:focus-visible{outline:3px solid rgba(34,211,238,.55);outline-offset:1px}
+.share-btn svg{width:14px;height:14px;flex:none}
+.share-btn.copied{color:var(--green);background:var(--green-soft);border-color:#bfe6cc}
+.share-menu{position:fixed;z-index:60;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-lift);padding:6px;display:flex;flex-direction:column;min-width:180px}
+.share-menu a{padding:8px 12px;border-radius:8px;color:var(--text);font-size:.92rem;font-weight:600}
+.share-menu a:hover{background:var(--surface);color:var(--accent-dark);text-decoration:none}

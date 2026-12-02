@@ -47,7 +47,6 @@
   <url><loc>https://thetoolstackreviews.com/tool-finder.html</loc><priority>0.8</priority></url>
   <url><loc>https://thetoolstackreviews.com/cost-calculator.html</loc><priority>0.8</priority></url>
   <url><loc>https://thetoolstackreviews.com/deals.html</loc><priority>0.8</priority></url>
-  <url><loc>https://thetoolstackreviews.com/shop.html</loc><priority>0.8</priority></url>
   <url><loc>https://thetoolstackreviews.com/about.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/review-methodology.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/contact.html</loc><priority>0.6</priority></url>
@@ -61,7 +60,6 @@
   <url><loc>https://thetoolstackreviews.com/categories/marketing-seo-growth.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/categories/reviews-comparisons.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/categories/startup-ai-tools.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/github-copilot.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/cursor.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/windsurf.html</loc><priority>0.7</priority></url>
@@ -84,29 +82,6 @@
   <url><loc>https://thetoolstackreviews.com/tools/adobe-express.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/freepik.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/lindy.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/pie.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/creatify-max.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/melius.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/telli.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/rankspot.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/muse.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/bolt-new.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/base44.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/granola.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/genspark.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/chatbase.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/retell-ai.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/napkin-ai.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/lovable.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/gamma.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/perplexity.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/opus-clip.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/replit.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/gemini-notebook.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/higgsfield-ai.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/clay.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/submagic.html</loc><priority>0.7</priority></url>
-  <url><loc>https://thetoolstackreviews.com/tools/wispr-flow.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/relevance-ai.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/dust.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/tools/salesforce.html</loc><priority>0.7</priority></url>
@@ -143,4 +118,5 @@
   <url><loc>https://thetoolstackreviews.com/submit.html</loc><priority>0.6</priority></url>
   <url><loc>https://thetoolstackreviews.com/guides/automate-social-media-posts-with-make.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/guides/zapier-automations-for-small-business.html</loc><priority>0.7</priority></url>
+  <url><loc>https://thetoolstackreviews.com/guides/connect-chatgpt-to-google-sheets.html</loc><priority>0.7</priority></url>
 </urlset>

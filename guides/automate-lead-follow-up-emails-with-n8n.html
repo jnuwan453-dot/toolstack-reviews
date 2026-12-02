@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Automate Lead Follow-Up Emails With n8n — ToolStack Reviews</title>
+<meta name="description" content="Build an n8n workflow that follows up with new leads automatically: capture the lead, send the first email right away, schedule two polite follow-ups, stop the sequence when the lead replies, and alert the owner if nobody does.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="How to Automate Lead Follow-Up Emails With n8n — ToolStack Reviews">
+<meta property="og:description" content="Build an n8n workflow that follows up with new leads automatically: capture the lead, send the first email right away, schedule two polite follow-ups, stop the sequence when the lead replies, and alert the owner if nobody does.">
+<meta property="og:url" content="https://thetoolstackreviews.com/guides/automate-lead-follow-up-emails-with-n8n.html">
+<meta property="og:image" content="https://thetoolstackreviews.com/images/n8n-lead-follow-up-hook.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Automate Lead Follow-Up Emails With n8n — ToolStack Reviews">
+<meta name="twitter:description" content="Build an n8n workflow that follows up with new leads automatically: capture the lead, send the first email right away, schedule two polite follow-ups, stop the sequence when the lead replies, and alert the owner if nobody does.">
+<link rel="canonical" href="https://thetoolstackreviews.com/guides/automate-lead-follow-up-emails-with-n8n.html">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Automate Lead Follow-Up Emails With n8n",
+  "description": "Build an n8n workflow that follows up with new leads automatically: capture the lead, send the first email right away, schedule two polite follow-ups, stop the sequence when the lead replies, and alert the owner if nobody does.",
+  "image": "https://thetoolstackreviews.com/images/n8n-lead-follow-up-hook.jpg",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "author": {
+    "@type": "Organization",
+    "name": "ToolStack Reviews",
+    "url": "https://thetoolstackreviews.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ToolStack Reviews",
+    "url": "https://thetoolstackreviews.com/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thetoolstackreviews.com/guides/automate-lead-follow-up-emails-with-n8n.html"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://thetoolstackreviews.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://thetoolstackreviews.com/best-tools.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Automate Lead Follow-Up Emails With n8n",
+      "item": "https://thetoolstackreviews.com/guides/automate-lead-follow-up-emails-with-n8n.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I build this workflow on the free self-hosted version of n8n?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every node used here — Webhook, Google Sheets, Gmail, Send Email, Wait, and IF — is a built-in n8n node, and the self-hosted Community Edition is free. You only cover your own server costs. n8n Cloud has no free plan, only a free trial, after which paid plans start at €20/month billed annually."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the workflow know a lead has replied?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It checks a status field before each follow-up. A small companion workflow using the Email Trigger (IMAP) node or Gmail Trigger marks the lead as Replied in your sheet or CRM when a message from their address arrives. The main workflow reads that status after each Wait node and only sends the next email if the lead has not replied."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does this automation cost to run on n8n Cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "n8n Cloud charges per workflow execution — one full run of a workflow — not per step, so a multi-step sequence does not multiply the cost the way per-task pricing can. The Starter plan is €20/month billed annually and includes 2,500 workflow executions per month. Prices are published in EUR, so the dollar cost varies with the exchange rate. Self-hosting the Community Edition is free apart from your server."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a CRM instead of Google Sheets to store leads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Google Sheets node is just the simplest place to keep the lead record and its status. n8n has built-in nodes and triggers for popular CRMs such as HubSpot, so you can create the contact there instead and read and update the same status field on the CRM record."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="../index.html"><img src="../favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../categories.html">Categories</a>
+      <a href="../tools.html">Tools Directory</a>
+      <a href="../best-tools.html">Best Tools</a>
+      <a href="../comparisons.html">Comparisons</a>
+      <a href="../deals.html">Deals</a>
+      <a href="../tool-finder.html">Tool Finder</a>
+      <a href="../review-methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-hero band"><div class="container">
+<h1>How to Automate Lead Follow-Up Emails With n8n</h1>
+<p>The lead who emailed you at 9 p.m. booked your competitor by morning. This workflow answers every new lead within minutes, follows up twice more on a schedule, and stops the moment the lead replies.</p>
+</div></div>
+<section style="padding-top:18px"><div class="container">
+<div class="prose" style="padding-top:0">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rarr; <a href="../best-tools.html">Guides</a> &rarr; <span>How to Automate Lead Follow-Up Emails With n8n</span></nav>
+<p class="last-updated">Last updated: 3 December 2026</p>
+<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial is based on n8n&rsquo;s published documentation and the vendor&rsquo;s own pricing page, checked as noted below. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
+<img class="card-img" src="../images/n8n-lead-follow-up-hook.jpg" alt="Guide cover: Your lead won't wait. Answer in minutes — an n8n lead follow-up workflow" width="800" height="600" loading="lazy" style="border-radius:14px;margin-bottom:22px">
+
+<p>Your next lead will not wait for you. They will fill in your form tonight, and by tomorrow morning they will have booked whoever answered first. This guide builds the workflow that makes sure that is you.</p>
+<p>Every small business knows the pattern. A lead fills in your contact form in the evening, the notification lands in a busy inbox, and by the time someone replies the next afternoon, the lead has already booked a competitor who answered within the hour. The uncomfortable truth is that speed matters more than polish: the first business to respond with something helpful usually gets the conversation, and the conversation is what turns into the sale.</p>
+
+<p>The problem is not effort — it is timing. You cannot watch a form around the clock, and you should not have to. This is exactly the kind of repetitive, time-sensitive task automation handles well. In this guide you will build a small <a href="../tools/n8n.html">n8n</a> workflow that responds to a new lead immediately, stores their details, sends two more follow-ups over the following days if there is no reply, and then hands the lead back to you with a notification. It takes under an hour to set up, and once active it runs the same way for every lead — including the ones that arrive at 2 a.m.</p>
+
+<h2>What you need before you start</h2>
+<p>You need an n8n instance, a way for leads to reach it, a place to store them, and an email account to send from. For n8n itself there are two documented options. <strong>n8n Cloud</strong> is hosted by n8n and is the fastest way to start, but it has no free plan — there is a free trial, and paid plans start at &euro;20/month billed annually. The <strong>self-hosted Community Edition</strong> is free (n8n&rsquo;s fair-code edition, run on your own server), so your only cost is the server, plus responsibility for updates and uptime. Either works here; every node below is built into n8n.</p>
+<p>You also need:</p>
+<ul>
+<li><strong>A lead source:</strong> a website form that can send submissions to a webhook URL, an n8n-hosted form, or a CRM that can trigger the workflow when a contact is created.</li>
+<li><strong>A lead store:</strong> a Google Sheet is the simplest option; a CRM such as HubSpot works the same way with its own n8n node.</li>
+<li><strong>An email account:</strong> a Gmail account for the Gmail node, or any mailbox you can send from over SMTP using n8n&rsquo;s Send Email node. Send from a real, monitored mailbox — replies must land somewhere a person reads.</li>
+</ul>
+
+<h2>The workflow at a glance</h2>
+<p>The whole automation is one chain of nodes: a trigger catches the new lead, a storage node saves it, an email node sends the first follow-up, and Wait nodes space out two more attempts. Before each follow-up, the workflow checks whether the lead has replied and stops if they have. Here is the build, step by step.</p>
+
+<h2>Step 1: Catch the lead with a trigger node</h2>
+<p>Every n8n workflow starts with a trigger. If your website form can POST submissions to a URL, use the <strong>Webhook</strong> node: set the HTTP method to POST, give the path a name like <em>new-lead</em>, and paste the node&rsquo;s production URL into your form&rsquo;s settings. (n8n shows a separate test URL while you build — switch your form to the production URL when you activate the workflow.) If you do not have a form yet, the <strong>n8n Form Trigger</strong> node hosts a simple form for you and starts the workflow on submission. And if your leads are created in a CRM first, use that CRM&rsquo;s trigger node instead — HubSpot, for example, has one that fires when a new contact is created. Either way, the workflow receives the lead&rsquo;s name, email address, and message as data for every later step.</p>
+
+<h2>Step 2: Store the lead before you email them</h2>
+<p>Add a <strong>Google Sheets</strong> node next and set its operation to append a row. Create the sheet first with columns such as Name, Email, Source, Date received, and — importantly — Status, set to <em>New</em> for each lead. Do this before the email step: if anything later fails, the lead is already saved, and the Status column is what the workflow uses to decide whether to keep following up. Prefer your CRM? Swap this node for the CRM&rsquo;s node (for example, HubSpot&rsquo;s create-contact action) and keep the same status field on the contact record.</p>
+
+<h2>Step 3: Send the first follow-up immediately</h2>
+<p>Now add a <strong>Gmail</strong> node with the send operation, or a <strong>Send Email</strong> node if you are sending over SMTP from another provider. Address it to the email the trigger received, and write a short, human first email. The job of this message is not to close a sale; it is to acknowledge the inquiry fast and make replying easy. A structure that works:</p>
+<ul>
+<li><strong>Subject:</strong> Thanks for getting in touch, [First name]</li>
+<li><strong>Line 1:</strong> Thank them and confirm, in one sentence, what they asked about — reference their own message so it is clearly not a blast.</li>
+<li><strong>Line 2:</strong> One useful next step: a booking link, a short answer to the obvious first question, or what happens next and when.</li>
+<li><strong>Close:</strong> A single question they can answer in one line, and your real name and business name.</li>
+</ul>
+<p>An example, in full: <em>&ldquo;Hi Sarah — thanks for reaching out about your kitchen remodel. Your message came through with the photos, and I&rsquo;ll review them today. If it helps, grab a time for a quick call here: [booking link]. One thing that would help me prepare: is the layout staying the same, or are you hoping to move anything? — Dan, Dan&rsquo;s Renovations&rdquo;</em> Short, specific, easy to answer — that is the standard to aim for.</p>
+
+<h2>Step 4: Wait, then check for a reply</h2>
+<p>Add a <strong>Wait</strong> node after the email. In its Resume setting, choose <em>After Time Interval</em> and set an amount and unit — two days is a reasonable first gap for most service businesses. The Wait node pauses that lead&rsquo;s run and resumes it when the time has passed.</p>
+<p>When the wait ends, do not send the next email blindly. Add a <strong>Google Sheets</strong> node that looks up the lead&rsquo;s row (or a CRM node that fetches the contact) and reads the Status field, followed by an <strong>IF</strong> node that checks it. If the lead has replied, the sequence ends there; if not, it continues to the second follow-up. The reply-detection section below explains how that status gets updated.</p>
+
+<img class="card-img" src="../images/sub-2-agents.jpg" alt="AI agents handling routine follow-up tasks" width="800" height="600" loading="lazy" style="border-radius:14px;margin:22px 0">
+<h2>Step 5: Send the second follow-up</h2>
+<p>On the &ldquo;no reply&rdquo; branch of the IF node, add another Gmail or Send Email node. The second message should be shorter than the first and add something — a detail, a relevant example of similar work, a simpler offer — rather than just repeating &ldquo;checking in.&rdquo; For example: <em>&ldquo;Hi Sarah — floating my note back up in case it got buried. We finished a similar kitchen last month where the layout stayed put and the whole job took three weeks, so your project may be simpler than you expect. Still happy to talk it through here: [booking link].&rdquo;</em> After sending, use another Sheets node to set the Status to <em>Follow-up 2 sent</em>, so your records always show where each lead stands.</p>
+
+<h2>Step 6: Wait again, then send a final follow-up and notify yourself</h2>
+<p>Add a second <strong>Wait</strong> node — three to four days this time — then repeat the status check from Step 4. If there is still no reply, send one last, brief email. The final message works best as a polite close-out: a low-pressure reason to respond, and a clear signal that you will stop emailing. For example: <em>&ldquo;Hi Sarah — last note from me on this. If the timing isn&rsquo;t right, no problem at all; just reply whenever you&rsquo;re ready and we&rsquo;ll pick it up. If you&rsquo;d like, I can also send a rough ballpark by email so you have it for later.&rdquo;</em></p>
+<p>Then finish by notifying yourself: add a Gmail or Send Email node addressed to you with the lead&rsquo;s name, contact details, and a link to their row in the sheet, and set their Status to <em>Needs personal follow-up</em>. The automation has done the chasing; anything from here should be a person writing to a person.</p>
+
+<h2>How reply detection stops the sequence</h2>
+<p>The check in Steps 4 and 6 only works if something updates the Status when a reply arrives. The standard way to do this in n8n is a small companion workflow. It starts with the <strong>Email Trigger (IMAP)</strong> node — or the <strong>Gmail Trigger</strong> if you send from Gmail — watching the mailbox your follow-ups are sent from. When a new email arrives, that workflow looks up the sender&rsquo;s address in your sheet or CRM and sets their Status to <em>Replied</em>. Because the main workflow re-reads the status after every Wait, a reply at any point quietly ends the sequence before the next scheduled email. One practical note: send all follow-ups from that same monitored mailbox, and keep the subject line consistent, so replies thread back to an address the trigger watches.</p>
+
+<h2>Deliverability: do not turn follow-up into spam</h2>
+<p>An automated sequence is legitimate follow-up when the person asked to hear from you — they submitted your form — but a few habits keep it that way. Only email people who contacted you first; never point this workflow at a purchased list. Keep the volume modest: three emails over about a week is follow-up, a daily drip is harassment. Write like a person rather than a campaign, and if anyone asks to stop — in any wording — stop immediately and mark them accordingly. Finally, test the workflow with your own email address first and read all three messages on your phone, exactly as a lead would.</p>
+
+<h2>What it costs to run</h2>
+<p>The n8n side of this is inexpensive. On n8n Cloud, pricing is per workflow execution — one full run of a workflow — with unlimited steps inside the run, so a six-step sequence does not cost six times anything. The Starter plan is &euro;20/month billed annually and includes 2,500 workflow executions per month, which covers a healthy flow of leads for a small business. Self-hosting the Community Edition is free apart from your server. n8n publishes its prices in euros, so the dollar amount varies with the exchange rate — check the current numbers on our <a href="../tools/n8n.html">n8n pricing page</a>, sourced from the vendor&rsquo;s site. Sending itself comes from your existing Gmail or mail provider, so there is no separate per-email charge from n8n.</p>
+
+<h2>The bottom line</h2>
+<p>Fast, consistent follow-up is one of the few sales advantages a small business can simply install. This workflow — a trigger, a sheet, three short emails, two waits, and a status check — takes an afternoon at most to build, costs little or nothing to run, and makes sure no lead waits overnight for a first reply again. Build it with test submissions first, read the emails as a customer would, and only then switch it on for real leads.</p>
+
+<div class="faq-section">
+<h2>Frequently asked questions</h2>
+<h3>Can I build this workflow on the free self-hosted version of n8n?</h3>
+<p>Yes. Every node used here — Webhook, Google Sheets, Gmail, Send Email, Wait, and IF — is a built-in n8n node, and the self-hosted Community Edition is free. You only cover your own server costs. n8n Cloud has no free plan, only a free trial, after which paid plans start at &euro;20/month billed annually.</p>
+<h3>How does the workflow know a lead has replied?</h3>
+<p>It checks a status field before each follow-up. A small companion workflow using the Email Trigger (IMAP) node or Gmail Trigger marks the lead as <em>Replied</em> in your sheet or CRM when a message from their address arrives. The main workflow reads that status after each Wait node and only sends the next email if the lead has not replied.</p>
+<h3>What does this automation cost to run on n8n Cloud?</h3>
+<p>n8n Cloud charges per workflow execution — one full run of a workflow — not per step, so a multi-step sequence does not multiply the cost the way per-task pricing can. The Starter plan is &euro;20/month billed annually and includes 2,500 workflow executions per month. Prices are published in EUR, so the dollar cost varies with the exchange rate. Self-hosting the Community Edition is free apart from your server.</p>
+<h3>Can I use a CRM instead of Google Sheets to store leads?</h3>
+<p>Yes. The Google Sheets node is just the simplest place to keep the lead record and its status. n8n has built-in nodes and triggers for popular CRMs such as HubSpot, so you can create the contact there instead and read and update the same status field on the CRM record.</p>
+</div>
+
+<p><a href="../best-tools.html">&larr; Back to Best Tools guides</a> · New to n8n? Start with our <a href="../tools/n8n.html">n8n profile and pricing page</a></p>
+</div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

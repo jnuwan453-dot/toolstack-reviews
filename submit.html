@@ -54,35 +54,100 @@
 <h2>What happens next</h2>
 <p>We check your website, pricing, and documentation against our <a href="review-methodology.html">review methodology</a>. If the tool fits, we publish a research-based profile — pricing tiers, documented pros and cons, who it is for, and alternatives — alongside the other tools in the <a href="tools.html">Tools Directory</a>, and we may queue it for a full research-based profile and a video on our YouTube channel.</p>
 <p>Submitting is <strong>free</strong>. Listing, coverage, and verdicts are editorial decisions and are never sold or guaranteed — see our <a href="affiliate-disclosure.html">Affiliate Disclosure</a>. Submitting does not guarantee a listing, and we cannot reply to every submission individually.</p>
+<h2>What to have ready before you submit</h2>
+<p>The form takes about five minutes if you have these to hand. Everything on your profile is built from what you send here plus our own check of your website, so accurate details now mean a profile that needs no corrections later.</p>
+<ul>
+<li><strong>Your logo</strong> — square, PNG or SVG, at least 256&times;256 px. You can attach it in the form (it reaches us as an email attachment) or paste a link to it instead.</li>
+<li><strong>A one-line tagline</strong> — one plain sentence that says what the tool does, around 60&ndash;90 characters. For example, &ldquo;Turns long videos into short clips for social media.&rdquo;</li>
+<li><strong>Your public pricing</strong> — whether there is a free plan or only a trial, and what paid plans start at. We check this against your pricing page, so use the same numbers.</li>
+<li><strong>Two or three screenshots</strong> (optional) — real product screens, roughly 1280&times;800 px. Paste a link to a page or folder where we can see them.</li>
+<li><strong>Your API documentation link</strong> (optional) — if you offer an API, developers look for it first.</li>
+</ul>
 <h2>Submit your tool</h2>
-<form action="https://formsubmit.co/njanaka137@gmail.com" method="POST" class="contact-form">
+<p>Only fields marked (optional) can be left blank.</p>
+<form action="https://formsubmit.co/njanaka137@gmail.com" method="POST" enctype="multipart/form-data" class="contact-form">
   <input type="hidden" name="_subject" value="New tool submission — ToolStack Reviews">
   <input type="hidden" name="_template" value="table">
   <label for="sf-name">Your name</label>
   <input id="sf-name" type="text" name="name" required>
   <label for="sf-email">Your email</label>
   <input id="sf-email" type="email" name="email" required>
+  <p class="field-note">We only use this to reply about your submission.</p>
+  <label for="sf-rel">Your relationship to this tool</label>
+  <select id="sf-rel" name="relationship" required>
+    <option>I work at this tool</option>
+    <option>I am the founder</option>
+    <option>I represent this tool (agency / PR)</option>
+    <option>I just use it and want to recommend it</option>
+  </select>
   <label for="sf-tool">Tool name</label>
   <input id="sf-tool" type="text" name="tool_name" required>
   <label for="sf-site">Tool website</label>
   <input id="sf-site" type="url" name="tool_website" placeholder="https://" required>
-  <label for="sf-api">API documentation URL (optional)</label>
-  <input id="sf-api" type="url" name="api_docs" placeholder="https://">
+  <p class="field-note">The exact page our profile should link to — usually your homepage or product page.</p>
+  <label for="sf-tagline">One-line tagline</label>
+  <input id="sf-tagline" type="text" name="tagline" maxlength="90" placeholder="e.g. Turns long videos into short clips for social media" required>
+  <p class="field-note">One plain sentence, around 60&ndash;90 characters. Say what it does, not that it is &ldquo;revolutionary&rdquo; or &ldquo;AI-powered&rdquo;.</p>
+  <label for="sf-logo">Logo (optional)</label>
+  <input id="sf-logo" type="file" name="logo" accept="image/png, image/svg+xml, image/jpeg">
+  <p class="field-note">Square PNG or SVG, at least 256&times;256 px. The file is sent to us as an email attachment (attachments total up to 10 MB). No logo handy? Paste a link below instead.</p>
+  <label for="sf-logourl">Logo link (optional)</label>
+  <input id="sf-logourl" type="url" name="logo_url" placeholder="https://">
   <label for="sf-cat">Category</label>
-  <select id="sf-cat" name="category">
-    <option>AI Writing</option>
-    <option>AI Image</option>
-    <option>AI Video &amp; Audio</option>
-    <option>Automation</option>
-    <option>Productivity &amp; SaaS</option>
-    <option>Marketing &amp; SEO</option>
-    <option>Coding, Web &amp; App Builders</option>
+  <select id="sf-cat" name="category" required>
+    <option>AI Video, Audio &amp; Content Creation</option>
+    <option>Business &amp; Workflow Automation</option>
+    <option>Productivity &amp; Workspace SaaS</option>
+    <option>Marketing, SEO &amp; Growth Tools</option>
+    <option>AI Coding, Web &amp; App Builders</option>
+    <option>Startup AI Tools</option>
     <option>Other</option>
   </select>
-  <label for="sf-pricing">Pricing / free plan</label>
-  <input id="sf-pricing" type="text" name="pricing" placeholder="e.g. Free plan available; paid plans from $20/month">
+  <label for="sf-cat2">Second category (optional)</label>
+  <select id="sf-cat2" name="category_2">
+    <option value="">None</option>
+    <option>AI Video, Audio &amp; Content Creation</option>
+    <option>Business &amp; Workflow Automation</option>
+    <option>Productivity &amp; Workspace SaaS</option>
+    <option>Marketing, SEO &amp; Growth Tools</option>
+    <option>AI Coding, Web &amp; App Builders</option>
+    <option>Startup AI Tools</option>
+    <option>Other</option>
+  </select>
+  <p class="field-note">Pick the closest matches from our <a href="categories.html">category list</a>. If your tool also fits a subcategory (for example AI Writing or AI Image), name it in the notes at the end.</p>
   <label for="sf-desc">What does the tool do?</label>
   <textarea id="sf-desc" name="description" rows="6" required></textarea>
+  <p class="field-note">Two to four sentences: what it does, who it is for, and what makes it different. Adding one or two concrete use cases helps more than a feature list.</p>
+  <label for="sf-model">Pricing model</label>
+  <select id="sf-model" name="pricing_model" required>
+    <option>Freemium (free plan, paid upgrades)</option>
+    <option>Completely free</option>
+    <option>Free trial, then paid</option>
+    <option>Paid only</option>
+  </select>
+  <label for="sf-start">Starting price (optional)</label>
+  <input id="sf-start" type="text" name="starting_price" placeholder="e.g. Paid plans from $20/month">
+  <p class="field-note">Use the same figure as your public pricing page — we verify it there before publishing.</p>
+  <label for="sf-platforms">Platforms (optional)</label>
+  <input id="sf-platforms" type="text" name="platforms" placeholder="e.g. Web, Windows, Mac, iOS, Android, API">
+  <label for="sf-shots">Screenshots link (optional)</label>
+  <input id="sf-shots" type="url" name="screenshots_url" placeholder="https://">
+  <p class="field-note">A page or folder with two or three real product screenshots, roughly 1280&times;800 px.</p>
+  <label for="sf-video">Demo video link (optional)</label>
+  <input id="sf-video" type="url" name="demo_video" placeholder="https://">
+  <label for="sf-api">API documentation URL (optional)</label>
+  <input id="sf-api" type="url" name="api_docs" placeholder="https://">
+  <label for="sf-alts">Closest alternatives (optional)</label>
+  <input id="sf-alts" type="text" name="alternatives" placeholder="e.g. The 2–3 tools people compare yours with">
+  <p class="field-note">Our profiles show alternatives, so naming yours helps us place the tool accurately.</p>
+  <label for="sf-aff">Do you run an affiliate or partner program? (optional)</label>
+  <select id="sf-aff" name="affiliate_program">
+    <option value="">Prefer not to say</option>
+    <option>Yes</option>
+    <option>No</option>
+    <option>Not yet</option>
+  </select>
+  <p class="field-note">This only affects whether a tracked link can be used. It never affects whether a tool is listed or what we write about it.</p>
   <label for="sf-notes">Anything else we should know? (optional)</label>
   <textarea id="sf-notes" name="notes" rows="3"></textarea>
   <button type="submit">Submit tool</button>

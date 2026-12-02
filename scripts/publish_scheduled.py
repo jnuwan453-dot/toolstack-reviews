@@ -1,12 +1,21 @@
 #!/usr/bin/env python3
-"""Publish scheduled articles for thetoolstackreviews.com.
-Reads queue/queue.json. Payloads live in queue/toolstack-queue.zip.
-Each entry whose date is today or earlier (Asia/Colombo) and whose
-status is queued gets published: article copied to its guides/ or
-comparisons/ path, staged cumulative sitemap.xml replaces the root
-sitemap.xml, staged hub page replaces the root hub page, hero image
-copied to images/, entry marked published in queue/queue.json.
-Idempotent. For testing, set PUBLISH_DATE=YYYY-MM-DD.
+"""Publish scheduled articles for thetoolstackreviews.com — INSERT MODE.
+
+Reads queue/queue.json. Payloads live in queue/toolstack-queue.zip:
+each day folder holds the article file, card.html (the hub card) and
+anchor.txt (the href of the hub card to insert after). For every entry
+whose date is today or earlier (Asia/Colombo) and whose status is
+queued:
+  - article copied to its guides/ or comparisons/ path
+  - hero image copied to images/
+  - article URL appended to the CURRENT sitemap.xml (never replaced,
+    so tools/pages added later are never dropped)
+  - card inserted into the CURRENT hub page after the anchor card
+  - optional edits.json find/replace pairs applied to the hub
+  - entry marked published in queue/queue.json
+Fails loudly (exit 1) if an anchor or edit target is missing, so the
+workflow run fails and GitHub notifies the owner instead of silently
+corrupting a page. Idempotent. For testing, set PUBLISH_DATE=YYYY-MM-DD.
 """
 import json, os, shutil, sys, zipfile
 from datetime import date, datetime
@@ -24,12 +33,61 @@ QUEUE_DIR = ROOT / "queue"
 QUEUE_JSON = QUEUE_DIR / "queue.json"
 QUEUE_ZIP = QUEUE_DIR / "toolstack-queue.zip"
 WORK = QUEUE_DIR / "_work"
+SITE = "https://thetoolstackreviews.com"
+
+def publish_entry(e, work: Path) -> None:
+    folder = work / e["folder"]
+    # article + hero image
+    dst = ROOT / e["article"]
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy(folder / e["article_file"], dst)
+    img_src = work / "images" / e["image"]
+    img_dst = ROOT / "images" / e["image"]
+    img_dst.parent.mkdir(parents=True, exist_ok=True)
+    if img_src.exists():
+        shutil.copy(img_src, img_dst)
+    else:
+        print(f"WARNING: hero image missing from payload: {e['image']}")
+    # sitemap: append the URL if absent
+    sm_path = ROOT / "sitemap.xml"
+    sm = sm_path.read_text(encoding="utf-8")
+    if e["article"] not in sm:
+        entry = f'  <url><loc>{SITE}/{e["article"]}</loc><priority>0.7</priority></url>'
+        if "</urlset>" not in sm:
+            raise RuntimeError("sitemap.xml has no </urlset> to append before")
+        sm = sm.replace("</urlset>", entry + "\n</urlset>")
+        sm_path.write_text(sm, encoding="utf-8")
+    # hub: insert the card after the anchor card, if not already present
+    hub_path = ROOT / e["hub"]
+    hub = hub_path.read_text(encoding="utf-8")
+    if f'href="{e["article"]}"' not in hub:
+        card = (folder / "card.html").read_text(encoding="utf-8").strip("\n")
+        anchor = (folder / "anchor.txt").read_text(encoding="utf-8").strip()
+        lines = hub.split("\n")
+        idx = [i for i, l in enumerate(lines)
+               if f'href="{anchor}"' in l and "hub-card" in l]
+        if len(idx) != 1:
+            raise RuntimeError(
+                f'anchor card {anchor} found {len(idx)} times in {e["hub"]} '
+                f'— refusing to guess; hub left unchanged')
+        lines.insert(idx[0] + 1, card)
+        hub = "\n".join(lines)
+        edits_file = folder / "edits.json"
+        if edits_file.exists():
+            for find, repl in json.loads(edits_file.read_text(encoding="utf-8")):
+                if find not in hub:
+                    raise RuntimeError(
+                        f"edit target not found in {e['hub']}: {find[:60]}")
+                hub = hub.replace(find, repl, 1)
+        hub_path.write_text(hub, encoding="utf-8")
+
 def main() -> int:
     override = os.environ.get("PUBLISH_DATE")
     today = date.fromisoformat(override) if override else today_local()
     print(f"Publish check for Colombo date: {today.isoformat()}")
     entries = json.loads(QUEUE_JSON.read_text(encoding="utf-8"))
-    due = [e for e in entries if e.get("status") == "queued" and e["date"] <= today.isoformat()]
+    due = [e for e in entries
+           if e.get("status") == "queued" and e["date"] <= today.isoformat()]
     if not due:
         print("Nothing due. No changes.")
         return 0
@@ -38,29 +96,18 @@ def main() -> int:
     WORK.mkdir(parents=True)
     with zipfile.ZipFile(QUEUE_ZIP) as z:
         z.extractall(WORK)
-    changed = False
-    for e in due:
-        folder = WORK / e["folder"]
-        src = folder / e["article_file"]
-        dst = ROOT / e["article"]
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy(src, dst)
-        shutil.copy(folder / "sitemap.xml", ROOT / "sitemap.xml")
-        shutil.copy(folder / e["hub"], ROOT / e["hub"])
-        img_src = WORK / "images" / e["image"]
-        img_dst = ROOT / "images" / e["image"]
-        img_dst.parent.mkdir(parents=True, exist_ok=True)
-        if img_src.exists():
-            shutil.copy(img_src, img_dst)
-        else:
-            print(f"WARNING: hero image missing from payload: {e['image']}")
-        e["status"] = "published"
-        e["published_on"] = today.isoformat()
-        changed = True
-        print(f"Published: {e['article']} (due {e['date']})")
-    if changed:
-        QUEUE_JSON.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    shutil.rmtree(WORK, ignore_errors=True)
+    try:
+        for e in due:
+            publish_entry(e, WORK)
+            e["status"] = "published"
+            e["published_on"] = today.isoformat()
+            print(f"Published: {e['article']} (due {e['date']})")
+    finally:
+        shutil.rmtree(WORK, ignore_errors=True)
+    QUEUE_JSON.write_text(
+        json.dumps(entries, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8")
     return 0
+
 if __name__ == "__main__":
     sys.exit(main())

@@ -11,6 +11,11 @@ PIN IMAGES (open each link, right-click the image, Save image as):
 8. https://thetoolstackreviews.com/images/pin-08-melius.png
 9. https://thetoolstackreviews.com/images/pin-09-telli.png
 10. https://thetoolstackreviews.com/images/pin-10-rankspot.png
+11. https://thetoolstackreviews.com/images/pin-11-lovable.png
+12. https://thetoolstackreviews.com/images/pin-12-gamma.png
+13. https://thetoolstackreviews.com/images/pin-13-perplexity.png
+14. https://thetoolstackreviews.com/images/pin-14-opus-clip.png
+15. https://thetoolstackreviews.com/images/pin-15-replit.png
 
 ==================================================
 PIN 1
@@ -87,6 +92,46 @@ Description: RankSpot handles SEO execution on a pay-as-you-go basis — researc
 Link: https://thetoolstackreviews.com/tools/rankspot.html
 Tagged topics: SEO tools · AI search · Content marketing · Blogging tips · Website traffic
 
+PIN 11
+Board: Best AI Tools for Small Business
+Title: Lovable Review: Build a Full Web App by Chatting
+Description: Lovable turns a plain-language chat into a complete, working web app — frontend, backend, database and hosting in one place, no coding needed. See the free tier, Pro pricing at $25/month, pros and cons, and who it fits.
+Link: https://thetoolstackreviews.com/tools/lovable.html
+Tagged topics: AI app builder · No code tools · Web app development · Small business tools · Startup tools
+
+==================================================
+PIN 12
+Board: AI Tools for Freelancers & Creators
+Title: Gamma Review: Presentations From a Single Prompt
+Description: Gamma generates a designed presentation, document or web page from one prompt or outline — and still exports to PowerPoint, PDF and Google Slides for normal office work. See the free plan, pros and cons, and who it fits.
+Link: https://thetoolstackreviews.com/tools/gamma.html
+Tagged topics: AI presentations · Pitch deck maker · Freelance tools · Slide design · AI productivity
+
+==================================================
+PIN 13
+Board: AI Writing Tools & Content Tips
+Title: Perplexity Review: AI Answers With Citations You Can Check
+Description: Perplexity searches the live web and answers in full sentences with numbered citations you can click and verify — research you can actually trust for articles and reports. See the free tier, Pro at $17/month billed annually, pros and cons.
+Link: https://thetoolstackreviews.com/tools/perplexity.html
+Tagged topics: AI research tools · AI search · Content research · Fact checking · AI writing tools
+
+==================================================
+PIN 14
+Board: AI Video, Voice & Image Tools
+Title: Opus Clip Review: Turn Long Videos Into Shorts That Travel
+Description: Opus Clip turns podcasts, interviews and webinars into captioned short clips for TikTok, Shorts and Reels — finding the hook moments, reframing to vertical and ranking clips by viral potential. See the free tier, Starter pricing, pros and cons.
+Link: https://thetoolstackreviews.com/tools/opus-clip.html
+Tagged topics: AI video editor · YouTube Shorts · TikTok tools · Podcast clips · AI video tools
+
+==================================================
+PIN 15
+Board: Best AI Tools for Small Business
+Title: Replit Review: Describe an App, Watch It Get Built
+Description: Replit's Agent turns a chat description into a working, hosted app — code, database and deployment included, all in the browser with no local setup. See the free Starter plan, Core pricing, pros and cons, and who it fits.
+Link: https://thetoolstackreviews.com/tools/replit.html
+Tagged topics: AI coding tools · App builder · No code development · Startup tools · Web development
+
+==================================================
 ==================================================
 BOARD DESCRIPTIONS (for later — Edit board)
 1. Best AI Tools for Small Business:

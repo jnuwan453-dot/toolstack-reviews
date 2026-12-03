@@ -1,0 +1,37 @@
+name: Add Hub Page Schema
+
+# One-off installer (dispatch only): adds WebPage + BreadcrumbList JSON-LD
+# to the ToolStack hub/utility pages that had none. Idempotent.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  add-schema:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Add schema to hub pages
+        run: python3 scripts/add_hub_schema.py
+
+      - name: Commit changes
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions"
+            git config user.email "github-actions@github.com"
+            git add -A
+            git commit -m "Add WebPage and Breadcrumb schema to hub pages"
+            git push
+          else
+            echo "no changes"
+          fi

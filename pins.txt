@@ -16,6 +16,11 @@ PIN IMAGES (open each link, right-click the image, Save image as):
 13. https://thetoolstackreviews.com/images/pin-13-perplexity.png
 14. https://thetoolstackreviews.com/images/pin-14-opus-clip.png
 15. https://thetoolstackreviews.com/images/pin-15-replit.png
+16. https://thetoolstackreviews.com/images/pin-16-clay.png
+17. https://thetoolstackreviews.com/images/pin-17-submagic.png
+18. https://thetoolstackreviews.com/images/pin-18-wispr-flow.png
+19. https://thetoolstackreviews.com/images/pin-19-bolt-new.png
+20. https://thetoolstackreviews.com/images/pin-20-granola.png
 
 ==================================================
 PIN 1
@@ -130,6 +135,46 @@ Title: Replit Review: Describe an App, Watch It Get Built
 Description: Replit's Agent turns a chat description into a working, hosted app — code, database and deployment included, all in the browser with no local setup. See the free Starter plan, Core pricing, pros and cons, and who it fits.
 Link: https://thetoolstackreviews.com/tools/replit.html
 Tagged topics: AI coding tools · App builder · No code development · Startup tools · Web development
+
+==================================================
+PIN 16
+Board: Marketing Automation Workflows
+Title: Clay Review: Prospect Data From 150+ Providers in One Table
+Description: Clay builds prospect lists in spreadsheet-style tables and enriches every row across 150+ data providers, with AI research agents working inside the same table. See the free tier, Launch pricing at $185/month, pros and cons, and who it fits.
+Link: https://thetoolstackreviews.com/tools/clay.html
+Tagged topics: Lead generation · Sales prospecting · GTM tools · Marketing automation · B2B data
+
+==================================================
+PIN 17
+Board: AI Video, Voice & Image Tools
+Title: Submagic Review: Animated Captions That Make Shorts Travel
+Description: Submagic turns raw talking-head footage into postable shorts with animated word-by-word captions in 118 languages, auto cuts, B-roll and zooms. See the free trial, Starter pricing at $19/month, pros and cons. Note: no free plan — trial only.
+Link: https://thetoolstackreviews.com/tools/submagic.html
+Tagged topics: AI captions · YouTube Shorts · TikTok tools · Video editing · Content creator tools
+
+==================================================
+PIN 18
+Board: AI Tools for Freelancers & Creators
+Title: Wispr Flow Review: Dictate Clean Text in Any App
+Description: Wispr Flow is system-wide AI dictation that turns speech into clean, formatted text in any app — email, docs, chat and code editors — on Mac, Windows, iPhone and Android. See the free tier, Pro at $15/month, pros and cons.
+Link: https://thetoolstackreviews.com/tools/wispr-flow.html
+Tagged topics: AI dictation · Voice typing · Productivity tools · Freelance tools · Writing tools
+
+==================================================
+PIN 19
+Board: Best AI Tools for Small Business
+Title: Bolt.new Review: Build and Ship Apps From Your Browser
+Description: Bolt.new generates, edits, runs and deploys full-stack apps entirely in your browser — and you keep a real, exportable codebase. See the free plan with 1M tokens a month, Pro at $25/month, pros and cons.
+Link: https://thetoolstackreviews.com/tools/bolt-new.html
+Tagged topics: AI app builder · No code tools · Web development · Startup tools · Small business tools
+
+==================================================
+PIN 20
+Board: AI Tools for Freelancers & Creators
+Title: Granola Review: Meeting Notes Without a Bot Joining
+Description: Granola transcribes meetings from your own device — no bot joins the call — and weaves your rough notes into a structured summary. See the free Basic plan, Business at $14/user/month, pros and cons, and who it fits.
+Link: https://thetoolstackreviews.com/tools/granola.html
+Tagged topics: AI meeting notes · Meeting productivity · Freelance tools · Remote work · Note taking
 
 ==================================================
 ==================================================

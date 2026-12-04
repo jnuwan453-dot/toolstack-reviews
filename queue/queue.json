@@ -7,7 +7,11 @@
     "hub": "best-tools.html",
     "image": "chatgpt-google-sheets-hook.jpg",
     "status": "published",
-    "published_on": "2026-12-02"
+    "published_on": "2026-12-02",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-01",
+    "approval_note": "Status synced to live repo (Phase 0, 2026-12-04): published on its scheduled date as part of the originally approved 23-article schedule."
   },
   {
     "date": "2026-12-03",
@@ -17,7 +21,11 @@
     "hub": "best-tools.html",
     "image": "n8n-lead-follow-up-hook.jpg",
     "status": "published",
-    "published_on": "2026-12-03"
+    "published_on": "2026-12-03",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-01",
+    "approval_note": "Status synced to live repo (Phase 0, 2026-12-04): published on its scheduled date as part of the originally approved 23-article schedule."
   },
   {
     "date": "2026-12-04",
@@ -27,7 +35,11 @@
     "hub": "best-tools.html",
     "image": "ai-content-workflow-hook.jpg",
     "status": "published",
-    "published_on": "2026-12-04"
+    "published_on": "2026-12-04",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "FLAGGED: went live 2026-12-04 via the GitHub workflow AFTER the review hold — Nuwan never reviewed/OK'd this article. approved left FALSE to record that. Keep-or-remove is Nuwan's pending decision."
   },
   {
     "date": "2026-12-07",
@@ -36,7 +48,11 @@
     "article_file": "copy-ai-review.html",
     "hub": "best-tools.html",
     "image": "copy-ai-review-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-08",
@@ -45,7 +61,11 @@
     "article_file": "surfer-seo-review.html",
     "hub": "best-tools.html",
     "image": "surfer-seo-review-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-09",
@@ -54,7 +74,11 @@
     "article_file": "elevenlabs-review.html",
     "hub": "best-tools.html",
     "image": "elevenlabs-review-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-10",
@@ -63,7 +87,11 @@
     "article_file": "descript-review.html",
     "hub": "best-tools.html",
     "image": "descript-review-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-11",
@@ -72,7 +100,11 @@
     "article_file": "pictory-review.html",
     "hub": "best-tools.html",
     "image": "pictory-review-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-14",
@@ -81,7 +113,11 @@
     "article_file": "best-ai-tools-for-realtors.html",
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-realtors-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-15",
@@ -90,7 +126,11 @@
     "article_file": "best-ai-tools-for-teachers.html",
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-teachers-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-16",
@@ -99,7 +139,11 @@
     "article_file": "best-ai-tools-for-ecommerce.html",
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-ecommerce-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-17",
@@ -108,7 +152,11 @@
     "article_file": "best-crm-software-for-small-business.html",
     "hub": "best-tools.html",
     "image": "best-crm-software-for-small-business-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-18",
@@ -117,7 +165,11 @@
     "article_file": "best-email-marketing-tools.html",
     "hub": "best-tools.html",
     "image": "best-email-marketing-tools-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-21",
@@ -126,7 +178,12 @@
     "article_file": "make-vs-n8n.html",
     "hub": "comparisons.html",
     "image": "make-vs-n8n-hook.jpg",
-    "status": "queued"
+    "status": "published",
+    "published_note": "Published early 2026-12-03 as audit fix #2 (Nuwan approved); Dec 21-23 publish crons removed 2026-12-03 to prevent stale-pack overwrite.",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-03",
+    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there."
   },
   {
     "date": "2026-12-22",
@@ -135,7 +192,12 @@
     "article_file": "chatgpt-vs-gemini.html",
     "hub": "comparisons.html",
     "image": "chatgpt-vs-gemini-hook.jpg",
-    "status": "queued"
+    "status": "published",
+    "published_note": "Published early 2026-12-03 as audit fix #2 (Nuwan approved); Dec 21-23 publish crons removed 2026-12-03 to prevent stale-pack overwrite.",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-03",
+    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there."
   },
   {
     "date": "2026-12-23",
@@ -144,7 +206,12 @@
     "article_file": "elevenlabs-vs-murf.html",
     "hub": "comparisons.html",
     "image": "elevenlabs-vs-murf-hook.jpg",
-    "status": "queued"
+    "status": "published",
+    "published_note": "Published early 2026-12-03 as audit fix #2 (Nuwan approved); Dec 21-23 publish crons removed 2026-12-03 to prevent stale-pack overwrite.",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-03",
+    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there."
   },
   {
     "date": "2026-12-24",
@@ -153,7 +220,11 @@
     "article_file": "hubspot-alternatives.html",
     "hub": "best-tools.html",
     "image": "hubspot-alternatives-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-25",
@@ -162,7 +233,11 @@
     "article_file": "notion-alternatives.html",
     "hub": "best-tools.html",
     "image": "notion-alternatives-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-28",
@@ -171,7 +246,11 @@
     "article_file": "automate-invoice-processing-with-ai.html",
     "hub": "best-tools.html",
     "image": "automate-invoice-processing-with-ai-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-29",
@@ -180,7 +259,11 @@
     "article_file": "build-an-ai-customer-support-chatbot.html",
     "hub": "best-tools.html",
     "image": "build-an-ai-customer-support-chatbot-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-30",
@@ -189,7 +272,11 @@
     "article_file": "automate-your-youtube-workflow-with-ai.html",
     "hub": "best-tools.html",
     "image": "automate-your-youtube-workflow-with-ai-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2026-12-31",
@@ -198,7 +285,11 @@
     "article_file": "is-jasper-worth-it.html",
     "hub": "best-tools.html",
     "image": "is-jasper-worth-it-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   },
   {
     "date": "2027-01-01",
@@ -207,6 +298,10 @@
     "article_file": "best-ai-tools-for-youtubers.html",
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-youtubers-hook.jpg",
-    "status": "queued"
+    "status": "queued",
+    "approved": false,
+    "approved_by": null,
+    "approved_on": null,
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
   }
 ]

@@ -3,9 +3,19 @@
 
 Reads queue/queue.json. Payloads live in queue/toolstack-queue.zip:
 each day folder holds the article file, card.html (the hub card) and
-anchor.txt (the href of the hub card to insert after). For every entry
-whose date is today or earlier (Asia/Colombo) and whose status is
-queued:
+anchor.txt (the href of the hub card to insert after).
+
+APPROVAL GATE (added 2026-12-04, permanent fix): an entry publishes
+only when its "approved" field is exactly true — set only after Nuwan
+has seen that article and OK'd it for scheduling. A missing, false or
+any other value means NOT approved (fail-closed): the entry is logged
+as "SKIPPED (not approved)" and left untouched. An article Nuwan has
+OK'd and told Muse to schedule publishes automatically on its date
+with no further asking. KILL SWITCH: if a file named HOLD exists in
+queue/, nothing publishes at all and the run exits 0.
+
+For every approved entry whose date is today or earlier
+(Asia/Colombo) and whose status is queued:
   - article copied to its guides/ or comparisons/ path
   - hero image copied to images/
   - article URL appended to the CURRENT sitemap.xml (never replaced,
@@ -32,6 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 QUEUE_DIR = ROOT / "queue"
 QUEUE_JSON = QUEUE_DIR / "queue.json"
 QUEUE_ZIP = QUEUE_DIR / "toolstack-queue.zip"
+HOLD_FILE = QUEUE_DIR / "HOLD"
 WORK = QUEUE_DIR / "_work"
 SITE = "https://thetoolstackreviews.com"
 
@@ -85,9 +96,17 @@ def main() -> int:
     override = os.environ.get("PUBLISH_DATE")
     today = date.fromisoformat(override) if override else today_local()
     print(f"Publish check for Colombo date: {today.isoformat()}")
+    if HOLD_FILE.exists():
+        print("PUBLISHING ON HOLD — queue/HOLD file present. Nothing published.")
+        return 0
     entries = json.loads(QUEUE_JSON.read_text(encoding="utf-8"))
+    for e in entries:
+        if (e.get("status") == "queued" and e["date"] <= today.isoformat()
+                and e.get("approved") is not True):
+            print(f"SKIPPED (not approved): {e['article']} (due {e['date']})")
     due = [e for e in entries
-           if e.get("status") == "queued" and e["date"] <= today.isoformat()]
+           if e.get("status") == "queued" and e.get("approved") is True
+           and e["date"] <= today.isoformat()]
     if not due:
         print("Nothing due. No changes.")
         return 0

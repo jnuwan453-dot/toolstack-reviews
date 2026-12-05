@@ -1,0 +1,50 @@
+name: RSS Auto-Push
+
+# Watches feed.xml and sends a OneSignal web push for each new article.
+# Mirrors the proven Global Social Hub system (built 2026-12-02 because
+# OneSignal retired its built-in RSS-to-Push feature), including the
+# 2026-12-05 hardening: key-format auto-detection, fingerprint logging
+# and a read-only key validation at the start of every run.
+# Runs entirely on GitHub (owner-controlled), hourly, plus manual dispatch.
+
+on:
+  schedule:
+    - cron: "53 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rss-auto-push
+  cancel-in-progress: false
+
+jobs:
+  rss-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check feed and push new items
+        env:
+          ONESIGNAL_APP_ID: "108c26e9-43e4-4669-af7b-4e314b6247fd"
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: python3 scripts/rss_to_push.py
+
+      - name: Commit updated push state
+        run: |
+          if [[ -n "$(git status --porcelain scripts/push_state.json)" ]]; then
+            git config user.name "github-actions"
+            git config user.email "github-actions@github.com"
+            git add scripts/push_state.json
+            git commit -m "Update RSS push state"
+            git push
+          else
+            echo "push state unchanged"
+          fi

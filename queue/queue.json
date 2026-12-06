@@ -418,5 +418,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 12 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
     "category_hub": "categories/productivity-workspace.html"
+  },
+  {
+    "date": "2026-12-13",
+    "folder": "day28",
+    "article": "guides/perplexity-review.html",
+    "article_file": "perplexity-review.html",
+    "hub": "best-tools.html",
+    "image": "perplexity-review-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 13 first article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/reviews-comparisons.html"
   }
 ]

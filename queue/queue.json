@@ -334,5 +334,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 7 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
     "category_hub": "categories/ai-coding-web-app-builders.html"
+  },
+  {
+    "date": "2026-12-08",
+    "folder": "day22",
+    "article": "guides/best-ai-note-taking-tools.html",
+    "article_file": "best-ai-note-taking-tools.html",
+    "hub": "best-tools.html",
+    "image": "best-ai-note-taking-tools-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 8 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/productivity-workspace.html"
   }
 ]

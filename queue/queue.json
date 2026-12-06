@@ -273,10 +273,10 @@
     "hub": "best-tools.html",
     "image": "build-an-ai-customer-support-chatbot-hook.jpg",
     "status": "queued",
-    "approved": false,
-    "approved_by": null,
-    "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Shown in chat 2026-12-06; title fixed to 56 chars first; Nuwan approved.",
     "category_hub": "categories/business-workflow-automation.html"
   },
   {

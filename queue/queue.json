@@ -376,5 +376,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 10 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
     "category_hub": "categories/productivity-workspace.html"
+  },
+  {
+    "date": "2026-12-11",
+    "folder": "day25",
+    "article": "guides/best-ai-tools-for-social-media.html",
+    "article_file": "best-ai-tools-for-social-media.html",
+    "hub": "best-tools.html",
+    "image": "best-ai-tools-for-social-media-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 11 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/marketing-seo-growth.html"
   }
 ]

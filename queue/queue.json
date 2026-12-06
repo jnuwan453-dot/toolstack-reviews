@@ -404,5 +404,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 12 first article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
     "category_hub": "categories/startup-ai-tools.html"
+  },
+  {
+    "date": "2026-12-12",
+    "folder": "day27",
+    "article": "guides/best-ai-presentation-tools.html",
+    "article_file": "best-ai-presentation-tools.html",
+    "hub": "best-tools.html",
+    "image": "best-ai-presentation-tools-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 12 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/productivity-workspace.html"
   }
 ]

@@ -22,6 +22,14 @@ For every approved entry whose date is today or earlier
     so tools/pages added later are never dropped)
   - card inserted into the CURRENT hub page after the anchor card
   - optional edits.json find/replace pairs applied to the hub
+  - CATEGORY CARD (added 2026-12-06, Nuwan's category rule): if the
+    entry also has a "category_hub" (a categories/*.html page) AND its
+    day folder carries a card2.html (the same card with ../ path
+    prefixes), card2 is inserted into that category page's
+    "Guides & Reviews" grid, immediately after the line containing
+    id="cat-guides". Skipped if the guide link is already on the page;
+    fails loudly if the marker line is missing, so a category page
+    that loses its grid can never silently swallow a card.
   - entry marked published in queue/queue.json
 Fails loudly (exit 1) if an anchor or edit target is missing, so the
 workflow run fails and GitHub notifies the owner instead of silently
@@ -91,6 +99,25 @@ def publish_entry(e, work: Path) -> None:
                         f"edit target not found in {e['hub']}: {find[:60]}")
                 hub = hub.replace(find, repl, 1)
         hub_path.write_text(hub, encoding="utf-8")
+    # category hub: if the entry names one and the pack carries card2.html,
+    # insert the card into the category page's Guides & Reviews grid,
+    # immediately after the id="cat-guides" marker line
+    category_hub = e.get("category_hub")
+    card2_file = folder / "card2.html"
+    if category_hub and card2_file.exists():
+        cat_path = ROOT / category_hub
+        cat_html = cat_path.read_text(encoding="utf-8")
+        if f'href="../{e["article"]}"' not in cat_html:
+            card2 = card2_file.read_text(encoding="utf-8").strip("\n")
+            lines = cat_html.split("\n")
+            idx = [i for i, l in enumerate(lines) if 'id="cat-guides"' in l]
+            if len(idx) != 1:
+                raise RuntimeError(
+                    f'cat-guides marker found {len(idx)} times in '
+                    f'{category_hub} — refusing to guess; '
+                    f'category page left unchanged')
+            lines.insert(idx[0] + 1, card2)
+            cat_path.write_text("\n".join(lines), encoding="utf-8")
 
 def main() -> int:
     override = os.environ.get("PUBLISH_DATE")

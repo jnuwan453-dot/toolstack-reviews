@@ -320,5 +320,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Shown in chat 2026-12-06; title fixed to 57 chars first; Nuwan approved.",
     "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-07",
+    "folder": "day21",
+    "article": "guides/best-ai-coding-tools-for-beginners.html",
+    "article_file": "best-ai-coding-tools-for-beginners.html",
+    "hub": "best-tools.html",
+    "image": "best-ai-coding-tools-for-beginners-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 7 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/ai-coding-web-app-builders.html"
   }
 ]

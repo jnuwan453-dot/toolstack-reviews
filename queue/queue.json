@@ -362,5 +362,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 9 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
     "category_hub": "categories/ai-coding-web-app-builders.html"
+  },
+  {
+    "date": "2026-12-10",
+    "folder": "day24",
+    "article": "guides/automate-meeting-notes-with-ai.html",
+    "article_file": "automate-meeting-notes-with-ai.html",
+    "hub": "best-tools.html",
+    "image": "automate-meeting-notes-with-ai-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 10 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/productivity-workspace.html"
   }
 ]

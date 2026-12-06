@@ -432,5 +432,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 13 first article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
     "category_hub": "categories/reviews-comparisons.html"
+  },
+  {
+    "date": "2026-12-13",
+    "folder": "day29",
+    "article": "guides/best-ai-video-generators.html",
+    "article_file": "best-ai-video-generators.html",
+    "hub": "best-tools.html",
+    "image": "best-ai-video-generators-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 13 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/ai-video-audio-content.html"
   }
 ]

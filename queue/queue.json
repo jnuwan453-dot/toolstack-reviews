@@ -390,5 +390,19 @@
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 11 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
     "category_hub": "categories/marketing-seo-growth.html"
+  },
+  {
+    "date": "2026-12-12",
+    "folder": "day26",
+    "article": "guides/best-ai-tools-for-startups.html",
+    "article_file": "best-ai-tools-for-startups.html",
+    "hub": "best-tools.html",
+    "image": "best-ai-tools-for-startups-hook.jpg",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Fresh Dec 12 first article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
+    "category_hub": "categories/startup-ai-tools.html"
   }
 ]

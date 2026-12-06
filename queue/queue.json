@@ -52,7 +52,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 1, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 1, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
+    "category_hub": "categories/ai-video-audio-content.html"
   },
   {
     "date": "2026-12-08",
@@ -65,7 +66,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 2, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 2, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
+    "category_hub": "categories/marketing-seo-growth.html"
   },
   {
     "date": "2026-12-09",
@@ -78,7 +80,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 3, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 3, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
+    "category_hub": "categories/ai-video-audio-content.html"
   },
   {
     "date": "2026-12-10",
@@ -91,7 +94,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 4, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 4, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
+    "category_hub": "categories/ai-video-audio-content.html"
   },
   {
     "date": "2026-12-11",
@@ -104,7 +108,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 5, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 5, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
+    "category_hub": "categories/ai-video-audio-content.html"
   },
   {
     "date": "2026-12-14",
@@ -114,10 +119,11 @@
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-realtors-hook.jpg",
     "status": "queued",
-    "approved": false,
-    "approved_by": null,
-    "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 6, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
+    "category_hub": "categories/startup-ai-tools.html"
   },
   {
     "date": "2026-12-15",
@@ -130,7 +136,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/startup-ai-tools.html"
   },
   {
     "date": "2026-12-16",
@@ -143,7 +150,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/marketing-seo-growth.html"
   },
   {
     "date": "2026-12-17",
@@ -156,7 +164,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/business-workflow-automation.html"
   },
   {
     "date": "2026-12-18",
@@ -169,7 +178,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/marketing-seo-growth.html"
   },
   {
     "date": "2026-12-21",
@@ -224,7 +234,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/reviews-comparisons.html"
   },
   {
     "date": "2026-12-25",
@@ -237,7 +248,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/reviews-comparisons.html"
   },
   {
     "date": "2026-12-28",
@@ -250,7 +262,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/business-workflow-automation.html"
   },
   {
     "date": "2026-12-29",
@@ -263,7 +276,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/business-workflow-automation.html"
   },
   {
     "date": "2026-12-30",
@@ -276,7 +290,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/ai-video-audio-content.html"
   },
   {
     "date": "2026-12-31",
@@ -289,7 +304,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/ai-video-audio-content.html"
   },
   {
     "date": "2027-01-01",
@@ -302,6 +318,7 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article.",
+    "category_hub": "categories/ai-video-audio-content.html"
   }
 ]

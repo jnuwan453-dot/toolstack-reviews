@@ -49,10 +49,10 @@
     "hub": "best-tools.html",
     "image": "copy-ai-review-hook.jpg",
     "status": "queued",
-    "approved": false,
-    "approved_by": null,
-    "approved_on": null,
-    "approval_note": "Unreviewed — part of the Dec 7 2026–Jan 1 2027 batch Nuwan ordered held on 2026-12-04 until he reviews each article. Must never publish until he OKs this specific article."
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 1, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day."
   },
   {
     "date": "2026-12-08",

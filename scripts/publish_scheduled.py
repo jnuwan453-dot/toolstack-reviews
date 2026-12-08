@@ -10,7 +10,7 @@ only when its "approved" field is exactly true — set only after Nuwan
 has seen that article and OK'd it for scheduling. A missing, false or
 any other value means NOT approved (fail-closed): the entry is logged
 as "SKIPPED (not approved)" and left untouched. An article Nuwan has
-OK'd and told Muse to schedule publishes automatically on its date
+OK'd for scheduling publishes automatically on its date
 with no further asking. KILL SWITCH: if a file named HOLD exists in
 queue/, nothing publishes at all and the run exits 0.
 

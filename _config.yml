@@ -1,0 +1,5 @@
+# Internal working files are kept in the repository for the site's
+# automation workflows, but they are not part of the public website.
+exclude:
+  - scripts
+  - queue

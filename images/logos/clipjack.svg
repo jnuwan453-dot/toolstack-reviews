@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset=".45" stop-color="#ff7a3c"/><stop offset=".78" stop-color="#ff2e93"/><stop offset="1" stop-color="#7a3cff"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="#0a0a0c"/>
+  <text x="62" y="58" text-anchor="end" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="34" fill="url(#g)" transform="rotate(-5 32 32)">30</text>
+  <g transform="rotate(-5 32 32)" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="22" fill="#fff" stroke="#0a0a0c" stroke-width="5" paint-order="stroke" stroke-linejoin="round">
+    <text x="4" y="24">clip</text>
+    <text x="9" y="43">jack</text>
+  </g>
+</svg>

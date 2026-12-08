@@ -94,6 +94,178 @@
 </div>
 </div></div>
 
+<section style="padding-top:24px"><div class="container">
+<div class="cta-box" id="hero-signup">
+<h2>Get the free Small Business AI Starter Stack checklist</h2>
+<p>A short email when a new review, comparison, or automation guide goes live. No spam, no selling your address, unsubscribe any time.</p>
+<span class="magnet">Free when you join: <strong>The Small Business AI Starter Stack</strong> — a one-page checklist of the first tools a small business should set up, in order.</span>
+<!-- Google sign-in (hero band — same Worker/offer as the bottom signup box, unique element IDs) -->
+<div class="g-signin" style="margin:0 0 14px">
+  <div id="g-signin-button-hero"></div>
+  <p id="g-signin-msg-hero" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
+  <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox. Signing up is only for the newsletter — a short email when a new review, comparison, or automation guide goes live.</p>
+</div>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_HERO_CONFIG = {
+    offer: "ts-newsletter",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninHeroShowMsg(text) {
+    var m = document.getElementById("g-signin-msg-hero");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninHeroOnCredential(response) {
+    gSigninHeroShowMsg("Almost done — sending your confirmation email\u2026");
+    fetch(GSIGNIN_HERO_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_HERO_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninHeroShowMsg("Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninHeroShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninHeroShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninHeroShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_HERO_CONFIG.clientId,
+      callback: gSigninHeroOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button-hero"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+<!-- /Google sign-in (hero band) -->
+<div id="mlb2-49336128" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49336128">
+      <div class="ml-form-align-center ">
+        <div class="ml-form-embedWrapper embedForm">
+
+          <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/205678626873542074/subscribe" data-code="" method="post" target="_blank">
+              <div class="ml-form-formContent">
+
+                  <div class="ml-form-fieldRow ml-last-item">
+                    <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+
+                      <!-- input -->
+                      <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Email" autocomplete="email">
+                      <!-- /input -->
+
+                    </div>
+                  </div>
+
+              </div>
+
+<div class="ml-form-recaptcha ml-validate-required" style="float: left;">
+                <style type="text/css">
+  .ml-form-recaptcha {
+    margin-bottom: 20px;
+  }
+
+  .ml-form-recaptcha.ml-error iframe {
+    border: solid 1px #ff0000;
+  }
+
+  @media screen and (max-width: 480px) {
+    .ml-form-recaptcha {
+      width: 220px!important
+    }
+    .g-recaptcha {
+      transform: scale(0.78);
+      -webkit-transform: scale(0.78);
+      transform-origin: 0 0;
+    }
+  }
+</style>
+  <script src="https://www.google.com/recaptcha/api.js"></script>
+  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+</div>
+
+              <input type="hidden" name="ml-submit" value="1">
+
+              <div class="ml-form-embedSubmit">
+
+                  <button type="submit" class="primary">Get the free checklist</button>
+
+                <button disabled="disabled" style="display: none;" type="button" class="loading">
+                  <div class="ml-form-embedSubmitLoad"></div>
+                  <span class="sr-only">Loading...</span>
+                </button>
+              </div>
+
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+
+          <div class="ml-form-successBody row-success" style="display: none">
+
+            <div class="ml-form-successContent">
+
+                <h4>Thank you!</h4>
+
+                  <p>You have successfully joined our subscriber list.</p>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <script>
+    function ml_webform_success_49336128() {
+      var $ = ml_jQuery || jQuery;
+      $('.ml-subscribe-form-49336128 .row-success').show();
+      $('.ml-subscribe-form-49336128 .row-form').hide();
+    }
+      </script>
+
+      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+        <script>
+            fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205678626873542074/takel")
+        </script>
+
+    <style type="text/css">
+      /* ToolStack CTA-box fit — overrides for the MailerLite embed */
+      #mlb2-49336128.ml-form-embedContainer{display:flow-root;margin:18px 0 0;width:100%!important}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-align-center{text-align:left}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper{background-color:transparent!important;border:none!important;display:block!important;width:100%!important;max-width:560px!important}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody{padding:0!important}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent{margin:0 0 14px 0}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input{border-radius:10px!important;padding:12px 14px!important;font-size:16px!important}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-recaptcha{margin-bottom:14px}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit{margin:0}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button{background:var(--grad)!important;color:#fff!important;border-radius:10px!important;padding:12px 22px!important;font-size:16px!important;width:auto!important;min-width:230px}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4{color:#fff!important;font-size:22px!important}
+      #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p{color:#c7d2e0!important}
+    </style>
+<p class="cta-note">Join free — the Starter Stack checklist is yours on the next page after you sign up. One short email when something new publishes; unsubscribe any time.</p>
+</div>
+</div></section>
+
 <section style="padding-top:8px"><div class="container">
 <h2>Trending this month</h2>
 <p class="section-intro">The tools people are searching for most right now. Trending reflects search demand, not a verdict — full reviews of each tool are in progress.</p>

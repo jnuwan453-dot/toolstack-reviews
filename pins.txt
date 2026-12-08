@@ -21,6 +21,13 @@ PIN IMAGES (open each link, right-click the image, Save image as):
 18. https://thetoolstackreviews.com/images/pin-18-wispr-flow.png
 19. https://thetoolstackreviews.com/images/pin-19-bolt-new.png
 20. https://thetoolstackreviews.com/images/pin-20-granola.png
+21. https://thetoolstackreviews.com/images/pin-21-surfer.png
+22. https://thetoolstackreviews.com/images/pin-22-note-taking.png
+23. https://thetoolstackreviews.com/images/pin-23-copy-ai.png
+24. https://thetoolstackreviews.com/images/pin-24-coding-beginners.png
+25. https://thetoolstackreviews.com/images/pin-25-chatgpt.png
+26. https://thetoolstackreviews.com/images/pin-26-elevenlabs.png
+27. https://thetoolstackreviews.com/images/pin-27-n8n.png
 
 ==================================================
 PIN 1
@@ -175,6 +182,67 @@ Title: Granola Review: Meeting Notes Without a Bot Joining
 Description: Granola transcribes meetings from your own device — no bot joins the call — and weaves your rough notes into a structured summary. See the free Basic plan, Business at $14/user/month, pros and cons, and who it fits.
 Link: https://thetoolstackreviews.com/tools/granola.html
 Tagged topics: AI meeting notes · Meeting productivity · Freelance tools · Remote work · Note taking
+
+==================================================
+PIN 21
+Board: AI Writing Tools & Content Tips
+Title: Surfer Dropped "SEO" From Its Name — Is the New AI Search Tool Worth $182 a Month?
+Description: Surfer is no longer just the tool that scored your drafts against Google. It now tracks whether ChatGPT, Gemini, Perplexity and Google's AI answers cite your brand — but that feature is split across the pricing tiers in a way that matters. Discovery starts at $49 a month billed yearly with no AI prompt tracking at all, Standard tracks 25 prompts weekly on ChatGPT only, and daily tracking across all five AI engines only starts at Pro, $182 a month billed yearly. Our full review breaks down every plan, the pros and cons, and who should skip it entirely. Which matters more for your content now — ranking on Google, or getting cited by AI?
+Link: https://thetoolstackreviews.com/guides/surfer-seo-review.html
+Tagged topics: SEO tools · AI search · Content optimization · Surfer SEO · AI tools
+
+==================================================
+PIN 22
+Board: AI Tools for Freelancers & Creators
+Title: Stop Typing Your Meetings — 6 AI Note-Taking Tools Compared: Which One Fits Your Calls?
+Description: The meeting ends, and the notes are already written. These 6 tools record, transcribe and summarize your calls — compared on how they capture, what the free tiers really allow, and where your words end up afterwards. Fathom offers unlimited free recordings and transcriptions for individuals, Fireflies builds a searchable meeting library for teams from $10 a seat a month, Granola skips the meeting bot entirely, and Notion AI and Mem put the intelligence inside your notebook instead. Prices and free tiers checked December 2026. Which would you trust to write up your next meeting?
+Link: https://thetoolstackreviews.com/guides/best-ai-note-taking-tools.html
+Tagged topics: AI note taking · Meeting notes · Productivity tools · AI tools · Remote work
+
+==================================================
+PIN 23
+Board: AI Writing Tools & Content Tips
+Title: Copy.ai Pricing, Decoded: The Copy Tool Grew Up — Now a $1,000-a-Month Platform
+Description: Copy.ai is no longer the cheap copywriting tool with a free plan. It is now a go-to-market platform: Chat from $24 a month billed annually covers 5 seats with unlimited words, workflow plans start at $1,000 a month, and there is no free plan at all. Our full review breaks down all 5 plans, the pros and cons, and who should skip it entirely. Save this before you pay — are you budgeting for the tool Copy.ai used to be, or the one it is now?
+Link: https://thetoolstackreviews.com/guides/copy-ai-review.html
+Tagged topics: AI writing tools · Copywriting tools · Marketing automation · SaaS pricing · AI tools for business
+Alt text: Sunlit marketing desk with a blank laptop and open notebook, Copy.ai logo in a white badge with gold glow, headline "Copy.ai Pricing, Decoded" and an inside-the-guide checklist panel — ToolStack Reviews pin
+
+==================================================
+PIN 24
+Board: Best AI Tools for Small Business
+Title: Best AI Coding Tools for Beginners: 6 Picks That All Start Free
+Description: You no longer need to learn to code before you build something. These 6 tools split into two camps — browser builders like Bolt, Lovable and Replit that turn a plain-English description into a working app, and AI editors like GitHub Copilot and Cursor that teach you real coding as you go. Every pick starts free, with entry prices checked in December 2026. Save this for your first build — which camp fits your project?
+Link: https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html
+Tagged topics: AI coding tools · Learn to code · No code app builder · Beginner tech · Startup tools
+Alt text: Cozy desk with a laptop showing soft abstract colours and headphones, Bolt, Lovable and Replit logos in white badges on a navy panel, headline "Build Your First App" — ToolStack Reviews pin
+
+==================================================
+PIN 25
+Board: ChatGPT Tips & AI Tutorials
+Title: ChatGPT Plans Compared: Free vs Go $8 vs Plus $20 vs Pro $100+ — Which Fits You?
+Description: ChatGPT's free tier includes unlimited text chats, image creation and even limited Codex access — but the caps hide in the details. Go costs $8 a month, Plus $20 adds projects, custom GPTs and deep research, and Pro starts at $100. Our profile compares every tier side by side with verified pricing, pros and cons, checked November 2026. Save this before you upgrade — are you paying for limits you never hit?
+Link: https://thetoolstackreviews.com/tools/chatgpt.html
+Tagged topics: ChatGPT · ChatGPT pricing · AI tools · AI subscription · Productivity tools
+Alt text: Minimal premium workspace with a laptop, phone and ceramic vase under a navy header panel, ChatGPT logo in a white badge with gold glow and four plan chips — Free, Go $8, Plus $20, Pro $100+ — ToolStack Reviews pin
+
+==================================================
+PIN 26
+Board: AI Video, Voice & Image Tools
+Title: ElevenLabs Plans Explained: A Voice Studio in Your Browser, From $5 a Month
+Description: ElevenLabs turns text into studio-grade voiceovers — and clones voices too. The free plan includes 10,000 credits a month, Starter from $5 a month billed yearly adds a commercial license and instant voice cloning, and Creator unlocks professional voice cloning. Our profile covers every tier with verified pricing, pros and cons. Save this for your next voiceover — what would you narrate first?
+Link: https://thetoolstackreviews.com/tools/elevenlabs.html
+Tagged topics: AI voice generator · Text to speech · Voice cloning · Podcast tools · AI audio tools
+Alt text: Professional podcast studio with a boom microphone, headphones and mixer in warm lamplight, ElevenLabs logo in a white badge and an inside-the-guide plan checklist panel — ToolStack Reviews pin
+
+==================================================
+PIN 27
+Board: Marketing Automation Workflows
+Title: n8n Review: Automate It Once — Free Self-Hosted, Cloud From €20 a Month
+Description: n8n is the workflow automation tool that charges per execution, not per step — and its self-hosted Community Edition is completely free. Connect 400+ apps, add AI agents and custom code in the same visual builder. Cloud plans start at €20 a month billed annually. Our profile breaks down every plan, the pros and cons, checked November 2026. Save this workflow starter — which repetitive task would you automate first?
+Link: https://thetoolstackreviews.com/tools/n8n.html
+Tagged topics: Workflow automation · n8n · Marketing automation · Business automation · AI agents
+Alt text: Evening workspace with a monitor showing a glowing node network diagram, n8n logo in a white badge over a navy bottom sheet, headline "Automate It Once. It Runs Forever." — ToolStack Reviews pin
 
 ==================================================
 ==================================================

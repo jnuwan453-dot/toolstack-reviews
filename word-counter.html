@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word Counter — Free Word &amp; Character Counter</title>
+<meta name="description" content="Count words, characters, sentences, and reading time as you type — a free counter for drafts, captions, essays, and scripts that never uploads your text.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="Word Counter — Free Word &amp; Character Counter">
+<meta property="og:description" content="Count words, characters, sentences, and reading time as you type — a free counter for drafts, captions, essays, and scripts that never uploads your text.">
+<meta property="og:url" content="https://thetoolstackreviews.com/word-counter.html">
+<meta property="og:image" content="https://thetoolstackreviews.com/images/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Word Counter — Free Word &amp; Character Counter">
+<meta name="twitter:description" content="Count words, characters, sentences, and reading time as you type — a free counter for drafts, captions, essays, and scripts that never uploads your text.">
+<link rel="canonical" href="https://thetoolstackreviews.com/word-counter.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+    });
+  });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://thetoolstackreviews.com/word-counter.html",
+  "url": "https://thetoolstackreviews.com/word-counter.html",
+  "name": "Word & Character Counter — ToolStack Reviews",
+  "description": "Count words, characters, sentences, and reading time as you type — a free counter for drafts, captions, essays, and scripts that never uploads your text.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (web browser)",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "ToolStack Reviews",
+    "url": "https://thetoolstackreviews.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Word & Character Counter", "item": "https://thetoolstackreviews.com/word-counter.html"}
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><img src="favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="tools.html">Tools Directory</a>
+      <a href="best-tools.html">Best Tools</a>
+      <a href="comparisons.html">Comparisons</a>
+      <a href="deals.html">Deals</a>
+      <a href="tool-finder.html">Tool Finder</a>
+      <a href="review-methodology.html">Methodology</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-hero band"><div class="container">
+<h1>Word &amp; Character Counter</h1>
+<p>Paste your draft below — a blog post, a caption, an essay, a video script — and watch the counts update as you type. No signup, no upload: the counting happens in your browser, and your text never leaves this page.</p>
+</div></div>
+<section style="padding-top:18px"><div class="container">
+<div class="calc-wrap">
+  <div class="calc-panel">
+    <div class="field">
+      <label for="wc-text">Your text</label>
+      <textarea id="wc-text" rows="12" placeholder="Start typing, or paste your text here…" style="width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;font-size:1rem;background:#fff;font-family:inherit"></textarea>
+      <p class="hint">Tip: paste a full draft to check its length, then trim it right here and watch the reading time fall.</p>
+    </div>
+    <div class="cta-row">
+      <button type="button" class="btn" id="wc-copy">Copy counts</button>
+      <button type="button" class="btn secondary" id="wc-clear" style="color:var(--text);border-color:var(--border)">Clear text</button>
+      <span id="wc-copied" style="font-weight:700;color:var(--green)" hidden>Copied ✓</span>
+    </div>
+  </div>
+  <div class="calc-out" aria-live="polite">
+    <h3 style="margin-top:0">Your counts</h3>
+    <table>
+      <tr><td>Words</td><td id="wc-words">0</td></tr>
+      <tr><td>Characters (with spaces)</td><td id="wc-chars">0</td></tr>
+      <tr><td>Characters (no spaces)</td><td id="wc-chars-ns">0</td></tr>
+      <tr><td>Sentences</td><td id="wc-sentences">0</td></tr>
+      <tr><td>Paragraphs</td><td id="wc-paragraphs">0</td></tr>
+      <tr><td>Reading time</td><td id="wc-reading">0 sec</td></tr>
+      <tr class="total"><td>Speaking time</td><td id="wc-speaking">0 sec</td></tr>
+    </table>
+    <p class="updated" style="margin-top:14px">Reading time assumes an average adult pace of about 200 words per minute; speaking time assumes roughly 130 words per minute, the pace most presenters and voiceover scripts actually land at.</p>
+  </div>
+</div>
+
+<h2 style="margin-top:44px">Why these seven numbers are worth watching</h2>
+<p>A word count on its own is just a number. Put next to the other six, it starts making decisions for you. Character counts decide whether a caption fits a platform's limit or a headline fits a search result. Sentence and paragraph counts quietly reveal whether a draft reads easily or drags — long unbroken paragraphs are the first thing tired readers skim past. And the two time estimates answer the question every scriptwriter, teacher, and presenter actually asks: <em>how long is this when a human has to get through it?</em> A 650-word script is not an abstract length; it is five minutes of someone's attention, and it should be planned like it.</p>
+<p>The speaking-time estimate earns its keep fastest. Video creators routinely write 900-word scripts for "five-minute" videos and then wonder why the recording runs to seven. Podcasters do the same in reverse, underwriting a segment and filling the gap live. Checking the estimate before you record — while trimming is still free — beats discovering the overrun in the edit, when every fix costs ten times as much.</p>
+
+<h2 style="margin-top:36px">How to use this counter, step by step</h2>
+<div class="steps">
+  <div class="step"><h3>1. Paste or type your draft</h3><p>Drop in the whole document, not a sample. Counts update on every keystroke, so you can also write directly in the box.</p></div>
+  <div class="step"><h3>2. Read the row that matters</h3><p>Caption limit? Watch characters. Assignment minimum? Watch words. Recording tomorrow? Watch speaking time.</p></div>
+  <div class="step"><h3>3. Trim against the number</h3><p>Edit in place and watch the estimates move. Cutting 100 words from a script reliably saves about 45 seconds of recording.</p></div>
+  <div class="step"><h3>4. Copy the counts out</h3><p>The Copy counts button formats all seven numbers as plain text — handy for a brief, a client email, or your own production notes.</p></div>
+</div>
+
+<h2 style="margin-top:36px">Length benchmarks worth knowing</h2>
+<p>None of these are rules, but they are the ranges working writers keep coming back to. A focused blog post usually lands between 800 and 1,500 words — long enough to answer a question properly, short enough to hold a reader. A YouTube script runs about 130 words per finished minute, so a ten-minute video wants roughly 1,300 words. An Instagram caption can run to 2,200 characters, but the feed truncates it after the first line or two, which is why the opening sentence does the heavy lifting. A presentation slide should carry a spoken script of about 130–150 words per minute of stage time; if your per-slide counts climb past 200, the audience is listening to an essay, not watching a talk.</p>
+<p>Character counts matter in one more place people forget: search results. Titles much beyond 60 characters and descriptions beyond about 155 are routinely cut off, so a quick paste here before you publish can save your headline from being truncated mid-thought.</p>
+
+<div class="faq-section">
+  <h2>Word counter questions</h2>
+  <h3>Is my text uploaded or stored anywhere?</h3>
+  <p>No. The counting runs entirely in your browser on this page. Nothing is sent to a server, saved, or tracked — close the tab and the text is gone.</p>
+  <h3>How is reading time calculated?</h3>
+  <p>At 200 words per minute, a widely used average for adult silent reading. Fast readers will beat it; dense technical text will run longer. Treat it as a planning estimate, not a stopwatch.</p>
+  <h3>What counts as a word?</h3>
+  <p>Any run of characters separated by spaces — so "well-known" counts as one word, and numbers count too. That matches how most editors, platforms, and assignment briefs count.</p>
+  <h3>Why does my sentence count look off?</h3>
+  <p>The counter splits on periods, question marks, and exclamation points. Abbreviations like "e.g." and decimals like "2.5" can add a phantom sentence. For ordinary prose the count is accurate; for abbreviation-heavy text, read it as approximate.</p>
+</div>
+
+<p class="updated" style="margin-top:22px">More free tools from ToolStack Reviews: the <a href="utm-builder.html">UTM Link Builder</a> for trackable campaign links, the <a href="ai-prompt-checklist.html">AI Prompt Checklist Generator</a>, and the <a href="cost-calculator.html">True Cost Calculator</a>.</p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="tools.html">Tools Directory</a></li>
+          <li><a href="best-tools.html">Best Tools</a></li>
+          <li><a href="comparisons.html">Comparisons</a></li>
+          <li><a href="deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="review-methodology.html">Review Methodology</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="submit.html">Submit a Tool</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<script>
+function countText(text){
+  var trimmed = text.trim();
+  var words = trimmed ? trimmed.split(/\s+/).length : 0;
+  var chars = text.length;
+  var charsNoSpaces = text.replace(/\s/g, '').length;
+  var sentences = 0;
+  if (trimmed) {
+    var parts = trimmed.split(/[.!?]+/);
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].trim().length > 0) sentences++;
+    }
+  }
+  var paragraphs = 0;
+  if (trimmed) {
+    var blocks = trimmed.split(/\n\s*\n/);
+    var nonEmpty = [];
+    for (var j = 0; j < blocks.length; j++) {
+      if (blocks[j].trim().length > 0) nonEmpty.push(blocks[j]);
+    }
+    if (nonEmpty.length === 1) {
+      paragraphs = trimmed.split(/\n/).filter(function(l){ return l.trim().length > 0; }).length;
+    } else {
+      paragraphs = nonEmpty.length;
+    }
+  }
+  return {
+    words: words,
+    chars: chars,
+    charsNoSpaces: charsNoSpaces,
+    sentences: sentences,
+    paragraphs: paragraphs,
+    readingSec: Math.round(words / 200 * 60),
+    speakingSec: Math.round(words / 130 * 60)
+  };
+}
+function formatTime(totalSec){
+  if (totalSec <= 0) return '0 sec';
+  var m = Math.floor(totalSec / 60);
+  var s = totalSec % 60;
+  if (m === 0) return s + ' sec';
+  if (s === 0) return m + ' min';
+  return m + ' min ' + s + ' sec';
+}
+var lastCounts = countText('');
+function updateCounts(){
+  var text = document.getElementById('wc-text').value;
+  var c = countText(text);
+  lastCounts = c;
+  document.getElementById('wc-words').textContent = c.words.toLocaleString('en-US');
+  document.getElementById('wc-chars').textContent = c.chars.toLocaleString('en-US');
+  document.getElementById('wc-chars-ns').textContent = c.charsNoSpaces.toLocaleString('en-US');
+  document.getElementById('wc-sentences').textContent = c.sentences;
+  document.getElementById('wc-paragraphs').textContent = c.paragraphs;
+  document.getElementById('wc-reading').textContent = formatTime(c.readingSec);
+  document.getElementById('wc-speaking').textContent = formatTime(c.speakingSec);
+  document.getElementById('wc-copied').hidden = true;
+}
+document.getElementById('wc-text').addEventListener('input', updateCounts);
+document.getElementById('wc-clear').addEventListener('click', function(){
+  document.getElementById('wc-text').value = '';
+  updateCounts();
+  document.getElementById('wc-text').focus();
+});
+document.getElementById('wc-copy').addEventListener('click', function(){
+  var c = lastCounts;
+  var summary = 'Words: ' + c.words + '\n' +
+    'Characters (with spaces): ' + c.chars + '\n' +
+    'Characters (no spaces): ' + c.charsNoSpaces + '\n' +
+    'Sentences: ' + c.sentences + '\n' +
+    'Paragraphs: ' + c.paragraphs + '\n' +
+    'Reading time: ' + formatTime(c.readingSec) + '\n' +
+    'Speaking time: ' + formatTime(c.speakingSec);
+  function done(){ document.getElementById('wc-copied').hidden = false; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(summary).then(done, done);
+  }
+});
+updateCounts();
+</script>
+</body>
+</html>

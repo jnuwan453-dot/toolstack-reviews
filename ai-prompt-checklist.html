@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Prompt Checklist Generator — Pre-Flight Checks</title>
+<meta name="description" content="Pick your task — AI video, article, image, voiceover, or social post — and get a practical pre-flight checklist of the details good prompts never skip.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="AI Prompt Checklist Generator — Pre-Flight Checks">
+<meta property="og:description" content="Pick your task — AI video, article, image, voiceover, or social post — and get a practical pre-flight checklist of the details good prompts never skip.">
+<meta property="og:url" content="https://thetoolstackreviews.com/ai-prompt-checklist.html">
+<meta property="og:image" content="https://thetoolstackreviews.com/images/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Prompt Checklist Generator — Pre-Flight Checks">
+<meta name="twitter:description" content="Pick your task — AI video, article, image, voiceover, or social post — and get a practical pre-flight checklist of the details good prompts never skip.">
+<link rel="canonical" href="https://thetoolstackreviews.com/ai-prompt-checklist.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+    });
+  });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://thetoolstackreviews.com/ai-prompt-checklist.html",
+  "url": "https://thetoolstackreviews.com/ai-prompt-checklist.html",
+  "name": "AI Prompt Checklist Generator — ToolStack Reviews",
+  "description": "Pick your task — AI video, article, image, voiceover, or social post — and get a practical pre-flight checklist of the details good prompts never skip.",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "Any (web browser)",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "ToolStack Reviews",
+    "url": "https://thetoolstackreviews.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"},
+    {"@type": "ListItem", "position": 2, "name": "AI Prompt Checklist Generator", "item": "https://thetoolstackreviews.com/ai-prompt-checklist.html"}
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><img src="favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="tools.html">Tools Directory</a>
+      <a href="best-tools.html">Best Tools</a>
+      <a href="comparisons.html">Comparisons</a>
+      <a href="deals.html">Deals</a>
+      <a href="tool-finder.html">Tool Finder</a>
+      <a href="review-methodology.html">Methodology</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-hero band"><div class="container">
+<h1>AI Prompt Checklist Generator</h1>
+<p>Most weak AI output is not the model's fault — it is a brief that forgot one detail. Pick the job you are about to run, work down the checklist before you prompt, and copy the finished list into your notes or project doc.</p>
+</div></div>
+<section style="padding-top:18px"><div class="container">
+<div class="calc-wrap">
+  <div class="calc-panel">
+    <div class="field">
+      <label for="pc-task">What are you making?</label>
+      <select id="pc-task">
+        <option value="video">AI video (short, reel, or explainer)</option>
+        <option value="article">AI blog article or long-form draft</option>
+        <option value="image">AI image or thumbnail</option>
+        <option value="voiceover">AI voiceover or narration</option>
+        <option value="social">AI social media post or caption</option>
+      </select>
+      <p class="hint">Each task gets its own list — the details that matter for a video are not the ones that matter for a voiceover.</p>
+    </div>
+    <div style="margin:6px 0 14px">
+      <div style="display:flex;justify-content:space-between;font-size:.9rem;font-weight:600;margin:0 0 6px"><span>Pre-flight progress</span><span id="pc-progress-label">0 of 10</span></div>
+      <div style="background:var(--surface-2);border-radius:999px;height:12px;overflow:hidden"><div id="pc-progress-bar" style="background:var(--grad);height:100%;width:0%;border-radius:999px;transition:width .25s ease"></div></div>
+    </div>
+    <div id="pc-list"></div>
+  </div>
+  <div class="calc-out" aria-live="polite">
+    <h3 style="margin-top:0">Take the checklist with you</h3>
+    <p style="margin-top:0">Tick items off as you confirm them in your prompt or brief. When the list is complete — or complete enough — copy it as plain text and paste it wherever the work is tracked: a doc, a project card, a client brief.</p>
+    <div class="cta-row" style="margin-top:14px">
+      <button type="button" class="btn" id="pc-copy">Copy checklist</button>
+      <button type="button" class="btn secondary" id="pc-reset" style="color:var(--text);border-color:var(--border)">Reset</button>
+      <span id="pc-copied" style="font-weight:700;color:var(--green)" hidden>Copied ✓</span>
+    </div>
+    <p class="updated" style="margin-top:14px">Copied checklists keep your ticks: finished items are marked ✓ and open ones ☐, so anyone reading the list later can see exactly what was checked and what was knowingly skipped.</p>
+  </div>
+</div>
+
+<h2 style="margin-top:44px">Why a checklist beats a "perfect prompt"</h2>
+<p>Prompt advice tends to chase a magic sentence — one phrasing that supposedly unlocks great output. In practice, output quality tracks something duller: whether the brief contained the ten or so facts the model needed. A video prompt that never names the aspect ratio gets a beautifully lit clip in the wrong shape. An article prompt that never names the reader gets competent prose aimed at nobody. The model cannot invent the details you withheld; it can only guess them, and its guesses are average by design.</p>
+<p>A checklist moves those details out of your memory and onto the page, where they can be confirmed in thirty seconds. Pilots use checklists not because they forget how to fly, but because the cost of one skipped item is paid at the worst possible moment. AI work has the same shape: the skipped item — the missing negative prompt, the unconfirmed voice rights, the unproofed final draft — is always discovered after generating, editing, or in the worst case publishing. Thirty seconds of ticking is cheaper than any of those.</p>
+
+<h2 style="margin-top:36px">How to use this generator, step by step</h2>
+<div class="steps">
+  <div class="step"><h3>1. Pick the task first</h3><p>Choose the job before you open your AI tool. The list changes completely between tasks, and reading the wrong list is the same as reading none.</p></div>
+  <div class="step"><h3>2. Tick as you confirm, not after</h3><p>Work down the list while your prompt or brief is open. A tick means the detail is actually in the brief — not that you intend to add it later.</p></div>
+  <div class="step"><h3>3. Copy the list into the project</h3><p>Paste the copied checklist into your doc or task card. Next time you repeat this job, the same list is waiting with the same standard.</p></div>
+  <div class="step"><h3>4. Add your own recurring item</h3><p>Every workflow develops one private failure — a font, a file name, a disclosure line. Add yours to the copied list so it becomes part of the routine.</p></div>
+</div>
+
+<h2 style="margin-top:36px">The pattern inside every list</h2>
+<p>Read two or three of the lists back to back and a skeleton shows through. Each one opens with the audience and the destination — who this is for, and where it will appear — because those two facts quietly decide most of the others. Next comes the specification block: dimensions, length, format, the mechanical choices that are painful to change after generation. Then the content checks — accuracy, rights, originality — the items that protect you rather than the output. And each list closes with a human pass: proofread it, watch it, listen to it, because no checklist item substitutes for a person reviewing the finished thing before it ships.</p>
+<p>That closing step is the one people most want to skip, and it is the one the lists defend hardest. AI tools produce fluent output, and fluency is a convincing disguise for error — a wrong price, a mispronounced name, a fact that sounds right. The checklist gets the brief right; the human pass gets the result right. You need both, in that order.</p>
+
+<div class="faq-section">
+  <h2>Checklist questions</h2>
+  <h3>Do I need every box ticked before I prompt?</h3>
+  <p>No — the lists mark the details that most often ruin a run, not a legal requirement. If you knowingly skip one, that is a decision. The checklist's job is to make sure a skip is never an accident.</p>
+  <h3>Can I use the same checklist for different AI tools?</h3>
+  <p>Yes. The items are about the brief, not about any one product's buttons, so the same list works whether you generate in one tool this month and a rival next month.</p>
+  <h3>Why is there no checklist for AI music or code?</h3>
+  <p>These five cover the jobs our readers run most often. The pattern section above shows the skeleton — audience, destination, specs, rights, human pass — so you can draft a list for any other task in the same shape.</p>
+  <h3>Is anything I tick stored or sent anywhere?</h3>
+  <p>No. The checklist runs in your browser; your ticks exist only on this page until you copy them out yourself.</p>
+</div>
+
+<p class="updated" style="margin-top:22px">More free tools from ToolStack Reviews: the <a href="utm-builder.html">UTM Link Builder</a>, the <a href="word-counter.html">Word &amp; Character Counter</a>, and the <a href="cost-calculator.html">True Cost Calculator</a>.</p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="tools.html">Tools Directory</a></li>
+          <li><a href="best-tools.html">Best Tools</a></li>
+          <li><a href="comparisons.html">Comparisons</a></li>
+          <li><a href="deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="review-methodology.html">Review Methodology</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="submit.html">Submit a Tool</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<script>
+var CHECKLISTS = {
+  video: {
+    title: 'AI Video Pre-Flight Checklist',
+    items: [
+      'Name the destination and aspect ratio first: 9:16 for reels and shorts, 16:9 for YouTube, 1:1 for feed posts',
+      'Write the hook as the first 3 seconds — the opening frame and line — before describing anything else',
+      'Describe the subject, setting, and one clear action per clip instead of stacking several actions into one prompt',
+      'Specify camera behavior in plain words: locked-off, slow push-in, tracking shot, or handheld',
+      'State the lighting and mood (soft daylight, warm evening, clean studio) rather than leaving it to chance',
+      'Say what must NOT appear: extra fingers, warped text, logos, watermarks, or background people',
+      'Keep each generated clip short (5–10 seconds) and plan the edit — one idea per clip cuts together cleanly',
+      'Note where captions, title text, and your logo will sit so the subject is not framed underneath them',
+      'Confirm you have the rights for any reference image, face, or voice you upload as a starting point',
+      'Watch the final export start to finish on a phone before publishing — sound on, captions on'
+    ]
+  },
+  article: {
+    title: 'AI Blog Article Pre-Flight Checklist',
+    items: [
+      'Write down the one reader this is for and the single question the article must answer',
+      'Confirm the search intent: guide, comparison, review, or news — and match the format to it',
+      'Set the target length and structure (headings in order) before generating, not after',
+      'List the facts that must be verified against a primary source — prices, dates, specs, names',
+      'Give the tool your real examples, numbers, or experience to include; generic input gives generic output',
+      'State the tone plainly: plain professional US English, no hype words, no filler phrases',
+      'Ask for the counterpoint — limitations, costs, and who should NOT use it — in the first draft, not as an afterthought',
+      'Plan the internal links: 2–4 related pages on your site this article should point to',
+      'Decide the one action the reader should take at the end (read next, try the tool, subscribe)',
+      'Proofread the final draft yourself and fact-check every claim — fluency is not accuracy'
+    ]
+  },
+  image: {
+    title: 'AI Image Pre-Flight Checklist',
+    items: [
+      'Fix the size and aspect ratio for the destination before generating (e.g. 1000×1500 for a pin, 1200×630 for a link preview)',
+      'Describe the subject in concrete nouns — what it is, what it is doing, what surrounds it',
+      'Name the style honestly: photograph, flat illustration, 3D render — and the lighting that goes with it',
+      'Leave clean space where your headline or logo will go; ask for it in the prompt instead of cropping later',
+      'Add a negative list: no text, no watermark, no extra hands or faces, no distorted objects',
+      'If text must appear in the image, keep it to 2–4 words and check every letter in the result',
+      'Use real brand logos from official sources as separate elements — never ask the model to draw a logo',
+      'Generate at least 3 variations and judge them at the size readers will actually see, including thumbnail size',
+      'Check hands, eyes, reflections, and background details at full zoom — errors hide there',
+      'Save the winning file with a descriptive name and add alt text that says what the image shows'
+    ]
+  },
+  voiceover: {
+    title: 'AI Voiceover Pre-Flight Checklist',
+    items: [
+      'Finish and proofread the script first — the voice will faithfully read every typo you leave in',
+      'Check the script length against the target duration (about 130 words per minute of finished audio)',
+      'Mark pronunciations for names, brands, and technical terms — spell tricky words phonetically if needed',
+      'Choose the voice for the audience and topic, then listen to a 15-second sample before generating everything',
+      'Set the pace and tone in words the tool understands: measured, warm, brisk, conversational',
+      'Add pauses deliberately — paragraph breaks and punctuation are the only breath marks the voice gets',
+      'Numbers, dates, and prices: write them the way they should be spoken ("twenty twenty-six", not "2026") if the reading sounds wrong',
+      'Confirm the plan or license actually covers your use — commercial projects usually need a paid tier',
+      'Generate in sections for anything over a few minutes so a single bad line does not cost a full re-run',
+      'Listen to the whole recording once, start to finish, before it goes anywhere near a publish button'
+    ]
+  },
+  social: {
+    title: 'AI Social Post Pre-Flight Checklist',
+    items: [
+      'Name the platform first — a LinkedIn post, a pin description, and a reel caption are three different formats',
+      'Lead with the hook in the first line; on most feeds, nothing after line one is guaranteed to be seen',
+      'Give the tool the specific facts of YOUR post — the result, the number, the lesson — not a topic in the abstract',
+      'Set the length to the platform norm and say it in the prompt (short and punchy beats long and padded)',
+      'Ask for one clear call to action: answer this question, save this, read the full guide — pick exactly one',
+      'Keep hashtags deliberate: a small set of relevant ones, never a block of thirty',
+      'Strip the AI tells before posting: no "delve", no "in today\'s fast-paced world", no emoji on every line',
+      'Check any claim, price, or statistic in the draft against the real thing — captions get screenshotted',
+      'Pair the post with its link or image before drafting the text, so the words describe what is actually attached',
+      'Read it aloud once as a stranger would — if it sounds like an announcement instead of a person, rewrite the opener'
+    ]
+  }
+};
+function currentChecklist(){
+  return CHECKLISTS[document.getElementById('pc-task').value];
+}
+function renderChecklist(){
+  var data = currentChecklist();
+  var wrap = document.getElementById('pc-list');
+  var html = '';
+  for (var i = 0; i < data.items.length; i++) {
+    html += '<label style="display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border:1px solid var(--border);border-radius:10px;margin:0 0 8px;cursor:pointer;background:#fff">' +
+      '<input type="checkbox" class="pc-item" data-idx="' + i + '" style="margin-top:3px;width:17px;height:17px;flex:none">' +
+      '<span style="font-size:.96rem;line-height:1.45">' + data.items[i] + '</span></label>';
+  }
+  wrap.innerHTML = html;
+  var boxes = wrap.querySelectorAll('.pc-item');
+  for (var j = 0; j < boxes.length; j++) {
+    boxes[j].addEventListener('change', updateProgress);
+  }
+  document.getElementById('pc-copied').hidden = true;
+  updateProgress();
+}
+function checklistState(){
+  var data = currentChecklist();
+  var boxes = document.querySelectorAll('.pc-item');
+  var state = [];
+  for (var i = 0; i < data.items.length; i++) {
+    state.push({ text: data.items[i], done: boxes[i] ? boxes[i].checked : false });
+  }
+  return state;
+}
+function updateProgress(){
+  var state = checklistState();
+  var done = 0;
+  for (var i = 0; i < state.length; i++) { if (state[i].done) done++; }
+  document.getElementById('pc-progress-label').textContent = done + ' of ' + state.length;
+  document.getElementById('pc-progress-bar').style.width = (state.length ? Math.round(done / state.length * 100) : 0) + '%';
+}
+document.getElementById('pc-task').addEventListener('change', renderChecklist);
+document.getElementById('pc-reset').addEventListener('click', function(){
+  var boxes = document.querySelectorAll('.pc-item');
+  for (var i = 0; i < boxes.length; i++) { boxes[i].checked = false; }
+  document.getElementById('pc-copied').hidden = true;
+  updateProgress();
+});
+document.getElementById('pc-copy').addEventListener('click', function(){
+  var data = currentChecklist();
+  var state = checklistState();
+  var lines = [data.title, ''];
+  for (var i = 0; i < state.length; i++) {
+    lines.push((state[i].done ? '✓ ' : '☐ ') + state[i].text);
+  }
+  var text = lines.join('\n');
+  function done(){ document.getElementById('pc-copied').hidden = false; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, done);
+  }
+});
+renderChecklist();
+</script>
+</body>
+</html>

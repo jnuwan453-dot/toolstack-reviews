@@ -63,12 +63,13 @@
     "article_file": "surfer-seo-review.html",
     "hub": "best-tools.html",
     "image": "surfer-seo-review-hook.jpg",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 2, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
-    "category_hub": "categories/marketing-seo-growth.html"
+    "category_hub": "categories/marketing-seo-growth.html",
+    "published_on": "2026-12-08"
   },
   {
     "date": "2026-12-09",
@@ -344,12 +345,13 @@
     "article_file": "best-ai-note-taking-tools.html",
     "hub": "best-tools.html",
     "image": "best-ai-note-taking-tools-hook.jpg",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 8 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
-    "category_hub": "categories/productivity-workspace.html"
+    "category_hub": "categories/productivity-workspace.html",
+    "published_on": "2026-12-08"
   },
   {
     "date": "2026-12-09",

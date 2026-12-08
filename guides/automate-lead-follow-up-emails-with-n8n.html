@@ -18,7 +18,7 @@
 <meta property="og:title" content="How to Automate Lead Follow-Ups With n8n — ToolStack Reviews">
 <meta property="og:description" content="Build an n8n workflow that follows up with new leads automatically: instant first email, two polite follow-ups, stops on reply, alerts the owner.">
 <meta property="og:url" content="https://thetoolstackreviews.com/guides/automate-lead-follow-up-emails-with-n8n.html">
-<meta property="og:image" content="https://thetoolstackreviews.com/images/n8n-lead-follow-up-hook.jpg">
+<meta property="og:image" content="https://thetoolstackreviews.com/images/n8n-lead-follow-up-hook.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to Automate Lead Follow-Ups With n8n — ToolStack Reviews">
 <meta name="twitter:description" content="Build an n8n workflow that follows up with new leads automatically: instant first email, two polite follow-ups, stops on reply, alerts the owner.">
@@ -31,7 +31,7 @@
   "@type": "Article",
   "headline": "How to Automate Lead Follow-Up Emails With n8n",
   "description": "Build an n8n workflow that follows up with new leads automatically: instant first email, two polite follow-ups, stops on reply, alerts the owner.",
-  "image": "https://thetoolstackreviews.com/images/n8n-lead-follow-up-hook.jpg",
+  "image": "https://thetoolstackreviews.com/images/n8n-lead-follow-up-hook.webp",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
   "author": {
@@ -153,7 +153,7 @@
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rarr; <a href="../best-tools.html">Guides</a> &rarr; <span>How to Automate Lead Follow-Up Emails With n8n</span></nav>
 <p class="last-updated">Last updated: 3 December 2026</p>
 <div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial is based on n8n&rsquo;s published documentation and the vendor&rsquo;s own pricing page, checked as noted below. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
-<img class="card-img" src="../images/n8n-lead-follow-up-hook.jpg" alt="Guide cover: Your lead won't wait. Answer in minutes — an n8n lead follow-up workflow" width="800" height="600" loading="lazy" style="border-radius:14px;margin-bottom:22px">
+<img class="card-img" src="../images/n8n-lead-follow-up-hook.webp" alt="Guide cover: Your lead won't wait. Answer in minutes — an n8n lead follow-up workflow" width="800" height="600" loading="lazy" style="border-radius:14px;margin-bottom:22px">
 
 <p>Your next lead will not wait for you. They will fill in your form tonight, and by tomorrow morning they will have booked whoever answered first. This guide builds the workflow that makes sure that is you.</p>
 <p>Every small business knows the pattern. A lead fills in your contact form in the evening, the notification lands in a busy inbox, and by the time someone replies the next afternoon, the lead has already booked a competitor who answered within the hour. The uncomfortable truth is that speed matters more than polish: the first business to respond with something helpful usually gets the conversation, and the conversation is what turns into the sale.</p>
@@ -192,7 +192,7 @@
 <p>Add a <strong>Wait</strong> node after the email. In its Resume setting, choose <em>After Time Interval</em> and set an amount and unit — two days is a reasonable first gap for most service businesses. The Wait node pauses that lead&rsquo;s run and resumes it when the time has passed.</p>
 <p>When the wait ends, do not send the next email blindly. Add a <strong>Google Sheets</strong> node that looks up the lead&rsquo;s row (or a CRM node that fetches the contact) and reads the Status field, followed by an <strong>IF</strong> node that checks it. If the lead has replied, the sequence ends there; if not, it continues to the second follow-up. The reply-detection section below explains how that status gets updated.</p>
 
-<img class="card-img" src="../images/sub-2-agents.jpg" alt="AI agents handling routine follow-up tasks" width="800" height="600" loading="lazy" style="border-radius:14px;margin:22px 0">
+<img class="card-img" src="../images/sub-2-agents.webp" alt="AI agents handling routine follow-up tasks" width="800" height="600" loading="lazy" style="border-radius:14px;margin:22px 0">
 <h2>Step 5: Send the second follow-up</h2>
 <p>On the &ldquo;no reply&rdquo; branch of the IF node, add another Gmail or Send Email node. The second message should be shorter than the first and add something — a detail, a relevant example of similar work, a simpler offer — rather than just repeating &ldquo;checking in.&rdquo; For example: <em>&ldquo;Hi Sarah — floating my note back up in case it got buried. We finished a similar kitchen last month where the layout stayed put and the whole job took three weeks, so your project may be simpler than you expect. Still happy to talk it through here: [booking link].&rdquo;</em> After sending, use another Sheets node to set the Status to <em>Follow-up 2 sent</em>, so your records always show where each lead stands.</p>
 

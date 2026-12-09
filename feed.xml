@@ -6,7 +6,23 @@
     <description>Honest AI tool reviews, comparisons and practical guides — real pricing, no hype.</description>
     <language>en-us</language>
     <atom:link href="https://thetoolstackreviews.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 04:30:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:30:00 +0530</lastBuildDate>
+    <item>
+      <title>ElevenLabs Review: Pricing, Voice Cloning and Who It Suits</title>
+      <link>https://thetoolstackreviews.com/guides/elevenlabs-review.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/guides/elevenlabs-review.html</guid>
+      <pubDate>Wed, 09 Dec 2026 04:30:00 +0530</pubDate>
+      <description>ElevenLabs turns text into speech and clones voices. Our review covers every plan from Free to Business (checked December 2026), credits, pros and cons.</description>
+      <media:content url="https://thetoolstackreviews.com/images/elevenlabs-review-hook.webp" medium="image"/>
+    </item>
+    <item>
+      <title>Replit Review: Pricing, Features and Who It Is Really For</title>
+      <link>https://thetoolstackreviews.com/guides/replit-review.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/guides/replit-review.html</guid>
+      <pubDate>Wed, 09 Dec 2026 04:30:00 +0530</pubDate>
+      <description>Replit builds and ships apps from the browser with an AI agent. Our review covers pricing (checked December 2026), features, pros and cons, and who it suits.</description>
+      <media:content url="https://thetoolstackreviews.com/images/replit-review-hook.webp" medium="image"/>
+    </item>
     <item>
       <title>Surfer SEO Review: Pricing, Features and the New AI Search Focus</title>
       <link>https://thetoolstackreviews.com/guides/surfer-seo-review.html</link>

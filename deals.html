@@ -60,6 +60,57 @@
   ]
 }
 </script>
+<style>
+/* ===== Deals page premium pass — 2026-12-09 (page-scoped, visual only) ===== */
+/* Hero band: bigger type, eyebrow pill, ticked highlights, framed photo with stat chip */
+.deals-hero{padding:58px 0 50px}
+.deals-hero h1{font-size:2.55rem;margin:0 0 14px}
+.deals-hero .page-hero-text p{font-size:1.09rem;line-height:1.6;max-width:600px}
+.deals-eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan-bright);background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.35);padding:6px 12px;border-radius:999px;margin:0 0 16px}
+.deals-points{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.deals-points li{position:relative;padding-left:24px;color:#d7e2f2;font-size:.96rem;font-weight:600}
+.deals-points li::before{content:"✓";position:absolute;left:0;top:0;color:var(--cyan-bright);font-weight:800}
+.deals-hero-media{position:relative;flex-shrink:0}
+.deals-hero .page-hero-img{width:360px;max-width:100%}
+.deals-hero-chip{position:absolute;left:14px;bottom:14px;background:rgba(7,13,31,.85);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:.85rem;font-weight:700;padding:8px 13px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.deals-hero-chip strong{color:var(--cyan-bright)}
+@media (max-width:760px){.deals-hero-media{width:100%;max-width:420px}.deals-hero .page-hero-img{width:100%}}
+/* Magnet pill inside this page's CTA boxes: small caps pill instead of a plain box */
+.cta-box .magnet{border-radius:999px;padding:7px 13px;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:rgba(34,211,238,.14);border-color:rgba(34,211,238,.4);color:#a5f3fc}
+/* Cheat-sheet teaser box: copy left, saving stat right */
+.cta-teaser{display:flex;gap:28px;align-items:center;padding:28px 32px}
+.cta-teaser-main{flex:1;min-width:0}
+.cta-teaser h2{margin:10px 0 6px}
+.cta-teaser p{margin:0 0 16px}
+.cta-stat{flex:none;text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px 22px;max-width:195px}
+.cta-stat-num{display:block;font-size:2.3rem;font-weight:800;line-height:1.05;letter-spacing:-.02em;background:linear-gradient(92deg,#7dd3fc,#a78bfa);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#a78bfa}
+.cta-stat-label{display:block;font-size:.82rem;color:#c7d2e0;margin-top:6px;line-height:1.45}
+@media (max-width:640px){.cta-teaser{flex-direction:column;align-items:flex-start;padding:24px}.cta-stat{max-width:none;width:100%}}
+/* Main cheat-sheet CTA: deeper padding, larger headline, hairline ring, anchor offset for the sticky header */
+.cta-box.deals-cta{padding:42px;border:1px solid rgba(255,255,255,.16)}
+.cta-box.deals-cta h2{font-size:1.9rem;margin:12px 0 8px;letter-spacing:-.01em}
+.cta-box.deals-cta>p{font-size:1.02rem}
+#free-cheat-sheet{scroll-margin-top:92px}
+@media (max-width:640px){.cta-box.deals-cta{padding:28px 22px}}
+/* Disclosure: amber edge so the honesty note reads as designed, not default */
+.disclosure-box{border-left:4px solid var(--amber);padding:20px 24px}
+/* Deal cards: gradient edge on hover, larger logo tile, footers aligned across the row */
+.deal-list{gap:18px}
+.deal-card{position:relative;display:flex;flex-direction:column;padding:22px;overflow:hidden}
+.deal-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--accent));opacity:0;transition:opacity .18s ease}
+.deal-card:hover::before{opacity:1}
+.deal-card h3{font-size:1.12rem}
+.deal-card p{flex:1}
+.deal-logo{width:48px;height:48px;border-radius:12px;padding:7px;background:#fff;box-shadow:0 2px 8px rgba(11,21,51,.08)}
+.deal-card .tag.free{padding:4px 11px}
+.visit-link{display:inline-block;transition:transform .15s ease}
+.visit-link:hover{transform:translateX(3px);text-decoration:none}
+/* Saving steps: numbered with the gradient numerals used on the trending cards */
+.steps{counter-reset:save-step}
+.step::before{counter-increment:save-step;content:counter(save-step,decimal-leading-zero);display:block;font-size:1.45rem;font-weight:800;line-height:1;margin:0 0 10px;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--violet)}
+/* Closing pointer to the Tool Finder: soft panel instead of a bare paragraph */
+.deals-next{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -79,19 +130,31 @@
   </div>
 </header>
 <main>
-<div class="page-hero band"><div class="container page-hero-flex">
+<div class="page-hero band deals-hero"><div class="container page-hero-flex">
 <div class="page-hero-text">
+<span class="deals-eyebrow">Deals &amp; Free Tiers</span>
 <h1>Deals &amp; Free Tiers</h1>
 <p>The cheapest tool is often the one you never have to pay for. These are well-known tools with a real free plan — not a 7-day countdown — plus the money-saving tactics we recommend to every small business reader.</p>
+<ul class="deals-points">
+<li>Real free plans — no 7-day countdown</li>
+<li>No credit-card deadline</li>
+<li>Tactics for the tools you do pay for</li>
+</ul>
 </div>
+<div class="deals-hero-media">
 <img class="page-hero-img" src="images/cat-media.webp" alt="A creator workspace screen showing AI media tools and artwork" width="640" height="400" loading="lazy">
+<span class="deals-hero-chip">Free cheat sheet: save up to <strong>$198/mo</strong></span>
+</div>
 </div></div>
 <section style="padding-top:18px"><div class="container">
-<div class="cta-box" style="padding:22px 28px">
+<div class="cta-box cta-teaser">
+<div class="cta-teaser-main">
 <span class="magnet">FREE DOWNLOAD</span>
-<h2 style="margin:10px 0 6px">10 Paid Tools You Can Replace With Free Ones</h2>
-<p style="margin:0 0 14px">Our one-page cheat sheet for freelancers — ten honest swaps, with the free plan that covers the same job. Using all ten could save up to $198/month.</p>
+<h2>10 Paid Tools You Can Replace With Free Ones</h2>
+<p>Our one-page cheat sheet for freelancers — ten honest swaps, with the free plan that covers the same job. Using all ten could save up to $198/month.</p>
 <a class="btn" href="#free-cheat-sheet">Get the free cheat sheet →</a>
+</div>
+<div class="cta-stat"><span class="cta-stat-num">$198</span><span class="cta-stat-label">possible saving per month, using all ten swaps</span></div>
 </div>
 </div></section>
 <section style="padding-top:18px"><div class="container">
@@ -114,7 +177,7 @@
   <div class="deal-card"><div class="deal-top"><div class="deal-brand"><img class="deal-logo" src="images/logos/elevenlabs.png" alt="ElevenLabs logo" width="38" height="38" loading="lazy"><h3>ElevenLabs</h3></div><span class="tag free">Free plan</span></div><p>A free tier of AI voice generation with a small monthly allowance — enough to test voices for a podcast, video, or course.</p><a class="visit-link" href="https://elevenlabs.io" target="_blank" rel="noopener nofollow sponsored">Visit site →</a><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/elevenlabs.html" data-name="ElevenLabs" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/elevenlabs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div>
 </div>
 
-<div class="cta-box" id="free-cheat-sheet" style="margin-top:44px">
+<div class="cta-box deals-cta" id="free-cheat-sheet" style="margin-top:44px">
 <span class="magnet">FREE DOWNLOAD</span>
 <h2>10 Paid Tools You Can Replace With Free Ones</h2>
 <p>Our one-page cheat sheet for freelancers: ten honest swaps — Jasper, Midjourney, Canva Pro, Zapier and more — with the free plan that covers the same job and what each free plan limits. Using all ten could save up to $198/month. Prices and free plans checked December 2026.</p>
@@ -895,7 +958,7 @@
   <div class="step"><h3>Audit your seats every quarter</h3><p>Per-seat billing quietly grows: ex-employees, contractors, and duplicate accounts keep renewing. A fifteen-minute seat audit each quarter is the fastest saving most teams ever find.</p></div>
   <div class="step"><h3>Remove overlapping tools</h3><p>If two subscriptions do the same job — two AI writers, two schedulers — one of them is waste. Our <a href="cost-calculator.html">True Cost Calculator</a> helps you see what each stack really costs per year.</p></div>
 </div>
-<p style="margin-top:26px">Want a starting shortlist instead of a blank page? The <a href="tool-finder.html">Tool Finder quiz</a> asks four questions and points you at one or two tools that fit — free options first when your budget says so.</p>
+<p class="deals-next" style="margin-top:26px">Want a starting shortlist instead of a blank page? The <a href="tool-finder.html">Tool Finder quiz</a> asks four questions and points you at one or two tools that fit — free options first when your budget says so.</p>
 </div></section>
 </main>
 <footer class="site-footer">

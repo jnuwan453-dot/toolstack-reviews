@@ -78,12 +78,13 @@
     "article_file": "elevenlabs-review.html",
     "hub": "best-tools.html",
     "image": "elevenlabs-review-hook.jpg",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 3, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
-    "category_hub": "categories/ai-video-audio-content.html"
+    "category_hub": "categories/ai-video-audio-content.html",
+    "published_on": "2026-12-09"
   },
   {
     "date": "2026-12-10",
@@ -360,12 +361,13 @@
     "article_file": "replit-review.html",
     "hub": "best-tools.html",
     "image": "replit-review-hook.jpg",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 9 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
-    "category_hub": "categories/ai-coding-web-app-builders.html"
+    "category_hub": "categories/ai-coding-web-app-builders.html",
+    "published_on": "2026-12-09"
   },
   {
     "date": "2026-12-10",

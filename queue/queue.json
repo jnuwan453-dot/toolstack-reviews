@@ -93,12 +93,13 @@
     "article_file": "descript-review.html",
     "hub": "best-tools.html",
     "image": "descript-review-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 4, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
-    "category_hub": "categories/ai-video-audio-content.html"
+    "category_hub": "categories/ai-video-audio-content.html",
+    "published_on": "2026-12-10"
   },
   {
     "date": "2026-12-11",
@@ -376,12 +377,13 @@
     "article_file": "automate-meeting-notes-with-ai.html",
     "hub": "best-tools.html",
     "image": "automate-meeting-notes-with-ai-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 10 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
-    "category_hub": "categories/productivity-workspace.html"
+    "category_hub": "categories/productivity-workspace.html",
+    "published_on": "2026-12-10"
   },
   {
     "date": "2026-12-11",

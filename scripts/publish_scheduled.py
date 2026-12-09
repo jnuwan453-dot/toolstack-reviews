@@ -54,16 +54,46 @@ HOLD_FILE = QUEUE_DIR / "HOLD"
 WORK = QUEUE_DIR / "_work"
 SITE = "https://thetoolstackreviews.com"
 
+IMAGE_EXTS = ("webp", "jpg", "jpeg", "png")
+
+def resolve_payload_image(images_dir: Path, image_name: str,
+                          article_text: str = ""):
+    """Find an entry's hero image in the extracted payload.
+
+    The name in queue.json is the name the queue was written with;
+    the payload may carry the same image under a different extension
+    (the queue still said .jpg after the payload moved to .webp).
+    An exact match wins. Otherwise a single same-stem file across
+    the usual image extensions wins; if several match, the one the
+    article itself references wins. Returns None if nothing fits.
+    """
+    exact = images_dir / image_name
+    if exact.exists():
+        return exact
+    stem = image_name.rsplit(".", 1)[0]
+    found = [images_dir / f"{stem}.{ext}" for ext in IMAGE_EXTS]
+    found = [p for p in found if p.exists()]
+    if len(found) == 1:
+        return found[0]
+    if len(found) > 1 and article_text:
+        referenced = [p for p in found
+                      if f"images/{p.name}" in article_text]
+        if len(referenced) == 1:
+            return referenced[0]
+    return None
+
 def publish_entry(e, work: Path) -> None:
     folder = work / e["folder"]
     # article + hero image
     dst = ROOT / e["article"]
     dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy(folder / e["article_file"], dst)
-    img_src = work / "images" / e["image"]
-    img_dst = ROOT / "images" / e["image"]
-    img_dst.parent.mkdir(parents=True, exist_ok=True)
-    if img_src.exists():
+    article_text = dst.read_text(encoding="utf-8", errors="ignore")
+    img_src = resolve_payload_image(work / "images", e["image"],
+                                    article_text)
+    if img_src is not None:
+        img_dst = ROOT / "images" / img_src.name
+        img_dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(img_src, img_dst)
     else:
         print(f"WARNING: hero image missing from payload: {e['image']}")

@@ -190,4 +190,9 @@
 <url><loc>https://thetoolstackreviews.com/tools/orkas.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/guides/descript-review.html</loc><priority>0.7</priority></url>
   <url><loc>https://thetoolstackreviews.com/guides/automate-meeting-notes-with-ai.html</loc><priority>0.7</priority></url>
+  <url>
+    <loc>https://thetoolstackreviews.com/refund-policy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

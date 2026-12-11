@@ -408,12 +408,13 @@
     "article_file": "best-ai-tools-for-startups.html",
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-startups-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 12 first article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
-    "category_hub": "categories/startup-ai-tools.html"
+    "category_hub": "categories/startup-ai-tools.html",
+    "published_on": "2026-12-12"
   },
   {
     "date": "2026-12-12",
@@ -422,12 +423,13 @@
     "article_file": "best-ai-presentation-tools.html",
     "hub": "best-tools.html",
     "image": "best-ai-presentation-tools-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Fresh Dec 12 second article, built 2026-12-06; shown in chat with hook photo + full text; Nuwan approved via the Ok card.",
-    "category_hub": "categories/productivity-workspace.html"
+    "category_hub": "categories/productivity-workspace.html",
+    "published_on": "2026-12-12"
   },
   {
     "date": "2026-12-13",

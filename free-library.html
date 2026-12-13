@@ -41,6 +41,29 @@
 .lib-card p{margin:0 0 12px;color:#445}
 .lib-btn{display:inline-block;background:linear-gradient(90deg,#6366f1,#8b5cf6);color:#fff;font-weight:700;border-radius:9px;padding:10px 16px;text-decoration:none}
 .lib-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 4px}
+
+/* Prompt category navigation */
+.lib-cat-hint{font-weight:700;color:#334;margin:18px 0 12px}
+.lib-cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.lib-cat-card{padding:0;border:1px solid #e3e7f2;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 4px 14px rgba(15,23,64,.07);cursor:pointer;text-align:left;font:inherit;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.lib-cat-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,23,64,.13)}
+.lib-cat-card:focus-visible{outline:3px solid #6366f1;outline-offset:2px}
+.lib-cat-card.active{border-color:#6366f1;box-shadow:0 0 0 2px #6366f1,0 10px 24px rgba(15,23,64,.13)}
+.lib-cat-card img{width:100%;height:118px;object-fit:cover;object-position:center right;display:block}
+.lib-cat-card-body{display:block;padding:12px 14px 14px}
+.lib-cat-name{display:block;font-weight:800;color:#17203a;font-size:16px;line-height:1.3}
+.lib-cat-meta{display:flex;justify-content:space-between;align-items:center;margin-top:6px;color:#5b6478;font-size:13.5px;font-weight:600}
+.lib-cat-arrow{color:#6366f1;font-size:16px;transition:transform .15s ease}
+.lib-cat-card.active .lib-cat-arrow{transform:rotate(180deg)}
+.lib-cat-controls{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:18px 0 6px}
+.lib-show-all{background:linear-gradient(90deg,#6366f1,#8b5cf6);color:#fff;border:0;font-weight:700;border-radius:9px;padding:11px 18px;cursor:pointer;font:inherit}
+.lib-show-all:focus-visible{outline:3px solid #17203a;outline-offset:2px}
+.lib-cat-status{margin:0;color:#445;font-weight:600}
+.lib-cat-section{scroll-margin-top:90px;animation:libFade .25s ease}
+.lib-cat-count{color:#5b6478;font-weight:700;margin:-6px 0 4px}
+@keyframes libFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.lib-cat-grid{grid-template-columns:repeat(2,1fr);gap:12px}.lib-cat-card img{height:86px}.lib-cat-name{font-size:14.5px}.lib-cat-card-body{padding:10px 11px 12px}}
+@media(max-width:380px){.lib-cat-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -83,7 +106,71 @@
 
 <h2 class="lib-cat">Master Prompt Library</h2>
 <p>Copy any prompt, replace the [BRACKETS] with your details, and paste it into the tool shown. 308 prompts to start — more are added regularly. Each prompt can be copied, downloaded or shared on its own.</p>
+<div class="lib-cat-nav" id="prompt-categories">
+<p class="lib-cat-hint">Tap a category to see its prompts below.</p>
+<div class="lib-cat-grid">
+<button type="button" class="lib-cat-card" data-target="cat-fiverr-gig-selling" aria-expanded="false" aria-controls="cat-fiverr-gig-selling">
+<img src="images/guide-freelancers.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Fiverr &amp; Gig Selling</span><span class="lib-cat-meta">25 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-client-communication" aria-expanded="false" aria-controls="cat-client-communication">
+<img src="images/automate-meeting-notes-with-ai-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Client Communication</span><span class="lib-cat-meta">26 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-youtube-content" aria-expanded="false" aria-controls="cat-youtube-content">
+<img src="images/automate-your-youtube-workflow-with-ai-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">YouTube Content</span><span class="lib-cat-meta">26 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-blog-seo-writing" aria-expanded="false" aria-controls="cat-blog-seo-writing">
+<img src="images/guide-writing.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Blog &amp; SEO Writing</span><span class="lib-cat-meta">26 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-social-media-content" aria-expanded="false" aria-controls="cat-social-media-content">
+<img src="images/best-ai-tools-for-social-media-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Social Media Content</span><span class="lib-cat-meta">25 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-design-branding-briefs" aria-expanded="false" aria-controls="cat-design-branding-briefs">
+<img src="images/guide-image.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Design &amp; Branding Briefs</span><span class="lib-cat-meta">24 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-money-productivity" aria-expanded="false" aria-controls="cat-money-productivity">
+<img src="images/guide-invoice.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Money &amp; Productivity</span><span class="lib-cat-meta">24 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-email-marketing" aria-expanded="false" aria-controls="cat-email-marketing">
+<img src="images/best-email-marketing-tools-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Email Marketing</span><span class="lib-cat-meta">22 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-e-commerce-online-selling" aria-expanded="false" aria-controls="cat-e-commerce-online-selling">
+<img src="images/best-ai-tools-for-ecommerce-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">E-commerce &amp; Online Selling</span><span class="lib-cat-meta">20 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-local-business" aria-expanded="false" aria-controls="cat-local-business">
+<img src="images/local-business-ai-starter-stack.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Local Business</span><span class="lib-cat-meta">18 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-coaching-online-courses" aria-expanded="false" aria-controls="cat-coaching-online-courses">
+<img src="images/best-ai-tools-for-teachers-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Coaching &amp; Online Courses</span><span class="lib-cat-meta">16 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-real-estate" aria-expanded="false" aria-controls="cat-real-estate">
+<img src="images/guide-realtors.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Real Estate</span><span class="lib-cat-meta">14 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-podcasting" aria-expanded="false" aria-controls="cat-podcasting">
+<img src="images/elevenlabs-review-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Podcasting</span><span class="lib-cat-meta">12 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-virtual-assistance" aria-expanded="false" aria-controls="cat-virtual-assistance">
+<img src="images/cat-automation.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Virtual Assistance</span><span class="lib-cat-meta">10 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-graphic-design-services" aria-expanded="false" aria-controls="cat-graphic-design-services">
+<img src="images/cat-media.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Graphic Design Services</span><span class="lib-cat-meta">8 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-video-editing-services" aria-expanded="false" aria-controls="cat-video-editing-services">
+<img src="images/best-ai-video-generators-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Video Editing Services</span><span class="lib-cat-meta">6 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-web-design-services" aria-expanded="false" aria-controls="cat-web-design-services">
+<img src="images/best-ai-website-builders-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Web Design Services</span><span class="lib-cat-meta">4 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+<button type="button" class="lib-cat-card" data-target="cat-copywriting-services" aria-expanded="false" aria-controls="cat-copywriting-services">
+<img src="images/ai-content-workflow-hook.webp" alt="" loading="lazy">
+<span class="lib-cat-card-body"><span class="lib-cat-name">Copywriting Services</span><span class="lib-cat-meta">2 prompts <span class="lib-cat-arrow" aria-hidden="true">▾</span></span></span></button>
+</div>
+<div class="lib-cat-controls"><button type="button" class="lib-show-all" id="lib-show-all">Show all 308 prompts</button>
+<p class="lib-cat-status" id="lib-cat-status" role="status" aria-live="polite"></p></div>
+</div>
+
+<section class="lib-cat-section" id="cat-fiverr-gig-selling" data-cat="fiverr-gig-selling" hidden aria-label="Fiverr &amp; Gig Selling prompts">
 <h2 class="lib-cat">Fiverr &amp; Gig Selling</h2>
+<p class="lib-cat-count">25 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Gig title that gets clicks</h3>
@@ -336,7 +423,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-client-communication" data-cat="client-communication" hidden aria-label="Client Communication prompts">
 <h2 class="lib-cat">Client Communication</h2>
+<p class="lib-cat-count">26 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Proposal that wins the job</h3>
@@ -599,7 +689,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-youtube-content" data-cat="youtube-content" hidden aria-label="YouTube Content prompts">
 <h2 class="lib-cat">YouTube Content</h2>
+<p class="lib-cat-count">26 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Titles with a curiosity gap</h3>
@@ -862,7 +955,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-blog-seo-writing" data-cat="blog-seo-writing" hidden aria-label="Blog &amp; SEO Writing prompts">
 <h2 class="lib-cat">Blog &amp; SEO Writing</h2>
+<p class="lib-cat-count">26 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Article outline that ranks</h3>
@@ -1125,7 +1221,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/perplexity.png" alt="Perplexity logo" loading="lazy">Perplexity</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-social-media-content" data-cat="social-media-content" hidden aria-label="Social Media Content prompts">
 <h2 class="lib-cat">Social Media Content</h2>
+<p class="lib-cat-count">25 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>A week of posts in one go</h3>
@@ -1378,7 +1477,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-design-branding-briefs" data-cat="design-branding-briefs" hidden aria-label="Design &amp; Branding Briefs prompts">
 <h2 class="lib-cat">Design &amp; Branding Briefs</h2>
+<p class="lib-cat-count">24 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Logo brief for a designer (or AI tool)</h3>
@@ -1621,7 +1723,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-money-productivity" data-cat="money-productivity" hidden aria-label="Money &amp; Productivity prompts">
 <h2 class="lib-cat">Money &amp; Productivity</h2>
+<p class="lib-cat-count">24 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Price your service with confidence</h3>
@@ -1864,7 +1969,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-email-marketing" data-cat="email-marketing" hidden aria-label="Email Marketing prompts">
 <h2 class="lib-cat">Email Marketing</h2>
+<p class="lib-cat-count">22 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Three-email welcome sequence</h3>
@@ -2087,7 +2195,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-e-commerce-online-selling" data-cat="e-commerce-online-selling" hidden aria-label="E-commerce &amp; Online Selling prompts">
 <h2 class="lib-cat">E-commerce &amp; Online Selling</h2>
+<p class="lib-cat-count">20 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Product listing that sells the benefit</h3>
@@ -2290,7 +2401,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-local-business" data-cat="local-business" hidden aria-label="Local Business prompts">
 <h2 class="lib-cat">Local Business</h2>
+<p class="lib-cat-count">18 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Google Business Profile post that brings walk-ins</h3>
@@ -2473,7 +2587,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-coaching-online-courses" data-cat="coaching-online-courses" hidden aria-label="Coaching &amp; Online Courses prompts">
 <h2 class="lib-cat">Coaching &amp; Online Courses</h2>
+<p class="lib-cat-count">16 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Turn your skill into a course outline</h3>
@@ -2636,7 +2753,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-real-estate" data-cat="real-estate" hidden aria-label="Real Estate prompts">
 <h2 class="lib-cat">Real Estate</h2>
+<p class="lib-cat-count">14 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Write a listing description that sells the home, not the house</h3>
@@ -2779,7 +2899,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-podcasting" data-cat="podcasting" hidden aria-label="Podcasting prompts">
 <h2 class="lib-cat">Podcasting</h2>
+<p class="lib-cat-count">12 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Plan your first 5 podcast episodes</h3>
@@ -2902,7 +3025,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-virtual-assistance" data-cat="virtual-assistance" hidden aria-label="Virtual Assistance prompts">
 <h2 class="lib-cat">Virtual Assistance</h2>
+<p class="lib-cat-count">10 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Write a services list that shows what a virtual assistant actually does</h3>
@@ -3005,7 +3131,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-graphic-design-services" data-cat="graphic-design-services" hidden aria-label="Graphic Design Services prompts">
 <h2 class="lib-cat">Graphic Design Services</h2>
+<p class="lib-cat-count">8 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Present 3 design concepts so the client picks one fast</h3>
@@ -3088,7 +3217,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-video-editing-services" data-cat="video-editing-services" hidden aria-label="Video Editing Services prompts">
 <h2 class="lib-cat">Video Editing Services</h2>
+<p class="lib-cat-count">6 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Write a video editing proposal that wins the job</h3>
@@ -3151,7 +3283,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-web-design-services" data-cat="web-design-services" hidden aria-label="Web Design Services prompts">
 <h2 class="lib-cat">Web Design Services</h2>
+<p class="lib-cat-count">4 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Write a website project proposal that wins the job</h3>
@@ -3194,7 +3329,10 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
+<section class="lib-cat-section" id="cat-copywriting-services" data-cat="copywriting-services" hidden aria-label="Copywriting Services prompts">
 <h2 class="lib-cat">Copywriting Services</h2>
+<p class="lib-cat-count">2 prompts</p>
 <div class="lib-grid">
 <article class="lib-prompt">
 <h3>Write a sales page section from customer language</h3>
@@ -3217,6 +3355,7 @@
 <div class="lib-useline"><span class="lib-use-label">You can use:</span><span class="lib-tool"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy">ChatGPT</span><span class="lib-tool"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy">Claude</span><span class="lib-tool"><img src="images/logos/gemini.svg" alt="Gemini logo" loading="lazy">Gemini</span></div>
 </article>
 </div>
+</section>
 
 </main>
 
@@ -3279,6 +3418,41 @@ document.querySelectorAll('.lib-prompt').forEach(function(card){
     }
   });
 });
+</script>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.lib-cat-card'));
+  var sections=[].slice.call(document.querySelectorAll('.lib-cat-section'));
+  var status=document.getElementById('lib-cat-status');
+  var showAll=document.getElementById('lib-show-all');
+  function setActive(id){
+    cards.forEach(function(c){var on=c.getAttribute('data-target')===id;c.classList.toggle('active',on);c.setAttribute('aria-expanded',on?'true':'false');});
+  }
+  function openCategory(id,scroll){
+    var found=null;
+    sections.forEach(function(s){var on=s.id===id;s.hidden=!on;if(on)found=s;});
+    setActive(id);
+    if(found){
+      var name=found.querySelector('h2').textContent.trim();
+      var count=found.querySelectorAll('.lib-prompt').length;
+      status.textContent='Showing '+count+' prompts: '+name;
+      if(scroll)found.scrollIntoView({behavior:'smooth',block:'start'});
+      if(history.replaceState)history.replaceState(null,'','#'+id);
+    }
+  }
+  cards.forEach(function(card){
+    card.addEventListener('click',function(){openCategory(card.getAttribute('data-target'),true);});
+  });
+  showAll.addEventListener('click',function(){
+    sections.forEach(function(s){s.hidden=false;});
+    setActive('');
+    status.textContent='Showing all 308 prompts in 18 categories.';
+    if(history.replaceState)history.replaceState(null,'','#prompt-categories');
+  });
+  if(location.hash && document.querySelector(location.hash+'.lib-cat-section')){
+    openCategory(location.hash.slice(1),false);
+  }
+})();
 </script>
 </body>
 </html>

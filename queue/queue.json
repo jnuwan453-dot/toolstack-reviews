@@ -123,12 +123,13 @@
     "article_file": "best-ai-tools-for-realtors.html",
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-realtors-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 6, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
-    "category_hub": "categories/startup-ai-tools.html"
+    "category_hub": "categories/startup-ai-tools.html",
+    "published_on": "2026-12-14"
   },
   {
     "date": "2026-12-15",
@@ -468,11 +469,12 @@
     "article_file": "best-ai-website-builders-for-small-business.html",
     "hub": "best-tools.html",
     "image": "best-ai-website-builders-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-10",
     "approval_note": "Dec 14 SECOND article (article-gap programme). Built 2026-12-10 after Nuwan picked topic A (AI Website Builders for Small Business) in chat; shown in chat with hook photo + full text; Nuwan approved via the Ok card on 2026-12-10. Activated into the queue the same day.",
-    "category_hub": "categories/ai-coding-web-app-builders.html"
+    "category_hub": "categories/ai-coding-web-app-builders.html",
+    "published_on": "2026-12-14"
   }
 ]

@@ -490,5 +490,19 @@
     "approved_on": "2026-12-14",
     "approval_note": "Dec 15 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
     "category_hub": "categories/reviews-comparisons.html"
+  },
+  {
+    "date": "2026-12-16",
+    "folder": "day32",
+    "article": "guides/nano-banana-3-review.html",
+    "article_file": "nano-banana-3-review.html",
+    "hub": "best-tools.html",
+    "image": "nano-banana-3-review-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 16 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
+    "category_hub": "categories/ai-video-audio-content.html"
   }
 ]

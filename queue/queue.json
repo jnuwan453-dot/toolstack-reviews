@@ -504,5 +504,19 @@
     "approved_on": "2026-12-14",
     "approval_note": "Dec 16 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
     "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-17",
+    "folder": "day33",
+    "article": "guides/claude-duet-review.html",
+    "article_file": "claude-duet-review.html",
+    "hub": "best-tools.html",
+    "image": "claude-duet-review-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 17 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
+    "category_hub": "categories/reviews-comparisons.html"
   }
 ]

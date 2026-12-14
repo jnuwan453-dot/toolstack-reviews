@@ -560,5 +560,33 @@
   "approved_on": "2026-12-14",
   "approval_note": "Dec 19 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
   "category_hub": "categories/business-workflow-automation.html"
+ },
+ {
+  "date": "2026-12-20",
+  "folder": "day37",
+  "article": "guides/creatify-max-review.html",
+  "article_file": "creatify-max-review.html",
+  "hub": "best-tools.html",
+  "image": "creatify-max-review-hook.webp",
+  "status": "queued",
+  "approved": true,
+  "approved_by": "Nuwan",
+  "approved_on": "2026-12-14",
+  "approval_note": "Dec 20 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
+  "category_hub": "categories/marketing-seo-growth.html"
+ },
+ {
+  "date": "2026-12-20",
+  "folder": "day38",
+  "article": "guides/cursor-is-now-grok-build.html",
+  "article_file": "cursor-is-now-grok-build.html",
+  "hub": "best-tools.html",
+  "image": "cursor-is-now-grok-build-hook.webp",
+  "status": "queued",
+  "approved": true,
+  "approved_by": "Nuwan",
+  "approved_on": "2026-12-14",
+  "approval_note": "Dec 20 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
+  "category_hub": "categories/ai-coding-web-app-builders.html"
  }
 ]

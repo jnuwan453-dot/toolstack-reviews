@@ -590,5 +590,19 @@
     "approved_on": "2026-12-14",
     "approval_note": "Dec 20 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
     "category_hub": "categories/ai-coding-web-app-builders.html"
+  },
+  {
+    "date": "2026-12-21",
+    "folder": "day39",
+    "article": "guides/meta-muse-code-review.html",
+    "article_file": "meta-muse-code-review.html",
+    "hub": "best-tools.html",
+    "image": "meta-muse-code-review-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-15",
+    "approval_note": "Dec 21 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-15.",
+    "category_hub": "categories/ai-coding-web-app-builders.html"
   }
 ]

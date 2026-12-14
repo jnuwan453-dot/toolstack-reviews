@@ -518,5 +518,19 @@
     "approved_on": "2026-12-14",
     "approval_note": "Dec 17 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
     "category_hub": "categories/reviews-comparisons.html"
+  },
+  {
+    "date": "2026-12-18",
+    "folder": "day34",
+    "article": "guides/flux-3-1-video-review.html",
+    "article_file": "flux-3-1-video-review.html",
+    "hub": "best-tools.html",
+    "image": "flux-3-1-video-review-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 18 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
+    "category_hub": "categories/ai-video-audio-content.html"
   }
 ]

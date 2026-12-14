@@ -476,5 +476,19 @@
     "approval_note": "Dec 14 SECOND article (article-gap programme). Built 2026-12-10 after Nuwan picked topic A (AI Website Builders for Small Business) in chat; shown in chat with hook photo + full text; Nuwan approved via the Ok card on 2026-12-10. Activated into the queue the same day.",
     "category_hub": "categories/ai-coding-web-app-builders.html",
     "published_on": "2026-12-14"
+  },
+  {
+    "date": "2026-12-15",
+    "folder": "day31",
+    "article": "guides/gpt-6-3-astra-guide.html",
+    "article_file": "gpt-6-3-astra-guide.html",
+    "hub": "best-tools.html",
+    "image": "gpt-6-3-astra-guide-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 15 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
+    "category_hub": "categories/reviews-comparisons.html"
   }
 ]

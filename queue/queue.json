@@ -532,5 +532,19 @@
     "approved_on": "2026-12-14",
     "approval_note": "Dec 18 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
     "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-19",
+    "folder": "day35",
+    "article": "comparisons/chatgpt-dots-vs-claude-duet-vs-gemini-agent.html",
+    "article_file": "chatgpt-dots-vs-claude-duet-vs-gemini-agent.html",
+    "hub": "comparisons.html",
+    "image": "chatgpt-dots-vs-claude-duet-vs-gemini-agent-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 19 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
+    "category_hub": "categories/reviews-comparisons.html"
   }
 ]

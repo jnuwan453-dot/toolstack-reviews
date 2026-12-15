@@ -153,12 +153,13 @@
     "article_file": "best-ai-tools-for-ecommerce.html",
     "hub": "best-tools.html",
     "image": "best-ai-tools-for-ecommerce-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 8, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
-    "category_hub": "categories/marketing-seo-growth.html"
+    "category_hub": "categories/marketing-seo-growth.html",
+    "published_on": "2026-12-16"
   },
   {
     "date": "2026-12-17",
@@ -500,12 +501,13 @@
     "article_file": "nano-banana-3-review.html",
     "hub": "best-tools.html",
     "image": "nano-banana-3-review-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 16 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
-    "category_hub": "categories/ai-video-audio-content.html"
+    "category_hub": "categories/ai-video-audio-content.html",
+    "published_on": "2026-12-16"
   },
   {
     "date": "2026-12-17",
@@ -598,12 +600,13 @@
     "article_file": "meta-muse-code-review.html",
     "hub": "best-tools.html",
     "image": "meta-muse-code-review-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-15",
     "approval_note": "Dec 16 THIRD article (extra; does not displace Ecommerce + Nano Banana). Nuwan reviewed hero + title and said Ok 2026-12-15; moved from Dec 21 to Dec 16 04:30 Asia/Colombo at his order 2026-12-15 (Dec 21 too late).",
-    "category_hub": "categories/ai-coding-web-app-builders.html"
+    "category_hub": "categories/ai-coding-web-app-builders.html",
+    "published_on": "2026-12-16"
   },
   {
     "date": "2026-12-21",

@@ -72,7 +72,7 @@ h3{font-size:1.13rem;margin:0 0 8px}
 .card a.card-link{display:inline-block;margin-top:12px;font-weight:700;font-size:.95rem}
 /* Image-topped cards */
 .card.has-img{padding:0;overflow:hidden;display:flex;flex-direction:column}
-.card-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--navy-2)}
+.card-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--navy-2)}
 .card-top-grad{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/3;background:radial-gradient(420px 200px at 85% 0%,rgba(34,211,238,.4),rgba(34,211,238,0) 70%),linear-gradient(120deg,var(--navy-2),var(--indigo) 55%,var(--violet));color:rgba(255,255,255,.92);font-weight:800;font-size:2rem;letter-spacing:.02em;text-shadow:0 2px 14px rgba(7,13,31,.5)}
 .card-body{padding:20px 22px 22px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
 .card-body .count{margin-top:auto;padding-top:4px}
@@ -202,7 +202,7 @@ table.data th{background:var(--surface);font-weight:700}
 .page-hero.band a{color:var(--cyan-bright)}
 .page-hero-flex{display:flex;gap:28px;align-items:center}
 .page-hero-text{flex:1;min-width:0}
-.page-hero-img{width:300px;height:auto;max-width:38%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.25);box-shadow:0 16px 36px rgba(0,0,0,.4);flex-shrink:0}
+.page-hero-img{width:300px;height:auto;max-width:38%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.25);box-shadow:0 16px 36px rgba(0,0,0,.4);flex-shrink:0}
 
 /* Prose pages */
 .prose{max-width:780px;padding:36px 0 56px}

@@ -618,5 +618,19 @@
     "approved_on": "2026-12-15",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-15 (hero + summary shown, Ok option). Fills the Dec 21 second-article slot after Meta Muse Code moved to Dec 16.",
     "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-22",
+    "folder": "day41",
+    "article": "guides/what-is-an-ai-agent.html",
+    "article_file": "what-is-an-ai-agent.html",
+    "hub": "best-tools.html",
+    "image": "what-is-an-ai-agent-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-15",
+    "approval_note": "Dec 22 SECOND article. First ToolStack evergreen explainer. Nuwan reviewed hero + title in chat and said Ok, queue both, 2026-12-15 Asia/Colombo.",
+    "category_hub": "categories/business-workflow-automation.html"
   }
 ]

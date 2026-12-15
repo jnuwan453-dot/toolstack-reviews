@@ -604,5 +604,19 @@
     "approved_on": "2026-12-15",
     "approval_note": "Dec 16 THIRD article (extra; does not displace Ecommerce + Nano Banana). Nuwan reviewed hero + title and said Ok 2026-12-15; moved from Dec 21 to Dec 16 04:30 Asia/Colombo at his order 2026-12-15 (Dec 21 too late).",
     "category_hub": "categories/ai-coding-web-app-builders.html"
+  },
+  {
+    "date": "2026-12-21",
+    "folder": "day40",
+    "article": "guides/canva-cora-review.html",
+    "article_file": "canva-cora-review.html",
+    "hub": "best-tools.html",
+    "image": "canva-cora-review-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-15",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-15 (hero + summary shown, Ok option). Fills the Dec 21 second-article slot after Meta Muse Code moved to Dec 16.",
+    "category_hub": "categories/ai-video-audio-content.html"
   }
 ]

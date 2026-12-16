@@ -168,12 +168,13 @@
     "article_file": "best-crm-software-for-small-business.html",
     "hub": "best-tools.html",
     "image": "best-crm-software-for-small-business-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (ToolStack queue Article 9, approved via the Ok option card). Title shortened to the <=65 standard pattern the same day.",
-    "category_hub": "categories/business-workflow-automation.html"
+    "category_hub": "categories/business-workflow-automation.html",
+    "published_on": "2026-12-17"
   },
   {
     "date": "2026-12-18",
@@ -516,12 +517,13 @@
     "article_file": "claude-duet-review.html",
     "hub": "best-tools.html",
     "image": "claude-duet-review-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 17 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
-    "category_hub": "categories/reviews-comparisons.html"
+    "category_hub": "categories/reviews-comparisons.html",
+    "published_on": "2026-12-17"
   },
   {
     "date": "2026-12-18",

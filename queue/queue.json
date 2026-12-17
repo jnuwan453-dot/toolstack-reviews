@@ -183,12 +183,13 @@
     "article_file": "best-email-marketing-tools.html",
     "hub": "best-tools.html",
     "image": "best-email-marketing-tools-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Shown in chat 2026-12-06 with the rebuilt hook photo (mailbox + tool badges); Nuwan approved.",
-    "category_hub": "categories/marketing-seo-growth.html"
+    "category_hub": "categories/marketing-seo-growth.html",
+    "published_on": "2026-12-18"
   },
   {
     "date": "2026-12-21",
@@ -535,12 +536,13 @@
     "article_file": "flux-3-1-video-review.html",
     "hub": "best-tools.html",
     "image": "flux-3-1-video-review-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 18 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
-    "category_hub": "categories/ai-video-audio-content.html"
+    "category_hub": "categories/ai-video-audio-content.html",
+    "published_on": "2026-12-18"
   },
   {
     "date": "2026-12-19",

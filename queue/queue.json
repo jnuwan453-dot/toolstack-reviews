@@ -202,7 +202,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-03",
-    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there."
+    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there.",
+    "published_on": "2026-12-03"
   },
   {
     "date": "2026-12-22",
@@ -216,7 +217,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-03",
-    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there."
+    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there.",
+    "published_on": "2026-12-03"
   },
   {
     "date": "2026-12-23",
@@ -230,7 +232,8 @@
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-03",
-    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there."
+    "approval_note": "Published early 2026-12-03 as audit fix #2 approved by Nuwan (see published_note). NOTE: live repo queue still lists these as 'queued' — Phase 3 migration must carry approved:true there.",
+    "published_on": "2026-12-03"
   },
   {
     "date": "2026-12-24",

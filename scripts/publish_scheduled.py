@@ -34,8 +34,17 @@ For every approved entry whose date is today or earlier
 Fails loudly (exit 1) if an anchor or edit target is missing, so the
 workflow run fails and GitHub notifies the owner instead of silently
 corrupting a page. Idempotent. For testing, set PUBLISH_DATE=YYYY-MM-DD.
+
+HOMEPAGE LATEST (added 2026-12-17, permanent fix): the homepage
+"Latest reviews & guides" grid used to be hand-written cards that went
+stale every day. Every run of this script now rebuilds that grid from
+the six newest published queue entries (by published_on), reusing the
+existing card markup for entries already on the homepage and building
+cards from the article's own title/description/hero image for new
+ones. It runs even when nothing is due, so the homepage can never sit
+stale after a publish.
 """
-import json, os, shutil, sys, zipfile
+import html, json, os, re, shutil, sys, zipfile
 from datetime import date, datetime
 from pathlib import Path
 try:
@@ -149,6 +158,79 @@ def publish_entry(e, work: Path) -> None:
             lines.insert(idx[0] + 1, card2)
             cat_path.write_text("\n".join(lines), encoding="utf-8")
 
+def card_kind(article: str) -> str:
+    if article.startswith("comparisons/"):
+        return "Comparison"
+    if article.rsplit("/", 1)[-1].endswith("-review.html"):
+        return "Review"
+    return "Guide"
+
+def build_latest_card(e) -> str:
+    """Build a homepage Latest card from the article's own metadata."""
+    text = (ROOT / e["article"]).read_text(encoding="utf-8", errors="ignore")
+    def meta(pattern):
+        m = re.search(pattern, text)
+        return html.unescape(m.group(1)).strip() if m else ""
+    title = meta(r'<meta property="og:title" content="([^"]*)"')
+    title = re.sub(r"\s*[—-]\s*ToolStack Reviews$", "", title)
+    desc = meta(r'<meta name="description" content="([^"]*)"')
+    if not title or not desc:
+        raise RuntimeError(
+            f"cannot build homepage card for {e['article']}: "
+            "missing og:title or meta description")
+    img = resolve_payload_image(ROOT / "images", e["image"], text)
+    img_name = img.name if img is not None else e["image"]
+    kind = card_kind(e["article"])
+    when = date.fromisoformat(e.get("published_on") or e["date"])
+    label = f"{kind} · {when.day} {when.strftime('%b %Y')}"
+    link_text = {"Review": "Read the review →",
+                 "Comparison": "Read the comparison →"}.get(
+                     kind, "Read the guide →")
+    esc = lambda s: html.escape(s, quote=True)
+    return (
+        f'  <div class="card has-img"><img class="card-img" '
+        f'src="images/{img_name}" style="aspect-ratio:16/9" '
+        f'alt="{esc(kind + " cover: " + title)}" width="800" height="600" '
+        f'loading="lazy"><div class="card-body">'
+        f'<p class="card-label">{label}</p><h3>{esc(title)}</h3>'
+        f'<p>{esc(desc)}</p>'
+        f'<a class="card-link" href="{e["article"]}">{link_text}</a>'
+        f'</div></div>')
+
+def refresh_homepage_latest(entries) -> None:
+    """Rebuild the homepage Latest grid from the newest published entries."""
+    published = [(i, e) for i, e in enumerate(entries)
+                 if e.get("status") == "published" and e.get("published_on")]
+    published.sort(key=lambda t: (t[1]["published_on"], t[0]), reverse=True)
+    newest = [e for _, e in published[:6]]
+    if not newest:
+        return
+    index_path = ROOT / "index.html"
+    page = index_path.read_text(encoding="utf-8")
+    head = page.find("<h2>Latest reviews &amp; guides</h2>")
+    grid_open = page.find('<div class="grid">', head)
+    grid_close = page.find("\n</div>", grid_open)
+    if head == -1 or grid_open == -1 or grid_close == -1:
+        raise RuntimeError(
+            "homepage Latest grid not found — refusing to guess; "
+            "index.html left unchanged")
+    old_grid = page[grid_open:grid_close]
+    existing = {}
+    for line in old_grid.split("\n"):
+        m = re.search(r'class="card-link" href="([^"]+)"', line)
+        if m and 'class="card has-img"' in line:
+            existing[m.group(1)] = line
+    cards = [existing.get(e["article"]) or build_latest_card(e)
+             for e in newest]
+    new_page = (page[:grid_open] + '<div class="grid">\n'
+                + "\n".join(cards) + page[grid_close:])
+    if new_page != page:
+        index_path.write_text(new_page, encoding="utf-8")
+        print("Homepage Latest refreshed: "
+              + ", ".join(e["article"] for e in newest))
+    else:
+        print("Homepage Latest already current.")
+
 def main() -> int:
     override = os.environ.get("PUBLISH_DATE")
     today = date.fromisoformat(override) if override else today_local()
@@ -165,7 +247,8 @@ def main() -> int:
            if e.get("status") == "queued" and e.get("approved") is True
            and e["date"] <= today.isoformat()]
     if not due:
-        print("Nothing due. No changes.")
+        print("Nothing due.")
+        refresh_homepage_latest(entries)
         return 0
     if WORK.exists():
         shutil.rmtree(WORK)
@@ -183,6 +266,7 @@ def main() -> int:
     QUEUE_JSON.write_text(
         json.dumps(entries, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8")
+    refresh_homepage_latest(entries)
     return 0
 
 if __name__ == "__main__":

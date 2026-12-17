@@ -640,5 +640,19 @@
     "approved_on": "2026-12-15",
     "approval_note": "Dec 22 SECOND article. First ToolStack evergreen explainer. Nuwan reviewed hero + title in chat and said Ok, queue both, 2026-12-15 Asia/Colombo.",
     "category_hub": "categories/business-workflow-automation.html"
+  },
+  {
+    "date": "2026-12-23",
+    "folder": "day42",
+    "article": "guides/pixverse-v7-review.html",
+    "article_file": "pixverse-v7-review.html",
+    "hub": "best-tools.html",
+    "image": "pixverse-v7-review-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-17",
+    "approval_note": "Dec 23 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-17 Asia/Colombo.",
+    "category_hub": "categories/ai-video-audio-content.html"
   }
 ]

@@ -1,0 +1,49 @@
+# ToolStack Reviews
+
+> ToolStack Reviews (thetoolstackreviews.com) is an independent directory and review site for AI tools, automation software, and SaaS products, founded and edited by Nuwan Janaka. Tool profiles summarize what each tool does, who it is for, its pros and cons, and its pricing plans with the date pricing was checked against the vendor's own site. The site does not claim hands-on testing it has not done; its research method is described on the review methodology page.
+
+## Main sections
+
+- [Home](https://thetoolstackreviews.com/): Latest reviews, guides, and featured tools.
+- [All tools](https://thetoolstackreviews.com/tools.html): The full tool directory.
+- [Best tools](https://thetoolstackreviews.com/best-tools.html): Curated best-of guides and reviews.
+- [Categories](https://thetoolstackreviews.com/categories.html): Tools organized by job and topic.
+- [Comparisons](https://thetoolstackreviews.com/comparisons.html): Side-by-side comparisons of competing tools.
+- [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
+- [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
+- [Free prompt library](https://thetoolstackreviews.com/free-library.html): Copy-paste prompts organized by category.
+
+## Categories
+
+- [AI Coding, Web & App Builders](https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html)
+- [AI Video, Audio & Content Creation](https://thetoolstackreviews.com/categories/ai-video-audio-content.html)
+- [AI Dance & Photo Animation](https://thetoolstackreviews.com/categories/ai-dance-photo-animation.html)
+- [Business & Workflow Automation](https://thetoolstackreviews.com/categories/business-workflow-automation.html)
+- [Marketing, SEO & Growth Tools](https://thetoolstackreviews.com/categories/marketing-seo-growth.html)
+- [Productivity & Workspace SaaS](https://thetoolstackreviews.com/categories/productivity-workspace.html)
+- [Startup AI Tools](https://thetoolstackreviews.com/categories/startup-ai-tools.html)
+- [In-Depth Reviews & Comparisons](https://thetoolstackreviews.com/categories/reviews-comparisons.html)
+
+## Popular guides
+
+- [Best AI Tools for Teachers](https://thetoolstackreviews.com/guides/best-ai-tools-for-teachers.html)
+- [Best AI Tools for E-commerce](https://thetoolstackreviews.com/guides/best-ai-tools-for-ecommerce.html)
+- [Best AI Tools for Social Media](https://thetoolstackreviews.com/guides/best-ai-tools-for-social-media.html)
+- [Best AI Tools for Startups](https://thetoolstackreviews.com/guides/best-ai-tools-for-startups.html)
+- [Best Free AI Tools](https://thetoolstackreviews.com/guides/free-ai-tools.html)
+- [AI Writing Tools](https://thetoolstackreviews.com/guides/ai-writing-tools.html)
+- [AI Video Generators](https://thetoolstackreviews.com/guides/ai-video-generators.html)
+- [AI Image Generators](https://thetoolstackreviews.com/guides/ai-image-generators.html)
+
+## About and policies
+
+- [About](https://thetoolstackreviews.com/about.html)
+- [Author: Nuwan Janaka](https://thetoolstackreviews.com/author.html)
+- [Review methodology](https://thetoolstackreviews.com/review-methodology.html)
+- [Affiliate disclosure](https://thetoolstackreviews.com/affiliate-disclosure.html)
+- [Contact](https://thetoolstackreviews.com/contact.html)
+
+## Optional
+
+- [Sitemap](https://thetoolstackreviews.com/sitemap.xml)
+- [RSS feed](https://thetoolstackreviews.com/feed.xml)

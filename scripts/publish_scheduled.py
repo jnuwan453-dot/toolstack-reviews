@@ -44,7 +44,7 @@ cards from the article's own title/description/hero image for new
 ones. It runs even when nothing is due, so the homepage can never sit
 stale after a publish.
 """
-import html, json, os, re, shutil, sys, zipfile
+import html, json, os, re, shutil, sys, urllib.request, zipfile
 from datetime import date, datetime
 from pathlib import Path
 try:
@@ -245,6 +245,33 @@ def refresh_homepage_latest(entries) -> None:
     else:
         print("Homepage Latest already current.")
 
+INDEXNOW_KEY = "28ac563217a84294b18e66f9dc3d2c58"
+
+def ping_indexnow(urls) -> None:
+    """Notify IndexNow (Bing/Yandex) about newly published URLs.
+
+    Best-effort only: any failure is logged and swallowed so a ping
+    problem can never break publishing. The key file
+    (/<key>.txt at the site root) proves ownership.
+    """
+    if not urls:
+        return
+    try:
+        payload = json.dumps({
+            "host": "thetoolstackreviews.com",
+            "key": INDEXNOW_KEY,
+            "keyLocation": f"{SITE}/{INDEXNOW_KEY}.txt",
+            "urlList": urls,
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            "https://api.indexnow.org/indexnow", data=payload,
+            headers={"Content-Type": "application/json; charset=utf-8"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            print(f"IndexNow ping: HTTP {resp.status} for {len(urls)} URL(s)")
+    except Exception as exc:  # never break publishing
+        print(f"IndexNow ping failed (ignored): {exc}")
+
+
 def main() -> int:
     override = os.environ.get("PUBLISH_DATE")
     today = date.fromisoformat(override) if override else today_local()
@@ -281,6 +308,8 @@ def main() -> int:
         json.dumps(entries, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8")
     refresh_homepage_latest(entries)
+    ping_indexnow([f"{SITE}/{e['article']}" for e in due]
+                  + [f"{SITE}/", f"{SITE}/sitemap.xml"])
     return 0
 
 if __name__ == "__main__":

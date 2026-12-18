@@ -3,3 +3,5 @@
 exclude:
   - scripts
   - queue
+include:
+  - .well-known

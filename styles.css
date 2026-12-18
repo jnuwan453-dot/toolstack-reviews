@@ -346,3 +346,9 @@ table.data th{background:var(--surface);font-weight:700}
 .share-menu{position:fixed;z-index:60;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-lift);padding:6px;display:flex;flex-direction:column;min-width:180px}
 .share-menu a{padding:8px 12px;border-radius:8px;color:var(--text);font-size:.92rem;font-weight:600}
 .share-menu a:hover{background:var(--surface);color:var(--accent-dark);text-decoration:none}
+
+.key-takeaways{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius);padding:20px 24px;margin:0 0 28px;box-shadow:var(--shadow)}
+.key-takeaways h2{margin:0 0 10px;font-size:1.25rem;color:var(--navy)}
+.key-takeaways ul{margin:0;padding-left:20px}
+.key-takeaways li{margin:6px 0}
+.facts-row.key-takeaways{background:none;border:none;border-left:4px solid var(--accent);border-radius:0;padding:0 0 0 16px;box-shadow:none;margin:20px 0 6px}

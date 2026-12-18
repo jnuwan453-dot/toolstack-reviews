@@ -351,4 +351,5 @@ table.data th{background:var(--surface);font-weight:700}
 .key-takeaways h2{margin:0 0 10px;font-size:1.25rem;color:var(--navy)}
 .key-takeaways ul{margin:0;padding-left:20px}
 .key-takeaways li{margin:6px 0}
+.key-takeaways .quick-picks{margin-bottom:0}
 .facts-row.key-takeaways{background:none;border:none;border-left:4px solid var(--accent);border-radius:0;padding:0 0 0 16px;box-shadow:none;margin:20px 0 6px}

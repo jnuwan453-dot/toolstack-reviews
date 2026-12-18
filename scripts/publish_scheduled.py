@@ -106,15 +106,29 @@ def publish_entry(e, work: Path) -> None:
         shutil.copy(img_src, img_dst)
     else:
         print(f"WARNING: hero image missing from payload: {e['image']}")
-    # sitemap: append the URL if absent
+    # sitemap: append the URL if absent, always with an evidence-based
+    # lastmod (the entry's publish date). Hub/category/homepage lastmod
+    # moves to the same date because this publish changes those pages.
     sm_path = ROOT / "sitemap.xml"
     sm = sm_path.read_text(encoding="utf-8")
     if e["article"] not in sm:
-        entry = f'  <url><loc>{SITE}/{e["article"]}</loc><priority>0.7</priority></url>'
+        entry = (f'  <url><loc>{SITE}/{e["article"]}</loc>'
+                 f'<lastmod>{e["date"]}</lastmod><priority>0.7</priority></url>')
         if "</urlset>" not in sm:
             raise RuntimeError("sitemap.xml has no </urlset> to append before")
         sm = sm.replace("</urlset>", entry + "\n</urlset>")
-        sm_path.write_text(sm, encoding="utf-8")
+    def bump_lastmod(sm_text, rel):
+        loc = f"{SITE}/" if rel == "index.html" else f"{SITE}/{rel}"
+        pat = re.compile(r'(<url><loc>' + re.escape(loc) + r'</loc>)'
+                         r'(<lastmod>\d{4}-\d{2}-\d{2}</lastmod>)?')
+        if pat.search(sm_text):
+            return pat.sub(lambda m: m.group(1) + f'<lastmod>{e["date"]}</lastmod>',
+                           sm_text, count=1)
+        return sm_text
+    for rel in [e["hub"], e.get("category_hub"), "index.html"]:
+        if rel:
+            sm = bump_lastmod(sm, rel)
+    sm_path.write_text(sm, encoding="utf-8")
     # hub: insert the card after the anchor card, if not already present
     hub_path = ROOT / e["hub"]
     hub = hub_path.read_text(encoding="utf-8")

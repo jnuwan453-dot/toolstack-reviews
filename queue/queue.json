@@ -551,12 +551,13 @@
     "article_file": "chatgpt-dots-vs-claude-duet-vs-gemini-agent.html",
     "hub": "comparisons.html",
     "image": "chatgpt-dots-vs-claude-duet-vs-gemini-agent-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 19 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
-    "category_hub": "categories/reviews-comparisons.html"
+    "category_hub": "categories/reviews-comparisons.html",
+    "published_on": "2026-12-19"
   },
   {
     "date": "2026-12-19",
@@ -565,12 +566,13 @@
     "article_file": "automation-shakeup-zapier-make-n8n-december-2026.html",
     "hub": "best-tools.html",
     "image": "automation-shakeup-zapier-make-n8n-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 19 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
-    "category_hub": "categories/business-workflow-automation.html"
+    "category_hub": "categories/business-workflow-automation.html",
+    "published_on": "2026-12-19"
   },
   {
     "date": "2026-12-20",

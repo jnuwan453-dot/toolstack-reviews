@@ -756,5 +756,19 @@
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
     "category_hub": "categories/productivity-workspace.html"
+  },
+  {
+    "date": "2026-12-27",
+    "folder": "day50",
+    "article": "guides/zapier-alternatives.html",
+    "article_file": "zapier-alternatives.html",
+    "hub": "best-tools.html",
+    "image": "zapier-alternatives-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed premium v2 sample in chat and said Ok, queue it, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/business-workflow-automation.html"
   }
 ]

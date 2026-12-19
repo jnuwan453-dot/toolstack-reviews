@@ -842,5 +842,47 @@
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan approved Asana vs ClickUp (held draft reviewed) 2026-12-19 Asia/Colombo. Dec 29 SECOND article; Dec 29 first article (AI customer support chatbot, day17) untouched. Adapted to premium site template (coral/cream, photo-first); prices checked December 19, 2026 on official vendor pages.",
     "category_hub": "categories/productivity-workspace.html"
+  },
+  {
+    "date": "2026-12-30",
+    "folder": "day56",
+    "article": "comparisons/grok-build-vs-devin-desktop.html",
+    "article_file": "grok-build-vs-devin-desktop.html",
+    "hub": "best-tools.html",
+    "image": "grok-build-vs-devin-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan approved all 8 queue-gap drafts in chat 2026-12-19 after premium v2 heroes. Dec 30 SECOND article; Dec 30 first article (automate your YouTube workflow, day18) untouched. Adapted to premium site template (dark terminal teal/amber, photo-first); prices checked December 19, 2026.",
+    "category_hub": "categories/ai-coding-web-app-builders.html"
+  },
+  {
+    "date": "2026-12-31",
+    "folder": "day57",
+    "article": "comparisons/wix-vs-webflow.html",
+    "article_file": "wix-vs-webflow.html",
+    "hub": "best-tools.html",
+    "image": "wix-vs-webflow-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan approved all 8 queue-gap drafts in chat 2026-12-19 after premium v2 heroes. Dec 31 SECOND article; Dec 31 first article (is Jasper worth it, day19) untouched. Adapted to premium site template (boutique sage/cream serif, photo-first); prices checked December 19, 2026.",
+    "category_hub": "categories/startup-ai-tools.html"
+  },
+  {
+    "date": "2027-01-01",
+    "folder": "day58",
+    "article": "guides/canva-alternatives.html",
+    "article_file": "canva-alternatives.html",
+    "hub": "best-tools.html",
+    "image": "canva-alternatives-2027-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan approved all 8 queue-gap drafts in chat 2026-12-19 after premium v2 heroes. Jan 1 SECOND article; Jan 1 first article (best AI tools for YouTubers, day20) untouched. Adapted to premium site template (navy/violet pink-orange gradient, photo-first); prices checked December 19, 2026.",
+    "category_hub": "categories/reviews-comparisons.html"
   }
 ]

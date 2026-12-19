@@ -45,11 +45,13 @@ def check(patterns):
                 u = part.strip().split(' ')[0]
                 if u.startswith('../') and not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(f), u))):
                     bad.append((rel, f'missing srcset {u}'))
-        if re.search(r'\bwe tested\b|(?<!not on )hands-on test(?!ing)', s, re.I):
+        if re.search(r'\bwe tested\b|(?<!not a )(?<!not on )hands-on test(?!ing)', s, re.I):
             bad.append((rel, 'banned claim'))
-        # top order: hero before KT
+        # top order: hero before KT, and photo-first hero before H1 band
         if s.find('tool-shot') > s.find('Key Takeaways'):
             bad.append((rel, 'hero after KT'))
+        if 'photo-first-hero' in s and s.find('photo-first-hero') > s.find('<h1'):
+            bad.append((rel, 'photo-first hero after H1'))
     print(f'checked {len(files)} files, problems {len(bad)}')
     for b in bad[:60]:
         print('BAD', b)

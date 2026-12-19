@@ -366,3 +366,7 @@ table.data th{background:var(--surface);font-weight:700}
   .footer-social a{display:inline-flex;align-items:center;min-height:48px;padding:10px 6px}
   .footer-bottom a{display:inline-flex;align-items:center;min-height:48px;padding:10px 4px}
 }
+
+/* Photo-first top (rules 92-94): distinct hook hero before slim H1 band */
+.photo-first-hero figure{margin:0}
+.photo-first-hero img{margin-bottom:0!important}

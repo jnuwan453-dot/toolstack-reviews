@@ -759,18 +759,19 @@
     "category_hub": "categories/productivity-workspace.html"
   },
   {
-    "date": "2026-12-20",
+    "date": "2026-12-19",
     "folder": "day50",
     "article": "guides/zapier-alternatives.html",
     "article_file": "zapier-alternatives.html",
     "hub": "best-tools.html",
     "image": "zapier-alternatives-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
-    "approval_note": "Nuwan reviewed premium v2 sample in chat and said Ok, queue it, 2026-12-19 Asia/Colombo. Moved Dec 27 to Dec 20 as extra third article at his order 2026-12-19 (Dec 20 pair untouched).",
-    "category_hub": "categories/business-workflow-automation.html"
+    "approval_note": "Nuwan reviewed premium v2 sample in chat and said Ok, queue it, 2026-12-19 Asia/Colombo. Moved Dec 27 to Dec 20 as extra third article at his order 2026-12-19 (Dec 20 pair untouched). Published early 2026-12-19 at Nuwan order (fix all) as extra article that day, fixing broken links from Pabbly Connect and Activepieces tool pages; Dec 20 pair untouched.",
+    "category_hub": "categories/business-workflow-automation.html",
+    "published_on": "2026-12-19"
   },
   {
     "date": "2026-12-27",

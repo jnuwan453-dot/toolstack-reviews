@@ -770,5 +770,33 @@
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed premium v2 sample in chat and said Ok, queue it, 2026-12-19 Asia/Colombo. Moved Dec 27 to Dec 20 as extra third article at his order 2026-12-19 (Dec 20 pair untouched).",
     "category_hub": "categories/business-workflow-automation.html"
+  },
+  {
+    "date": "2026-12-27",
+    "folder": "day51",
+    "article": "guides/best-ai-tools-2027.html",
+    "article_file": "best-ai-tools-2027.html",
+    "hub": "best-tools.html",
+    "image": "best-ai-tools-2027-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed premium v2 sample in chat and said queue both, 2026-12-19 Asia/Colombo. Dec 27 pair (seasonal + Calendly alternatives).",
+    "category_hub": "categories/reviews-comparisons.html"
+  },
+  {
+    "date": "2026-12-27",
+    "folder": "day52",
+    "article": "guides/calendly-alternatives.html",
+    "article_file": "calendly-alternatives.html",
+    "hub": "best-tools.html",
+    "image": "calendly-alternatives-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed premium v2 sample in chat and said queue both, 2026-12-19 Asia/Colombo. Dec 27 pair (seasonal + Calendly alternatives).",
+    "category_hub": "categories/productivity-workspace.html"
   }
 ]

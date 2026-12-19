@@ -131,6 +131,59 @@ def srcset_attrs(img_name: str, sizes: str) -> str:
         f' sizes="{sizes}"')
 
 
+ONESIGNAL_APP_ID = "108c26e9-43e4-4669-af7b-4e314b6247fd"
+# Prompt delay (approved 2026-12-19): official OneSignal Web SDK v16
+# promptOptions slidedown delay — auto-prompt from the 2nd pageview,
+# after a 20s wait. Init options apply to Custom Code Setup; a
+# dashboard-configured (Typical Site) prompt keeps its dashboard delay.
+ONESIGNAL_INIT = (
+    'OneSignal.init({\n'
+    f'      appId: "{ONESIGNAL_APP_ID}",\n'
+    '      promptOptions: { slidedown: { prompts: [{ type: "push", '
+    'autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },\n'
+    '    });')
+ONESIGNAL_SNIPPET = (
+    '<script src="https://cdn.onesignal.com/sdks/web/v16/'
+    'OneSignalSDK.page.js" defer></script>\n'
+    '<script>\n'
+    '  window.OneSignalDeferred = window.OneSignalDeferred || [];\n'
+    '  OneSignalDeferred.push(async function(OneSignal) {\n'
+    f'    await {ONESIGNAL_INIT}\n'
+    '  });\n</script>\n')
+
+
+def ensure_article_hooks(article_text: str, article_rel: str) -> str:
+    """Keep every published article on the site-wide hooks, whatever the
+    payload was built with: delayed OneSignal prompt and share.js
+    (which carries the GA4 visit_tool click event). Idempotent."""
+    text = article_text.replace(
+        "110c26e9-43e4-4669-af7b-4e314b6247fd", ONESIGNAL_APP_ID)
+    if "OneSignal.init" in text:
+        if "timeDelay" not in text:
+            text = re.sub(r'OneSignal\.init\(\{.*?\}\);', ONESIGNAL_INIT,
+                          text, count=1, flags=re.S)
+    elif "OneSignalSDK.page.js" in text:
+        init_script = (
+            '<script>\n'
+            '  window.OneSignalDeferred = window.OneSignalDeferred || [];\n'
+            '  OneSignalDeferred.push(async function(OneSignal) {\n'
+            f'    await {ONESIGNAL_INIT}\n'
+            '  });\n</script>\n')
+        text = re.sub(
+            r'(<script src="https://cdn\.onesignal\.com/sdks/web/v16/'
+            r'OneSignalSDK\.page\.js" defer></script>\n)',
+            r'\1' + init_script, text, count=1)
+    elif "</head>" in text:
+        text = text.replace("</head>", ONESIGNAL_SNIPPET + "</head>", 1)
+    if "</body>" in text and "share.js" not in text:
+        depth = article_rel.count("/")
+        prefix = "../" * depth
+        text = text.replace(
+            "</body>",
+            f'<script src="{prefix}share.js" defer></script>\n</body>', 1)
+    return text
+
+
 def publish_entry(e, work: Path) -> None:
     folder = work / e["folder"]
     # article + hero image
@@ -138,6 +191,10 @@ def publish_entry(e, work: Path) -> None:
     dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy(folder / e["article_file"], dst)
     article_text = dst.read_text(encoding="utf-8", errors="ignore")
+    hooked = ensure_article_hooks(article_text, e["article"])
+    if hooked != article_text:
+        dst.write_text(hooked, encoding="utf-8")
+        article_text = hooked
     img_src = resolve_payload_image(work / "images", e["image"],
                                     article_text)
     if img_src is not None:
@@ -162,12 +219,32 @@ def publish_entry(e, work: Path) -> None:
     # moves to the same date because this publish changes those pages.
     sm_path = ROOT / "sitemap.xml"
     sm = sm_path.read_text(encoding="utf-8")
+    # Image sitemap (added 2026-12-19): declare the image namespace and
+    # carry each article's og:image as <image:image> in its <url> entry.
+    if 'xmlns:image=' not in sm:
+        sm = sm.replace(
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+            1)
+    og = re.search(r'property="og:image" content="([^"]+)"', article_text)
+    image_tag = (f'<image:image><image:loc>{html.escape(og.group(1))}'
+                 f'</image:loc></image:image>') if og else ""
     if e["article"] not in sm:
         entry = (f'  <url><loc>{SITE}/{e["article"]}</loc>'
-                 f'<lastmod>{e["date"]}</lastmod><priority>0.7</priority></url>')
+                 f'<lastmod>{e["date"]}</lastmod><priority>0.7</priority>'
+                 f'{image_tag}</url>')
         if "</urlset>" not in sm:
             raise RuntimeError("sitemap.xml has no </urlset> to append before")
         sm = sm.replace("</urlset>", entry + "\n</urlset>")
+    elif image_tag:
+        # Already listed (re-run): add the image if the entry lacks one.
+        pat = re.compile(r'(<url>\s*<loc>' + re.escape(f'{SITE}/{e["article"]}')
+                         + r'</loc>.*?)(</url>)', re.S)
+        m = pat.search(sm)
+        if m and "<image:image>" not in m.group(1):
+            sm = sm[:m.start()] + m.group(1) + image_tag + m.group(2) \
+                + sm[m.end():]
     def bump_lastmod(sm_text, rel):
         loc = f"{SITE}/" if rel == "index.html" else f"{SITE}/{rel}"
         pat = re.compile(r'(<url><loc>' + re.escape(loc) + r'</loc>)'

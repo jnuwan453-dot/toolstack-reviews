@@ -4,6 +4,8 @@
    where available, otherwise a small menu of share links. */
 (function () {
   "use strict";
+  if (window.__toolstackShareLoaded) return;
+  window.__toolstackShareLoaded = true;
 
   var openMenu = null;
   var openBtn = null;
@@ -100,7 +102,42 @@
     }
   }
 
+
+  // GA4: outbound "Visit <Tool>" clicks (delegated; sponsored links are
+  // the Visit buttons site-wide, text match covers future variants).
+  function trackVisitTool(e) {
+    if (!e.target.closest) return;
+    var link = e.target.closest('a[rel~="sponsored"]');
+    if (!link) {
+      var a = e.target.closest('a[href^="http"]');
+      if (a && a.hostname !== window.location.hostname &&
+          /^\s*Visit\s+/.test(a.textContent || "")) link = a;
+    }
+    if (!link || typeof window.gtag !== "function") return;
+    var name = link.getAttribute("data-tool") ||
+               link.getAttribute("data-name") || "";
+    if (!name) {
+      var text = (link.textContent || "").replace(/\s+/g, " ").trim()
+        .replace(/^Visit\s+/, "").replace(/\s*(\u2192|&rarr;)\s*$/, "").trim();
+      if (text && text.toLowerCase() !== "site") {
+        name = text;
+      } else {
+        var card = link.closest("article, .rec-card, .tool-card");
+        var heading = card && card.querySelector("h3");
+        name = heading ? heading.textContent.replace(/\s+/g, " ").trim()
+                       : link.hostname;
+      }
+    }
+    window.gtag("event", "visit_tool", {
+      tool_name: name,
+      tool_url: link.href,
+      link_url: link.href,
+      page_location: window.location.href
+    });
+  }
+
   document.addEventListener("click", function (e) {
+    trackVisitTool(e);
     var copyBtn = e.target.closest("[data-copy]");
     if (copyBtn) {
       closeMenu();

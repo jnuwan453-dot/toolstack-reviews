@@ -107,6 +107,7 @@
   OneSignalDeferred.push(async function(OneSignal) {
     await OneSignal.init({
       appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
     });
   });
 </script>
@@ -361,5 +362,6 @@
   </div>
 </footer>
 <!--XMAS2026--><style id="xmas-ts">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#0f766e 0 22px,#f97316 22px 44px,#fff7ed 44px 66px,#be123c 66px 88px)}.xmas-badge{position:fixed;bottom:16px;right:16px;z-index:9998;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;padding:9px 15px;border-radius:14px;font:700 13px system-ui;box-shadow:0 10px 28px rgba(154,52,18,.22)}.xmas-dots{position:fixed;top:10px;left:0;right:0;height:14px;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,#f97316 3px,transparent 4px),radial-gradient(circle,#0f766e 3px,transparent 4px),radial-gradient(circle,#eab308 3px,transparent 4px);background-size:90px 14px,90px 14px,90px 14px;background-position:10px 0,40px 4px,70px 0;opacity:.85}@media(max-width:600px){.xmas-badge{bottom:10px;right:10px;padding:5px 10px;font-size:11px;opacity:.92;pointer-events:none}body{padding-bottom:44px}}</style><div class="xmas-dots"></div><div class="xmas-badge">🎄 Merry Christmas from ToolStack</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
+<script src="../share.js" defer></script>
 </body>
 </html>

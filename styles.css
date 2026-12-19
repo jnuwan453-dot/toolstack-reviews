@@ -356,3 +356,13 @@ table.data th{background:var(--surface);font-weight:700}
 .footer-social{margin-top:12px;font-size:.92rem}
 .footer-social a{color:var(--cyan,#0891b2);font-weight:600;text-decoration:none}
 .footer-social a:hover{text-decoration:underline}
+
+/* Mobile tap targets >=48px — nav/footer (approved fix, 2026-12-19) */
+@media (max-width:760px){
+  .logo{min-height:48px}
+  .main-nav a{display:inline-flex;align-items:center;min-height:48px;padding:12px 12px}
+  .footer-links ul{gap:0}
+  .footer-links a{display:inline-flex;align-items:center;min-height:48px;padding:10px 4px}
+  .footer-social a{display:inline-flex;align-items:center;min-height:48px;padding:10px 6px}
+  .footer-bottom a{display:inline-flex;align-items:center;min-height:48px;padding:10px 4px}
+}

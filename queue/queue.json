@@ -658,5 +658,47 @@
     "approved_on": "2026-12-17",
     "approval_note": "Dec 23 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-17 Asia/Colombo.",
     "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-21",
+    "folder": "day43",
+    "article": "guides/gemini-agent-review.html",
+    "article_file": "gemini-agent-review.html",
+    "hub": "best-tools.html",
+    "image": "gemini-agent-review-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/productivity-workspace.html"
+  },
+  {
+    "date": "2026-12-22",
+    "folder": "day44",
+    "article": "guides/semrush-vs-ahrefs.html",
+    "article_file": "semrush-vs-ahrefs.html",
+    "hub": "best-tools.html",
+    "image": "semrush-vs-ahrefs-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/marketing-seo-growth.html"
+  },
+  {
+    "date": "2026-12-23",
+    "folder": "day45",
+    "article": "guides/how-much-does-a-website-cost.html",
+    "article_file": "how-much-does-a-website-cost.html",
+    "hub": "best-tools.html",
+    "image": "how-much-does-a-website-cost-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/startup-ai-tools.html"
   }
 ]

@@ -581,12 +581,13 @@
     "article_file": "creatify-max-review.html",
     "hub": "best-tools.html",
     "image": "creatify-max-review-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 20 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14.",
-    "category_hub": "categories/marketing-seo-growth.html"
+    "category_hub": "categories/marketing-seo-growth.html",
+    "published_on": "2026-12-20"
   },
   {
     "date": "2026-12-19",

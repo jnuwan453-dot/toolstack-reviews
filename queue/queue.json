@@ -700,5 +700,61 @@
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo.",
     "category_hub": "categories/startup-ai-tools.html"
+  },
+  {
+    "date": "2026-12-24",
+    "folder": "day46",
+    "article": "guides/github-copilot-pricing.html",
+    "article_file": "github-copilot-pricing.html",
+    "hub": "best-tools.html",
+    "image": "github-copilot-pricing-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/ai-coding-web-app-builders.html"
+  },
+  {
+    "date": "2026-12-25",
+    "folder": "day47",
+    "article": "guides/runway-pricing-2026.html",
+    "article_file": "runway-pricing-2026.html",
+    "hub": "best-tools.html",
+    "image": "runway-pricing-2026-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-26",
+    "folder": "day48",
+    "article": "guides/is-canva-pro-worth-it.html",
+    "article_file": "is-canva-pro-worth-it.html",
+    "hub": "best-tools.html",
+    "image": "is-canva-pro-worth-it-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-26",
+    "folder": "day49",
+    "article": "guides/best-free-ai-tools-for-students.html",
+    "article_file": "best-free-ai-tools-for-students.html",
+    "hub": "best-tools.html",
+    "image": "best-free-ai-tools-for-students-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
+    "category_hub": "categories/productivity-workspace.html"
   }
 ]

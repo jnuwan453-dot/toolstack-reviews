@@ -11,7 +11,9 @@
 - [Comparisons](https://thetoolstackreviews.com/comparisons.html): Side-by-side comparisons of competing tools.
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
-- [Free prompt library](https://thetoolstackreviews.com/free-library.html): Copy-paste prompts organized by category.
+- [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 165 reviewed tools have a free plan, with starting prices where shown.
+- [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
 
@@ -42,6 +44,9 @@
 - [Review methodology](https://thetoolstackreviews.com/review-methodology.html)
 - [Affiliate disclosure](https://thetoolstackreviews.com/affiliate-disclosure.html)
 - [Contact](https://thetoolstackreviews.com/contact.html)
+- [Privacy policy](https://thetoolstackreviews.com/privacy.html)
+- [Terms of use](https://thetoolstackreviews.com/terms.html)
+- [Refund policy](https://thetoolstackreviews.com/refund-policy.html)
 
 ## Optional
 

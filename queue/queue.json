@@ -813,5 +813,33 @@
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan approved Mailchimp alternatives sample (Task 3/4) 2026-12-19 Asia/Colombo. Dec 28 second slot (earliest empty); prices re-verified 2026-12-19 on official pricing pages. Moved Dec 28 to Dec 23 as extra third article at Nuwan order 2026-12-19 (Dec 23 pair PixVerse + Website Cost untouched); anchor moved to Website Cost card; Christmas block added (publishes before Dec 26 auto-hide).",
     "category_hub": "categories/marketing-seo-growth.html"
+  },
+  {
+    "date": "2026-12-28",
+    "folder": "day54",
+    "article": "guides/buffer-vs-hootsuite.html",
+    "article_file": "buffer-vs-hootsuite.html",
+    "hub": "best-tools.html",
+    "image": "buffer-vs-hootsuite-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan approved Buffer vs Hootsuite (held draft reviewed) 2026-12-19 Asia/Colombo. Dec 28 SECOND article; Dec 28 first article (invoice processing, day16) untouched. Adapted to premium site template (teal/amber, photo-first); prices checked December 19, 2026 on official vendor pages.",
+    "category_hub": "categories/marketing-seo-growth.html"
+  },
+  {
+    "date": "2026-12-29",
+    "folder": "day55",
+    "article": "guides/asana-vs-clickup.html",
+    "article_file": "asana-vs-clickup.html",
+    "hub": "best-tools.html",
+    "image": "asana-vs-clickup-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan approved Asana vs ClickUp (held draft reviewed) 2026-12-19 Asia/Colombo. Dec 29 SECOND article; Dec 29 first article (AI customer support chatbot, day17) untouched. Adapted to premium site template (coral/cream, photo-first); prices checked December 19, 2026 on official vendor pages.",
+    "category_hub": "categories/productivity-workspace.html"
   }
 ]

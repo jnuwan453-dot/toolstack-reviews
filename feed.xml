@@ -6,7 +6,15 @@
     <description>Honest AI tool reviews, comparisons and practical guides — real pricing, no hype.</description>
     <language>en-us</language>
     <atom:link href="https://thetoolstackreviews.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 04:30:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:30:00 +0530</lastBuildDate>
+    <item>
+      <title>AI Now Builds Your Automations: What Zapier, Make and n8n Changed — and What It Costs</title>
+      <link>https://thetoolstackreviews.com/guides/automation-shakeup-zapier-make-n8n-december-2026.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/guides/automation-shakeup-zapier-make-n8n-december-2026.html</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 +0530</pubDate>
+      <description>Zapier Next Gen Zaps, Make for Claude and n8n v3 landed within days. What changed for your automations — and what it costs now.</description>
+      <media:content url="https://thetoolstackreviews.com/images/automation-shakeup-zapier-make-n8n-hook.webp" medium="image"/>
+    </item>
     <item>
       <title>Best Email Marketing Tools: 7 Picks for Small Businesses and Creators</title>
       <link>https://thetoolstackreviews.com/guides/best-email-marketing-tools.html</link>
@@ -20,7 +28,7 @@
       <link>https://thetoolstackreviews.com/guides/flux-3-1-video-review.html</link>
       <guid isPermaLink="true">https://thetoolstackreviews.com/guides/flux-3-1-video-review.html</guid>
       <pubDate>Fri, 18 Dec 2026 04:30:00 +0530</pubDate>
-      <description>FLUX 3.1 Video review: Black Forest Labs' reference-to-video model takes up to 8 image, clip and audio references and returns video with sound. Pricing checked 14 December 2026.</description>
+      <description>FLUX 3.1 Video review: Black Forest Labs' reference-to-video model takes up to 8 image, clip and audio references, returns video with sound. Checked 14 Dec 2026.</description>
       <media:content url="https://thetoolstackreviews.com/images/flux-3-1-video-review-hook.webp" medium="image"/>
     </item>
     <item>
@@ -36,7 +44,7 @@
       <link>https://thetoolstackreviews.com/guides/claude-duet-review.html</link>
       <guid isPermaLink="true">https://thetoolstackreviews.com/guides/claude-duet-review.html</guid>
       <pubDate>Thu, 17 Dec 2026 04:30:00 +0530</pubDate>
-      <description>Anthropic took Claude Duet out of research preview on December 10, 2026. What it does, which plans include it, what it costs, and who should use it. Checked 14 December 2026.</description>
+      <description>Anthropic took Claude Duet out of research preview on December 10, 2026. What it does, which plans include it, and what it costs. Checked 14 Dec 2026.</description>
       <media:content url="https://thetoolstackreviews.com/images/claude-duet-review-hook.webp" medium="image"/>
     </item>
     <item>
@@ -52,7 +60,7 @@
       <link>https://thetoolstackreviews.com/guides/nano-banana-3-review.html</link>
       <guid isPermaLink="true">https://thetoolstackreviews.com/guides/nano-banana-3-review.html</guid>
       <pubDate>Wed, 16 Dec 2026 04:30:00 +0530</pubDate>
-      <description>Google launched Nano Banana 3 on December 8, 2026: object-level edits, layer splitting, transparent backgrounds and 8K output in Gemini, Search, Flow and the API. Checked 14 December 2026.</description>
+      <description>Google&amp;#x27;s Nano Banana 3 edits one object without changing everything else. Pricing, limits and who it suits — checked Dec 2026.</description>
       <media:content url="https://thetoolstackreviews.com/images/nano-banana-3-review-hook.webp" medium="image"/>
     </item>
     <item>
@@ -68,7 +76,7 @@
       <link>https://thetoolstackreviews.com/guides/gpt-6-3-astra-guide.html</link>
       <guid isPermaLink="true">https://thetoolstackreviews.com/guides/gpt-6-3-astra-guide.html</guid>
       <pubDate>Tue, 15 Dec 2026 04:30:00 +0530</pubDate>
-      <description>OpenAI launched GPT-6.3 Astra on December 11, 2026: native audio and video, a persistent mode that works for hours, 3x usage limits, unchanged API prices. Checked 14 December 2026.</description>
+      <description>OpenAI launched GPT-6.3 Astra on December 11, 2026: native audio and video, a persistent mode that works for hours, 3x usage limits. Checked 14 Dec 2026.</description>
       <media:content url="https://thetoolstackreviews.com/images/gpt-6-3-astra-guide-hook.webp" medium="image"/>
     </item>
     <item>
@@ -76,7 +84,7 @@
       <link>https://thetoolstackreviews.com/guides/meta-muse-code-review.html</link>
       <guid isPermaLink="true">https://thetoolstackreviews.com/guides/meta-muse-code-review.html</guid>
       <pubDate>Tue, 15 Dec 2026 04:30:00 +0530</pubDate>
-      <description>Meta Muse Code is a terminal and CI coding agent built for Muse Spark, with plans from $5 a month. What it does, what it costs, and the data trade-off to know first. Checked 15 December 2026.</description>
+      <description>Meta Muse Code is a terminal and CI coding agent from $5/month. Plans, limits and the catch — checked Dec 2026.</description>
       <media:content url="https://thetoolstackreviews.com/images/meta-muse-code-review-hook.webp" medium="image"/>
     </item>
     <item>

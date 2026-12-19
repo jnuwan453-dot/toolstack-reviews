@@ -24,7 +24,7 @@
 <meta property="og:site_name" content="ToolStack Reviews">
 <meta property="og:title" content="ToolStack Reviews — AI Tools, Automation &amp; SaaS Reviews">
 <meta property="og:description" content="Independent reviews, comparisons and tutorials for AI tools, automation platforms and SaaS — research-based reviews, verified pricing, honest pros and cons.">
-<meta property="og:url" content="https://thetoolstackreviews.com/index.html">
+<meta property="og:url" content="https://thetoolstackreviews.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ToolStack Reviews — AI Tools, Automation &amp; SaaS Reviews">
 <meta name="twitter:description" content="Independent reviews, comparisons and tutorials for AI tools, automation platforms and SaaS — research-based reviews, verified pricing, honest pros and cons.">
@@ -84,9 +84,6 @@
       <a href="tool-finder.html">Tool Finder</a>
       <a href="review-methodology.html">Methodology</a>
       <a href="about.html">About</a>
-      <a href="terms.html">Terms</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="refund-policy.html">Refund Policy</a>
     </nav>
   </div>
 </header>
@@ -115,65 +112,8 @@
 <h2>Get the free Small Business AI Starter Stack checklist</h2>
 <p>A short email when a new review, comparison, or automation guide goes live. No spam, no selling your address, unsubscribe any time.</p>
 <span class="magnet">Free when you join: <strong>The Small Business AI Starter Stack</strong> — a one-page checklist of the first tools a small business should set up, in order.</span>
-<!-- Google sign-in (hero band — same Worker/offer as the bottom signup box, unique element IDs) -->
-<div class="g-signin" style="margin:0 0 14px">
-  <div id="g-signin-button-hero"></div>
-  <p id="g-signin-msg-hero" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
-  <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox. Signing up is only for the newsletter — a short email when a new review, comparison, or automation guide goes live.</p>
-</div>
-<script src="https://accounts.google.com/gsi/client" async defer></script>
-<script>
-  var GSIGNIN_HERO_CONFIG = {
-    offer: "ts-newsletter",
-    workerUrl: "https://google-signin.jnuwan453.workers.dev",
-    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
-  };
-  function gSigninHeroShowMsg(text) {
-    var m = document.getElementById("g-signin-msg-hero");
-    m.textContent = text;
-    m.style.display = "block";
-  }
-  function gSigninHeroOnCredential(response) {
-    gSigninHeroShowMsg("Almost done — sending your confirmation email\u2026");
-    fetch(GSIGNIN_HERO_CONFIG.workerUrl + "/google-signup", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_HERO_CONFIG.offer })
-    })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-      .then(function (res) {
-        if (res.ok && res.j.ok) {
-          gSigninHeroShowMsg("Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)");
-        } else {
-          gSigninHeroShowMsg("The Google button hit a problem — please use the email form below instead.");
-        }
-      })
-      .catch(function () {
-        gSigninHeroShowMsg("The Google button hit a problem — please use the email form below instead.");
-      });
-  }
-  window.addEventListener("load", function () {
-    if (!window.google || !google.accounts || !google.accounts.id) {
-      gSigninHeroShowMsg("Please use the email form below to join.");
-      return;
-    }
-    google.accounts.id.initialize({
-      client_id: GSIGNIN_HERO_CONFIG.clientId,
-      callback: gSigninHeroOnCredential,
-      ux_mode: "popup"
-    });
-    google.accounts.id.renderButton(document.getElementById("g-signin-button-hero"), {
-      type: "standard",
-      theme: "filled_blue",
-      size: "large",
-      text: "continue_with",
-      shape: "pill",
-      logo_alignment: "left"
-    });
-  });
-</script>
-<!-- /Google sign-in (hero band) -->
-<div id="mlb2-49336128" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49336128">
+<p class="nl-join-label" style="color:#fff;font-weight:bold;font-size:15px;margin:18px 0 10px">Join with email</p>
+    <div id="mlb2-49336128" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49336128">
       <div class="ml-form-align-center ">
         <div class="ml-form-embedWrapper embedForm">
 
@@ -249,6 +189,65 @@
         </div>
       </div>
     </div>
+<!-- Google sign-in (hero band — same Worker/offer as the bottom signup box, unique element IDs) -->
+<div class="g-signin" style="margin:16px 0 0">
+  <div id="g-signin-button-hero"></div>
+  <p id="g-signin-msg-hero" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
+  <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">Or continue with Google in one click, then confirm in your inbox. Signing up is only for the newsletter — a short email when a new review, comparison, or automation guide goes live.</p>
+</div>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_HERO_CONFIG = {
+    offer: "ts-newsletter",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninHeroShowMsg(text) {
+    var m = document.getElementById("g-signin-msg-hero");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninHeroOnCredential(response) {
+    gSigninHeroShowMsg("Almost done — sending your confirmation email\u2026");
+    fetch(GSIGNIN_HERO_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_HERO_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninHeroShowMsg("Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninHeroShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninHeroShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninHeroShowMsg("Please use the email form above to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_HERO_CONFIG.clientId,
+      callback: gSigninHeroOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button-hero"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+<!-- /Google sign-in (hero band) -->
+
 
   <script>
     function ml_webform_success_49336128() {
@@ -284,14 +283,14 @@
 
 <section style="padding-top:8px"><div class="container">
 <h2>Trending this month</h2>
-<p class="section-intro">Widely known tools readers often compare first. This is an editorial shortlist, not a ranking or a verdict. Where a full review is live, you will find it in the guides below and in the directory.</p>
+<p class="section-intro">Widely known tools readers often compare first. This is an editorial shortlist, not a ranking or a verdict. Click any tool to open its full profile — pricing, pros and cons, and who it fits.</p>
 <div class="trending-grid">
-  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">1</span><h3><a href="tools.html?q=ChatGPT">ChatGPT</a></h3></div><p>OpenAI's conversational AI assistant for writing, brainstorming, coding help, and everyday problem-solving.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/chatgpt.html" data-name="ChatGPT" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/chatgpt.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
-  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">2</span><h3><a href="tools.html?q=Claude">Claude</a></h3></div><p>Anthropic's AI assistant, widely used for long-form writing, analysis, and working with long documents.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/claude.html" data-name="Claude" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/claude.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
-  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/zapier.png" alt="Zapier logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">3</span><h3><a href="tools.html?q=Zapier">Zapier</a></h3></div><p>The best-known no-code automation platform, connecting thousands of apps into automated workflows.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/zapier.html" data-name="Zapier" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/zapier.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
-  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/make.png" alt="Make logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">4</span><h3><a href="tools.html?q=Make">Make</a></h3></div><p>A visual automation platform popular as a flexible, lower-cost alternative to Zapier.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/make.html" data-name="Make" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/make.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
-  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/notion-ai.png" alt="Notion AI logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">5</span><h3><a href="tools.html?q=Notion+AI">Notion AI</a></h3></div><p>AI drafting, summarizing, and Q&amp;A built directly into the Notion workspace.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/notion-ai.html" data-name="Notion AI" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/notion-ai.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
-  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/elevenlabs.png" alt="ElevenLabs logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">6</span><h3><a href="tools.html?q=ElevenLabs">ElevenLabs</a></h3></div><p>AI voice generation and text-to-speech used by creators, publishers, and developers.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/elevenlabs.html" data-name="ElevenLabs" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/elevenlabs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
+  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/chatgpt.png" alt="ChatGPT logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">1</span><h3><a href="tools/chatgpt.html">ChatGPT</a></h3></div><p>OpenAI's conversational AI assistant for writing, brainstorming, coding help, and everyday problem-solving.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/chatgpt.html" data-name="ChatGPT" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/chatgpt.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
+  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/claude.png" alt="Claude logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">2</span><h3><a href="tools/claude.html">Claude</a></h3></div><p>Anthropic's AI assistant, widely used for long-form writing, analysis, and working with long documents.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/claude.html" data-name="Claude" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/claude.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
+  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/zapier.png" alt="Zapier logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">3</span><h3><a href="tools/zapier.html">Zapier</a></h3></div><p>The best-known no-code automation platform, connecting thousands of apps into automated workflows.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/zapier.html" data-name="Zapier" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/zapier.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
+  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/make.png" alt="Make logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">4</span><h3><a href="tools/make.html">Make</a></h3></div><p>A visual automation platform popular as a flexible, lower-cost alternative to Zapier.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/make.html" data-name="Make" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/make.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
+  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/notion-ai.png" alt="Notion AI logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">5</span><h3><a href="tools/notion-ai.html">Notion AI</a></h3></div><p>AI drafting, summarizing, and Q&amp;A built directly into the Notion workspace.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/notion-ai.html" data-name="Notion AI" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/notion-ai.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
+  <div class="card has-img"><div class="tool-logo-band"><img src="images/logos/elevenlabs.png" alt="ElevenLabs logo" loading="lazy" width="128" height="128"></div><div class="card-body"><div class="trend-head"><span class="trend-rank">6</span><h3><a href="tools/elevenlabs.html">ElevenLabs</a></h3></div><p>AI voice generation and text-to-speech used by creators, publishers, and developers.</p><div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/tools/elevenlabs.html" data-name="ElevenLabs" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/tools/elevenlabs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div></div></div>
 </div>
 </div></section>
 
@@ -314,7 +313,7 @@
 <p class="section-intro">Practical ToolStack products that go deeper than the free reviews and guides on this site.</p>
 <div class="grid">
   <div class="card has-img"><img class="card-img" src="images/small-business-ai-starter-stack-wide.webp" srcset="images/small-business-ai-starter-stack-wide-480w.webp 480w, images/small-business-ai-starter-stack-wide-800w.webp 800w, images/small-business-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The Small Business AI Starter Stack — Pro Edition" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Small Business AI Starter Stack — Pro Edition</h3><p>The AI tools, setup and workflows a small business needs to get started with AI, gathered into one practical pack.</p><a class="card-link" href="https://payhip.com/b/uZ4pN" target="_blank" rel="noopener">See it on Payhip →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/local-business-ai-starter-stack-wide.webp" srcset="images/local-business-ai-starter-stack-wide-480w.webp 480w, images/local-business-ai-starter-stack-wide-800w.webp 800w, images/local-business-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The Local Business AI Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Local Business AI Starter Stack</h3><p>AI tools, ready-to-use prompts and weekly workflows for cafés, salons, gyms, clinics and shops — free ($0) and paid ($47/mo) paths, prices checked where shown.</p><a class="card-link" href="shop.html#local-business">See full details →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/local-business-ai-starter-stack-wide.webp" srcset="images/local-business-ai-starter-stack-wide-480w.webp 480w, images/local-business-ai-starter-stack-wide-800w.webp 800w, images/local-business-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The Local Business AI Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Local Business AI Starter Stack</h3><p>AI tools, ready-to-use prompts and weekly workflows for cafés, salons, gyms, clinics and shops — guide $19; inside, a $0/mo free tool path and a $47/mo paid tool path, prices checked where shown.</p><a class="card-link" href="shop.html#local-business">See full details →</a></div></div>
   <div class="card has-img"><img class="card-img" src="images/freelancer-ai-starter-stack-wide.webp" srcset="images/freelancer-ai-starter-stack-wide-480w.webp 480w, images/freelancer-ai-starter-stack-wide-800w.webp 800w, images/freelancer-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The Freelancer AI Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Freelancer AI Starter Stack</h3><p>Proposals, client updates, meeting notes and follow-ups for solo freelancers — five tools, free ($0) and paid paths, prices checked where shown.</p><a class="card-link" href="shop.html#freelancer-ai-starter-stack">See full details →</a></div></div>
   <div class="card has-img"><img class="card-img" src="images/gpt-6-3-astra-guide-cover-wide.webp" srcset="images/gpt-6-3-astra-guide-cover-wide-480w.webp 480w, images/gpt-6-3-astra-guide-cover-wide-800w.webp 800w, images/gpt-6-3-astra-guide-cover-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The GPT-6.3 Astra Guide" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The GPT-6.3 Astra Guide</h3><p>What Astra changed, checked pricing, 3 workflows and 9 copy-paste prompts — prices checked 14 December 2026.</p><a class="card-link" href="shop.html#gpt-6-3-astra-guide">See full details →</a></div></div>
   <div class="card has-img"><img class="card-img" src="images/ai-for-your-online-store.webp" srcset="images/ai-for-your-online-store-480w.webp 480w, images/ai-for-your-online-store-800w.webp 800w, images/ai-for-your-online-store.webp 1200w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of AI for Your Online Store: The E-Commerce Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>AI for Your Online Store</h3><p>Listings, support replies, review requests and restock alerts for solo Shopify, Etsy and WooCommerce sellers — free ($0) path included.</p><a class="card-link" href="shop.html#ai-for-your-online-store">See full details →</a></div></div>
@@ -327,8 +326,8 @@
 <p class="section-intro">Five kinds of coverage, one goal: helping you choose software with your eyes open.</p>
 <div class="grid">
   <div class="card has-img"><img class="card-img" src="images/cat-writing.webp" srcset="images/cat-writing-480w.webp 480w, images/cat-writing-800w.webp 800w, images/cat-writing.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A writer's desk with a laptop showing AI-assisted drafting" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Tools Reviews</h3><p>One tool at a time: what it does, what it costs, where it shines, and where it falls short.</p><span class="count">167 tools in the directory</span><a class="card-link" href="tools.html">Browse tools →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/cat-media.webp" srcset="images/cat-media-480w.webp 480w, images/cat-media-800w.webp 800w, images/cat-media.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A creator's screen with AI-generated video and media artwork" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Best Tools For...</h3><p>Shortlists for a specific job — AI writing tools for small businesses, image generators for marketers, and more.</p><span class="count">26 guides &amp; reviews live</span><a class="card-link" href="best-tools.html">See the guides →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/vs-automation.webp" srcset="images/vs-automation-480w.webp 480w, images/vs-automation-800w.webp 800w, images/vs-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Two rivers of light, orange and purple, connecting chains of glowing app tiles" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Comparisons</h3><p>Head-to-head matchups between the tools you are actually choosing between, feature by feature and dollar by dollar.</p><span class="count">8 matchups live</span><a class="card-link" href="comparisons.html">See the matchups →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/cat-media.webp" srcset="images/cat-media-480w.webp 480w, images/cat-media-800w.webp 800w, images/cat-media.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A creator's screen with AI-generated video and media artwork" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Best Tools For...</h3><p>Shortlists for a specific job — AI writing tools for small businesses, image generators for marketers, and more.</p><span class="count">38 guides &amp; reviews live</span><a class="card-link" href="best-tools.html">See the guides →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/vs-automation.webp" srcset="images/vs-automation-480w.webp 480w, images/vs-automation-800w.webp 800w, images/vs-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Two rivers of light, orange and purple, connecting chains of glowing app tiles" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Comparisons</h3><p>Head-to-head matchups between the tools you are actually choosing between, feature by feature and dollar by dollar.</p><span class="count">9 matchups live</span><a class="card-link" href="comparisons.html">See the matchups →</a></div></div>
   <div class="card has-img"><img class="card-img" src="images/cat-automation.webp" srcset="images/cat-automation-480w.webp 480w, images/cat-automation-800w.webp 800w, images/cat-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Connected apps and workflow nodes showing an automated process" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Automation Tutorials</h3><p>Step-by-step, no-code guides for connecting your apps and automating repetitive work with platforms like Zapier, Make, and n8n.</p><span class="count">Workflow guides live</span><a class="card-link" href="tools.html?cat=Automation">Automation tools →</a></div></div>
   <div class="card has-img"><img class="card-img" src="images/guide-free.webp" srcset="images/guide-free-480w.webp 480w, images/guide-free-800w.webp 800w, images/guide-free.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="An open glowing toolbox with luminous app icons rising out of it" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Alternatives &amp; Pricing</h3><p>Honest alternatives when a tool gets too expensive or stops fitting, plus pricing guides that explain what you really pay.</p><span class="count">Deals &amp; free tiers page live</span><a class="card-link" href="deals.html">See deals →</a></div></div>
 </div>
@@ -979,73 +978,7 @@
       }
     </style>
 
-<!-- Google sign-in (added alongside the MailerLite form — the form below is unchanged) -->
-<div class="g-signin" style="margin:0 0 14px">
-  <div id="g-signin-button"></div>
-  <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
-  <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox. Signing up is only for the newsletter — a short email when a new review, comparison, or automation guide goes live.</p>
-</div>
-<script>
-  // ===== PER-CARD CONFIG — only "offer" changes per card (see table) =====
-  var GSIGNIN_CONFIG = {
-    offer: "ts-newsletter", // gsh-newsletter | gsh-article | ts-newsletter | ts-cheatsheet
-    workerUrl: "https://google-signin.jnuwan453.workers.dev",
-    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com" // public value
-  };
-  // =======================================================================
-
-  function gSigninShowMsg(text) {
-    var m = document.getElementById("g-signin-msg");
-    m.textContent = text;
-    m.style.display = "block";
-  }
-
-  function gSigninOnCredential(response) {
-    // Google has verified the reader and handed us a signed ID token.
-    // The Worker verifies it again server-side, stores a pending record,
-    // and emails the reader a confirmation link from THIS site's domain.
-    gSigninShowMsg("Almost done — sending your confirmation email…");
-    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
-    })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-      .then(function (res) {
-        if (res.ok && res.j.ok) {
-          gSigninShowMsg("Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)");
-        } else {
-          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
-        }
-      })
-      .catch(function () {
-        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
-      });
-  }
-
-  window.addEventListener("load", function () {
-    if (!window.google || !google.accounts || !google.accounts.id) {
-      // Google's script was blocked or failed to load: point at the form
-      // below, which remains the working signup path.
-      gSigninShowMsg("Please use the email form below to join.");
-      return;
-    }
-    google.accounts.id.initialize({
-      client_id: GSIGNIN_CONFIG.clientId,
-      callback: gSigninOnCredential,
-      ux_mode: "popup"
-    });
-    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
-      type: "standard",
-      theme: "filled_blue",
-      size: "large",
-      text: "continue_with",
-      shape: "pill",
-      logo_alignment: "left"
-    });
-  });
-</script>
-<!-- /Google sign-in -->
+    <p class="nl-join-label" style="color:#fff;font-weight:bold;font-size:15px;margin:18px 0 10px">Join with email</p>
     <div id="mlb2-49336128-b" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49336128">
       <div class="ml-form-align-center ">
         <div class="ml-form-embedWrapper embedForm">
@@ -1121,6 +1054,74 @@
         </div>
       </div>
     </div>
+<!-- Google sign-in (added alongside the MailerLite form — the form below is unchanged) -->
+<div class="g-signin" style="margin:16px 0 0">
+  <div id="g-signin-button"></div>
+  <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
+  <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">Or continue with Google in one click, then confirm in your inbox. Signing up is only for the newsletter — a short email when a new review, comparison, or automation guide goes live.</p>
+</div>
+<script>
+  // ===== PER-CARD CONFIG — only "offer" changes per card (see table) =====
+  var GSIGNIN_CONFIG = {
+    offer: "ts-newsletter", // gsh-newsletter | gsh-article | ts-newsletter | ts-cheatsheet
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com" // public value
+  };
+  // =======================================================================
+
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+
+  function gSigninOnCredential(response) {
+    // Google has verified the reader and handed us a signed ID token.
+    // The Worker verifies it again server-side, stores a pending record,
+    // and emails the reader a confirmation link from THIS site's domain.
+    gSigninShowMsg("Almost done — sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      // Google's script was blocked or failed to load: point at the form
+      // below, which remains the working signup path.
+      gSigninShowMsg("Please use the email form above to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+<!-- /Google sign-in -->
+
 
   <script>
     function ml_webform_success_49336128() {

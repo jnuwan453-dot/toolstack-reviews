@@ -798,5 +798,19 @@
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed premium v2 sample in chat and said queue both, 2026-12-19 Asia/Colombo. Dec 27 pair (seasonal + Calendly alternatives).",
     "category_hub": "categories/productivity-workspace.html"
+  },
+  {
+    "date": "2026-12-28",
+    "folder": "day53",
+    "article": "guides/mailchimp-alternatives.html",
+    "article_file": "mailchimp-alternatives.html",
+    "hub": "best-tools.html",
+    "image": "mailchimp-alternatives-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Nuwan approved Mailchimp alternatives sample (Task 3/4) 2026-12-19 Asia/Colombo. Dec 28 second slot (earliest empty); prices re-verified 2026-12-19 on official pricing pages.",
+    "category_hub": "categories/marketing-seo-growth.html"
   }
 ]

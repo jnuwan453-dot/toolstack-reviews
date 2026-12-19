@@ -158,19 +158,18 @@
   </div>
 </header>
 <main><article>
-<div class="page-hero band"><div class="container">
-<h1>How to Connect ChatGPT to Google Sheets (No Code)</h1>
-<p>Your sheet is doing the storing. ChatGPT can do the reading, summarizing, replying and cleaning — no code required. Three working methods, with the steps, the real costs, and the limits of each.</p>
-<p class="byline" style="font-size:.92rem;margin:12px 0 0">By <a href="../author.html" style="color:#fff;text-decoration:underline">Nuwan Janaka</a> &middot; Founder &amp; Editor</p>
-</div></div>
+<div class="page-hero band" style="padding:20px 0 18px"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb" style="margin:0;color:#c9d6ea"><a href="../index.html">Home</a> &rsaquo; <a href="../best-tools.html">Guides</a></nav><h1 style="margin:6px 0 0">How to Connect ChatGPT to Google Sheets (No Code)</h1></div></div>
 <section style="padding-top:18px"><div class="container">
 <div class="prose" style="padding-top:0">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rarr; <a href="../best-tools.html">Guides</a> &rarr; <span>How to Connect ChatGPT to Google Sheets (No Code)</span></nav>
-<p class="last-updated">Last updated: <time datetime="2026-12-02">2 December 2026</time> · Method details checked against the vendors' published documentation.</p>
 
-<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial is compiled from the vendors' own documentation and marketplace listings, linked throughout. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
-<img class="card-img" src="../images/chatgpt-google-sheets-hook.webp" srcset="../images/chatgpt-google-sheets-hook-480w.webp 480w, ../images/chatgpt-google-sheets-hook-800w.webp 800w, ../images/chatgpt-google-sheets-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Guide cover: Your sheet does the storing. ChatGPT does the work — automation flows connecting apps" width="1600" height="900" style="border-radius:14px;margin-bottom:22px" fetchpriority="high">
-<div class="key-takeaways">
+
+
+
+<!-- visual-first-top -->
+<figure class="tool-shot" ><img src="../images/chatgpt-google-sheets-hook.webp" srcset="../images/chatgpt-google-sheets-hook-480w.webp 480w, ../images/chatgpt-google-sheets-hook-800w.webp 800w, ../images/chatgpt-google-sheets-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 778px" alt="Guide cover: Your sheet does the storing. ChatGPT does the work — automation flows connecting apps" width="1600" height="900" style="border-radius:14px;margin-bottom:22px" fetchpriority="high"></figure>
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Your sheet is doing the storing.</p>
+<p class="last-updated" style="margin:0 0 18px">Updated 2 December 2026 · Method details checked against the vendors&#x27; published documentation. · By <a href="../author.html">Nuwan Janaka</a> · Founder &amp; Editor · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
+<div class="key-takeaways" style="margin:0 0 18px">
     <h2>Key Takeaways</h2>
     <ul>
       <li>Three no-code ways to use ChatGPT with Google Sheets: OpenAI&#x27;s sidebar add-on, GPT formulas in cells, and a Zapier or Make automation — steps, costs and limits.</li>
@@ -178,8 +177,18 @@
       <li>That busywork is exactly what ChatGPT is good at — and you can put it to work inside Google Sheets without writing a line of code.</li>
     </ul>
   </div>
+<nav aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px">
+<a href="#what-you-can-do-once-chatgpt-is-connected" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">What you can</a>
+<a href="#method-1-openai-s-official-chatgpt-add-on-for-google-sheets" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Method 1: OpenAI&#x27;s</a>
+<a href="#method-2-gpt-formulas-inside-your-cells-gpt-for-sheets-and-d" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Method 2: GPT</a>
+<a href="#method-3-an-automation-that-runs-on-every-new-row-zapier-or-" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Method 3: An</a>
+</nav>
+<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial is compiled from the vendors' own documentation and marketplace listings, linked throughout. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
+<p>ChatGPT can do the reading, summarizing, replying and cleaning — no code required. Three working methods, with the steps, the real costs, and the limits of each.</p>
+
+
 <p>Somewhere in your Google Drive there is a sheet full of customer feedback nobody has summarized, leads nobody has answered, and rows nobody has cleaned up. That busywork is exactly what ChatGPT is good at — and you can put it to work inside Google Sheets without writing a line of code. There are three no-code ways to connect them: a sidebar assistant inside your sheet, AI formulas you type into a cell, and an automation that runs every time a new row arrives. This guide walks through all three, with the steps, the real costs, and the limits of each.</p>
-<h2>What you can do once ChatGPT is connected</h2>
+<h2 id="what-you-can-do-once-chatgpt-is-connected">What you can do once ChatGPT is connected</h2>
 <ul>
 <li><strong>Summarize rows:</strong> turn long feedback comments or support messages into one-line summaries in the next column.</li>
 <li><strong>Draft replies:</strong> generate a first-draft response to an inquiry or review, ready for you to check and send.</li>
@@ -187,7 +196,7 @@
 <li><strong>Generate content in bulk:</strong> product descriptions, captions, or subject lines for every row in a list, not one at a time.</li>
 <li><strong>Classify and tag:</strong> sort leads, tickets, or survey answers into categories you define.</li>
 </ul>
-<h2>Method 1: OpenAI's official ChatGPT add-on for Google Sheets</h2>
+<h2 id="method-1-openai-s-official-chatgpt-add-on-for-google-sheets">Method 1: OpenAI's official ChatGPT add-on for Google Sheets</h2>
 <p>The simplest route is the one OpenAI itself publishes. ChatGPT for Google Sheets is an add-on that lives in a sidebar inside your spreadsheet. You chat with it in plain language about the sheet you have open, and it can build, update, and explain the spreadsheet — creating tables and formulas, cleaning up data, and answering questions about the numbers. Because it works inside the file, it suits one-off work best: tidying a sheet you just received, or understanding a report.</p>
 <p><strong>What you need:</strong> a Google account, a ChatGPT account (any plan — OpenAI lists the add-on for Free, Go, Plus, Pro, Business, Enterprise, Edu, and K-12 users), and permission to install add-ons. A Workspace admin may need to allow it first.</p>
 <ol>
@@ -199,7 +208,7 @@
 <li>Review what it changed. If something looks wrong, use <strong>Edit &rarr; Undo</strong> or <strong>File &rarr; Version history</strong>.</li>
 </ol>
 <p><strong>What it costs:</strong> there is no separate add-on subscription — usage runs on your ChatGPT plan, and how much you can use depends on the plan, with Free and Go the most limited. Check OpenAI's <a href="https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets" target="_blank" rel="noopener nofollow">help page for ChatGPT for Excel and Google Sheets</a> for your plan's current terms. One limit to know: the sidebar only works while you are in the sheet asking it to do things. It does not watch for new rows on its own — that is Method 3's job.</p>
-<h2>Method 2: GPT formulas inside your cells (GPT for Sheets and Docs)</h2>
+<h2 id="method-2-gpt-formulas-inside-your-cells-gpt-for-sheets-and-d">Method 2: GPT formulas inside your cells (GPT for Sheets and Docs)</h2>
 <p>If your work is bulk work — the same task applied to hundreds of rows — a formula beats a chat sidebar. The long-running add-on for this is <strong>GPT for Sheets and Docs</strong>, made by Talarian (now also branded GPT for Work). It adds custom functions you type into a cell like any other Sheets formula; each one sends that row to an AI model and writes the answer back. Fill the formula down a column and a whole list gets processed in one pass.</p>
 <p><strong>What you need:</strong> a Google account and the add-on from the Google Workspace Marketplace. Use the add-on's own usage credits, or connect your own OpenAI API key for direct billing.</p>
 <ol>
@@ -211,7 +220,7 @@
 </ol>
 <p><strong>What it costs:</strong> this add-on's pricing has changed several times and has been sold in more than one form (credit packs and subscriptions have both been offered), so check current pricing on the vendor's site or Marketplace listing first. Either way, AI usage is the meter that matters: a thousand rows cost more than fifty, in add-on credits or API charges alike.</p>
 <img class="card-img" src="../images/sub-5-api.webp" srcset="../images/sub-5-api-480w.webp 480w, ../images/sub-5-api-800w.webp 800w, ../images/sub-5-api.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Connecting apps and data through an API" width="1600" height="900" loading="lazy" style="border-radius:14px;margin:22px 0">
-<h2>Method 3: An automation that runs on every new row (Zapier or Make)</h2>
+<h2 id="method-3-an-automation-that-runs-on-every-new-row-zapier-or-">Method 3: An automation that runs on every new row (Zapier or Make)</h2>
 <p>The third method takes you out of the sheet entirely. An automation platform watches your spreadsheet; when a new row appears it sends the row's contents to ChatGPT, then writes the answer back — no one has to open the file. This is the right pattern for anything ongoing: a lead form, a feedback inbox, a content pipeline. <a href="../tools/zapier.html">Zapier</a> is the best-known platform for this; its app directory even lists a ready-made template called "Send prompts to ChatGPT from Google Sheets and save the responses."</p>
 <p><strong>What you need:</strong> a Zapier account, an OpenAI account with API access (Zapier's app is called <strong>ChatGPT (OpenAI)</strong> and connects with an API key, not your ChatGPT login; API usage is billed separately, pay-as-you-go), and a Google Sheet with clear column headers.</p>
 <ol>

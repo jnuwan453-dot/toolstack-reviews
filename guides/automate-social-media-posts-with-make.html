@@ -154,18 +154,17 @@
   </div>
 </header>
 <main><article>
-<div class="page-hero band"><div class="container">
-<h1>How to Automate Your Social Media Posts With Make (Step by Step)</h1>
-<p>Write your posts once in a spreadsheet — and let Make publish them to Facebook, LinkedIn and Instagram for you.</p>
-<p class="byline" style="font-size:.92rem;margin:12px 0 0">By <a href="../author.html" style="color:#fff;text-decoration:underline">Nuwan Janaka</a> &middot; Founder &amp; Editor</p>
-</div></div>
+<div class="page-hero band" style="padding:20px 0 18px"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb" style="margin:0;color:#c9d6ea"><a href="../index.html">Home</a> &rsaquo; <a href="../best-tools.html">Guides</a></nav><h1 style="margin:6px 0 0">How to Automate Your Social Media Posts With Make (Step by Step)</h1></div></div>
 <section style="padding-top:18px"><div class="container">
 <div class="prose" style="padding-top:0">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rarr; <a href="../best-tools.html">Guides</a> &rarr; <span>Automate Social Media Posts With Make</span></nav>
-<p class="last-updated">Last updated: <time datetime="2026-11-30">30 November 2026</time></p>
-<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial follows the steps and module names in Make's own published documentation, checked in November 2026. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
-<img class="card-img" src="../images/cat-automation.webp" srcset="../images/cat-automation-480w.webp 480w, ../images/cat-automation-800w.webp 800w, ../images/cat-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Automation workflows connecting apps on a visual canvas" width="1600" height="900" style="border-radius:14px;margin-bottom:22px" fetchpriority="high">
-<div class="key-takeaways">
+
+
+
+<!-- visual-first-top -->
+<figure class="tool-shot" ><img src="../images/cat-automation.webp" srcset="../images/cat-automation-480w.webp 480w, ../images/cat-automation-800w.webp 800w, ../images/cat-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 778px" alt="Automation workflows connecting apps on a visual canvas" width="1600" height="900" style="border-radius:14px;margin-bottom:22px" fetchpriority="high"></figure>
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Write your posts once in a spreadsheet — and let Make publish them to Facebook, LinkedIn and Instagram for you.</p>
+<p class="last-updated" style="margin:0 0 18px">Updated 30 November 2026 · By <a href="../author.html">Nuwan Janaka</a> · Founder &amp; Editor · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
+<div class="key-takeaways" style="margin:0 0 18px">
     <h2>Key Takeaways</h2>
     <ul>
       <li>Build it once, test it with Run once, and your only recurring job becomes the part that actually needs a human: writing posts worth reading.</li>
@@ -173,11 +172,20 @@
       <li>Use Make and a simple Google Sheet to publish social posts to Facebook, LinkedIn and Instagram automatically — setup, scheduling, errors and costs.</li>
     </ul>
   </div>
+<nav aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px">
+<a href="#what-you-need-before-you-start" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Before you pay</a>
+<a href="#step-1-create-your-make-account-and-a-new-scenario" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 1: Create</a>
+<a href="#step-2-set-up-your-content-sheet" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 2: Set</a>
+<a href="#step-3-add-the-trigger-google-sheets-watch-rows" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 3: Add</a>
+</nav>
+<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial follows the steps and module names in Make's own published documentation, checked in November 2026. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
+
+
 
 <p>Posting to social media by hand looks like a small job and quietly eats your week: open each app, paste the same announcement three times, re-upload the same image, and by Friday two days got skipped because something more urgent came up. A simple automation fixes the repetitive half of that job — you keep writing the posts, but a tool does the copying, uploading and publishing.</p>
 <p>This tutorial builds exactly that, using <a href="../tools/make.html">Make</a>, the visual automation platform. By the end you will have a setup where you type posts into a Google Sheet — caption, image link and all — mark a row as ready, and Make publishes it to your Facebook Page and LinkedIn profile or company page. An optional step adds Instagram. No code is involved, the whole build uses Make's free plan, and it is aimed at owners, freelancers and solo marketers who post a few times a week.</p>
 
-<h2>What you need before you start</h2>
+<h2 id="what-you-need-before-you-start">What you need before you start</h2>
 <ul>
 <li><strong>A Make account.</strong> The free plan is enough for this tutorial: it includes 1,000 credits a month, has no time limit, and does not ask for a credit card.</li>
 <li><strong>A Google account</strong> for the content sheet. A free Google Sheets file is where your posts will live.</li>
@@ -186,10 +194,10 @@
 </ul>
 <p>One honest note before we begin: Make no longer has a native X (formerly Twitter) app — it was removed from the app search on April 3, 2025, and scenarios using it stopped working on May 30, 2025, because of X's API policies and pricing. This tutorial therefore covers Facebook, LinkedIn and Instagram; if X is essential, you will need a separate tool for that one network.</p>
 
-<h2>Step 1: Create your Make account and a new scenario</h2>
+<h2 id="step-1-create-your-make-account-and-a-new-scenario">Step 1: Create your Make account and a new scenario</h2>
 <p>Sign up at make.com and confirm your email, then click <strong>Create a new scenario</strong>. Make calls each automation a <em>scenario</em>: a chain of <em>modules</em>, where each module is one action in one app — reading a spreadsheet row, publishing a post, and so on. You build on a visual canvas, clicking the large <strong>+</strong> button to add each module in order. Name it something recognizable, such as "Social posts from Sheet".</p>
 
-<h2>Step 2: Set up your content sheet</h2>
+<h2 id="step-2-set-up-your-content-sheet">Step 2: Set up your content sheet</h2>
 <p>Create a Google Sheet with one row per post and these columns:</p>
 <ul>
 <li><strong>Post text</strong> — the caption, exactly as it should appear.</li>
@@ -198,7 +206,7 @@
 </ul>
 <p>Fill in two or three real rows now, including one marked Ready — Make reads a real row in the next step to show you which fields you can drop into your posts.</p>
 
-<h2>Step 3: Add the trigger — Google Sheets "Watch Rows"</h2>
+<h2 id="step-3-add-the-trigger-google-sheets-watch-rows">Step 3: Add the trigger — Google Sheets "Watch Rows"</h2>
 <p>Back in Make, click the <strong>+</strong> on the canvas, search for <strong>Google Sheets</strong>, and choose the <strong>Watch Rows</strong> trigger — the module that starts the scenario by checking your sheet for new rows each run. Connect your Google account when prompted, then select your spreadsheet and worksheet.</p>
 <p>Make will ask where to start reading. Choose to process rows <strong>from now on</strong>, not all existing rows — otherwise every old row could be treated as new and posted. Then click <strong>Run once</strong> on the module so Make pulls in your sample row; those values become the building blocks you map into the posting modules next.</p>
 <p><em>Prefer working from your blog?</em> Swap this trigger for the <strong>RSS</strong> module's <strong>Watch RSS Feed Items</strong> and point it at your site's feed; the posting steps below work the same way, using the feed's title and link instead of sheet columns.</p>

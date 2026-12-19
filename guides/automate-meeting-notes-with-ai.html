@@ -162,18 +162,17 @@
   </div>
 </header>
 <main><article>
-<div class="page-hero band"><div class="container">
-<h1>How to Automate Meeting Notes With AI (Step by Step)</h1>
-<p>Twenty minutes after the call, the decisions are already blurring. This step-by-step setup puts an AI notetaker in every meeting and routes the summary, action items and follow-ups to the tools your team already uses.</p>
-<p class="byline" style="font-size:.92rem;margin:12px 0 0">By <a href="../author.html" style="color:#fff;text-decoration:underline">Nuwan Janaka</a> &middot; Founder &amp; Editor</p>
-</div></div>
+<div class="page-hero band" style="padding:20px 0 18px"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb" style="margin:0;color:#c9d6ea"><a href="../index.html">Home</a> &rsaquo; <a href="../best-tools.html">Guides</a></nav><h1 style="margin:6px 0 0">How to Automate Meeting Notes With AI (Step by Step)</h1></div></div>
 <section style="padding-top:18px"><div class="container">
 <div class="prose" style="padding-top:0">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rarr; <a href="../best-tools.html">Guides</a> &rarr; <span>Automate Meeting Notes With AI</span></nav>
-<p class="last-updated">Last updated: <time datetime="2026-12-10">10 December 2026</time></p>
-<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial follows the workflows described in the vendors’ own documentation — Otter.ai’s and Fireflies’ published features and help material, and Zapier’s and Make’s published app directories and pricing pages — checked in December 2026. It is research-based; we do not claim hands-on testing. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
-<img class="card-img" src="../images/automate-meeting-notes-with-ai-hook.webp" srcset="../images/automate-meeting-notes-with-ai-hook-480w.webp 480w, ../images/automate-meeting-notes-with-ai-hook-800w.webp 800w, ../images/automate-meeting-notes-with-ai-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Guide cover: Never write meeting notes again — automate meeting notes with AI" width="1600" height="900" style="border-radius:14px;margin-bottom:22px" fetchpriority="high">
-<div class="key-takeaways">
+
+
+
+<!-- visual-first-top -->
+<figure class="tool-shot" ><img src="../images/automate-meeting-notes-with-ai-hook.webp" srcset="../images/automate-meeting-notes-with-ai-hook-480w.webp 480w, ../images/automate-meeting-notes-with-ai-hook-800w.webp 800w, ../images/automate-meeting-notes-with-ai-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 778px" alt="Guide cover: Never write meeting notes again — automate meeting notes with AI" width="1600" height="900" style="border-radius:14px;margin-bottom:22px" fetchpriority="high"></figure>
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Twenty minutes after the call, the decisions are already blurring.</p>
+<p class="last-updated" style="margin:0 0 18px">Updated 10 December 2026 · By <a href="../author.html">Nuwan Janaka</a> · Founder &amp; Editor · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
+<div class="key-takeaways" style="margin:0 0 18px">
     <h2>Key Takeaways</h2>
     <ul>
       <li>A step-by-step setup: an AI notetaker captures every meeting, then Zapier or Make files summaries, action items and follow-ups where your team works.</li>
@@ -181,12 +180,22 @@
       <li>Our Otter.ai and Fireflies pages carry the full plan details for both notetakers.</li>
     </ul>
   </div>
+<nav aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px">
+<a href="#what-you-need-before-you-start" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Before you pay</a>
+<a href="#step-1-connect-the-notetaker-to-your-calendar" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 1: Connect</a>
+<a href="#step-2-run-the-first-meetings-and-check-the-output" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 2: Run</a>
+<a href="#step-3-route-summaries-with-zapier-or-make" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 3: Route</a>
+</nav>
+<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial follows the workflows described in the vendors’ own documentation — Otter.ai’s and Fireflies’ published features and help material, and Zapier’s and Make’s published app directories and pricing pages — checked in December 2026. It is research-based; we do not claim hands-on testing. Some links on this page are affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
+<p>This step-by-step setup puts an AI notetaker in every meeting and routes the summary, action items and follow-ups to the tools your team already uses.</p>
+
+
 
 <p>The meeting ended twenty minutes ago. The decisions are already blurring, the action items live in three people's notebooks, and someone will spend the first ten minutes of the next call working out what was agreed in this one.</p>
 <p>That is the normal cost of meetings, and it is almost entirely clerical. An AI notetaker can sit in on every call, transcribe what was said, and produce a summary with named action items before the participants have closed their laptops. The part most teams miss is the second half of the system: an automation that files that summary where the work actually happens — a Slack channel, an email thread, a task list or the CRM — so nobody has to copy and paste it there by hand.</p>
 <p>This tutorial builds that full loop in five steps, using <a href="../tools/otter-ai.html">Otter.ai</a> as the worked example, with <a href="../tools/fireflies-ai.html">Fireflies</a> as the alternative notetaker, and <a href="../tools/zapier.html">Zapier</a> or <a href="../tools/make.html">Make</a> doing the routing. It follows the workflows described in the vendors' own documentation and pricing pages, checked in December 2026.</p>
 
-<h2>What you need before you start</h2>
+<h2 id="what-you-need-before-you-start">What you need before you start</h2>
 <ul>
 <li><strong>An AI notetaker.</strong> Otter.ai (free Basic plan; Pro from $8.33 per user per month billed annually) or Fireflies (free plan; Pro from $10 per seat per month billed annually). Both join Zoom, Google Meet and Microsoft Teams calls, transcribe them, and generate summaries and action items.</li>
 <li><strong>An automation tool.</strong> Zapier (free plan: 100 tasks a month; Professional from $19.99/month) or Make (free plan: 1,000 credits a month; Core from $9/month billed annually) moves each finished summary to the places your team reads.</li>
@@ -194,15 +203,15 @@
 <li><strong>Consent and a house rule.</strong> Tell participants the call is being recorded and transcribed, and agree who can see the transcripts. Both notetakers announce themselves when they join, but the courtesy — and in some places the legal duty — is yours.</li>
 </ul>
 
-<h2>Step 1: Connect the notetaker to your calendar</h2>
+<h2 id="step-1-connect-the-notetaker-to-your-calendar">Step 1: Connect the notetaker to your calendar</h2>
 <p>Create the notetaker account and connect it to the Google or Microsoft calendar the team actually uses. In Otter, this is the setup that lets the notetaker auto-join meetings from your calendar; Fireflies works the same way, joining calls on your behalf or recording through its browser extension and desktop app. Turn on automatic joining for meetings with a video link, and set the obvious exceptions: one-to-ones you would rather keep off the record, interviews under an embargo, and anything with an external party who has not agreed to recording.</p>
 <p>While you are in the settings, fix the summary template before the first real call depends on it. Both tools let you shape what the summary emphasizes. A useful default structure is: decisions made, action items with owners, open questions, and deadlines mentioned. A summary that arrives in that shape needs almost no editing; a free-form paragraph summary needs rewriting, which quietly returns the work you were trying to remove.</p>
 
-<h2>Step 2: Run the first meetings and check the output</h2>
+<h2 id="step-2-run-the-first-meetings-and-check-the-output">Step 2: Run the first meetings and check the output</h2>
 <p>Let the notetaker capture three or four ordinary meetings before you automate anything. Read each transcript against your memory of the call. Check the things these tools genuinely get wrong: names of people and products, numbers, and action items attributed to the wrong person. Speaker identification is good with distinct voices on decent microphones and weaker on crosstalk and speakerphone audio, so the fix is often embarrassingly physical — headsets beat room microphones, and one person talking at a time beats three.</p>
 <p>Correct the vocabulary where the tool offers it: both Otter and Fireflies let you add custom words, and a short list of your product names, client names and acronyms pays for itself in every transcript that follows. Only move on when the summaries are good enough to forward without embarrassment, because the next step forwards them automatically.</p>
 
-<h2>Step 3: Route summaries with Zapier or Make</h2>
+<h2 id="step-3-route-summaries-with-zapier-or-make">Step 3: Route summaries with Zapier or Make</h2>
 <p>Now remove the copy-and-paste. In Zapier, build a Zap that triggers when a new meeting summary is ready in your notetaker, then add the actions that file it: post the summary and action items to a Slack channel, create tasks from the action items in your project tool, or attach the notes to the contact or deal record in your CRM. In Make, the same flow is a scenario: a notetaker module watches for the finished meeting, and router branches send the output to different destinations depending on the meeting title or the participants — sales calls one way, project calls another.</p>
 <p>Keep the first version deliberately small: one trigger, one or two destinations, and a filter that limits it to meetings you own. A three-step flow that runs reliably for a month teaches you more than a twelve-step flow that breaks silently in week one. Add a failure habit too: check the automation's run history once a week, because a disconnected app authorization is the most common reason these flows stop, and they stop quietly.</p>
 

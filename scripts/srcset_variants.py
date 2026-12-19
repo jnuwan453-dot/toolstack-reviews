@@ -12,6 +12,9 @@ the plain `src` fallback, and og:image keeps pointing at the full-size
 original. Logos, small images and Pinterest pin PNGs are excluded;
 signup tiles are included.
 
+Visual-first top (2026-12-19): hook hero first under the slim H1 band,
+one intro line, Key Takeaways <=3, pill TOC — see scripts/visual_first_top.py.
+
 Usage when building a new article/tool/guide:
   1. Save the 1600x900 hook as images/<slug>-hook.webp as usual.
   2. Run:  python3 scripts/srcset_variants.py images/<slug>-hook.webp

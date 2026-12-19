@@ -17,7 +17,8 @@ queue/, nothing publishes at all and the run exits 0.
 For every approved entry whose date is today or earlier
 (Asia/Colombo) and whose status is queued:
   - article copied to its guides/ or comparisons/ path
-  - hero image copied to images/
+  - hero image copied to images/, with its -480w/-800w responsive
+    variants (srcset, added 2026-12-19; see scripts/srcset_variants.py)
   - article URL appended to the CURRENT sitemap.xml (never replaced,
     so tools/pages added later are never dropped)
   - card inserted into the CURRENT hub page after the anchor card
@@ -91,6 +92,45 @@ def resolve_payload_image(images_dir: Path, image_name: str,
             return referenced[0]
     return None
 
+def webp_width(path: Path):
+    """Pixel width of a WebP file from its header (no Pillow needed).
+
+    Handles the VP8 (lossy), VP8L (lossless) and VP8X (extended)
+    chunk layouts. Returns None for anything it cannot read, so
+    callers can fall back instead of guessing wrong.
+    """
+    try:
+        data = path.read_bytes()[:64]
+    except OSError:
+        return None
+    if len(data) < 30 or data[:4] != b"RIFF" or data[8:12] != b"WEBP":
+        return None
+    chunk = data[12:16]
+    if chunk == b"VP8X":
+        return int.from_bytes(data[24:27], "little") + 1
+    if chunk == b"VP8L":
+        bits = int.from_bytes(data[21:25], "little")
+        return (bits & 0x3FFF) + 1
+    if chunk == b"VP8 ":
+        return int.from_bytes(data[26:28], "little") & 0x3FFF
+    return None
+
+
+def srcset_attrs(img_name: str, sizes: str) -> str:
+    """srcset/sizes attributes for a card image, or "" if the
+    -480w/-800w variants (see scripts/srcset_variants.py) are not
+    on disk — a card must never point at a variant that would 404."""
+    stem = img_name.rsplit(".", 1)[0]
+    variants = [ROOT / "images" / f"{stem}-{w}w.webp" for w in (480, 800)]
+    if not all(p.exists() for p in variants):
+        return ""
+    width = webp_width(ROOT / "images" / img_name) or 1600
+    return (
+        f' srcset="images/{stem}-480w.webp 480w, '
+        f'images/{stem}-800w.webp 800w, images/{img_name} {width}w"'
+        f' sizes="{sizes}"')
+
+
 def publish_entry(e, work: Path) -> None:
     folder = work / e["folder"]
     # article + hero image
@@ -104,6 +144,17 @@ def publish_entry(e, work: Path) -> None:
         img_dst = ROOT / "images" / img_src.name
         img_dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(img_src, img_dst)
+        # Responsive variants travel with the hero: the article and its
+        # cards carry srcset pointing at -480w/-800w files, so they must
+        # land in images/ in the same publish or they would 404.
+        stem = img_src.name.rsplit(".", 1)[0]
+        for variant_width in (480, 800):
+            variant = work / "images" / f"{stem}-{variant_width}w.webp"
+            if variant.exists():
+                shutil.copy(variant, ROOT / "images" / variant.name)
+            else:
+                print(f"WARNING: hero variant missing from payload: "
+                      f"{variant.name}")
     else:
         print(f"WARNING: hero image missing from payload: {e['image']}")
     # sitemap: append the URL if absent, always with an evidence-based
@@ -203,7 +254,9 @@ def build_latest_card(e) -> str:
     esc = lambda s: html.escape(s, quote=True)
     return (
         f'  <div class="card has-img"><img class="card-img" '
-        f'src="images/{img_name}" style="aspect-ratio:16/9" '
+        f'src="images/{img_name}"'
+        f'{srcset_attrs(img_name, "(max-width: 700px) 92vw, 346px")}'
+        f' style="aspect-ratio:16/9" '
         f'alt="{esc(kind + " cover: " + title)}" width="800" height="600" '
         f'loading="lazy"><div class="card-body">'
         f'<p class="card-label">{label}</p><h3>{esc(title)}</h3>'

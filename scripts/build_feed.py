@@ -34,6 +34,37 @@ UA = {"User-Agent": "ToolStack-FeedBuilder/1.0 (+https://thetoolstackreviews.com
 
 ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
 ET.register_namespace("media", "http://search.yahoo.com/mrss/")
+ET.register_namespace("dc", "http://purl.org/dc/elements/1.1/")
+
+import html as _html
+def _para_texts(html_text):
+    out=[]
+    for raw in re.findall(r"<p[^>]*>(.*?)</p>", html_text, re.S|re.I):
+        t=re.sub(r"<[^>]+>"," ",raw)
+        t=_html.unescape(t)
+        t=re.sub(r"\s+"," ",t).strip()
+        if len(t)>=60 and "Founder & Editor" not in t and not t.startswith("Updated "): out.append(t)
+    return out
+
+def feed_description(meta_desc, paras):
+    desc=re.sub(r"\s+"," ",_html.unescape(meta_desc or "")).strip()
+    for p in paras:
+        if len(desc)>=300: break
+        if p.lower()[:60] in desc.lower(): continue
+        desc=(desc+" "+p).strip() if desc else p
+    if len(desc)>450:
+        cut=desc[:450].rsplit(" ",1)[0].rstrip(" ,;:")
+        if len(cut)>=300: desc=cut
+    return desc
+
+def head_info(url):
+    try:
+        req = urllib.request.Request(url, headers=UA, method="HEAD")
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.headers.get("Content-Length"), r.headers.get_content_type()
+    except Exception:
+        return None, None
+
 
 
 def fetch(url):
@@ -88,7 +119,7 @@ def main():
             pub = datetime.combine(d, PUBLISH_TIME, tzinfo=COLOMBO)
         except Exception:
             pub = datetime.now(COLOMBO)
-        desc = meta(html, "description") or meta(html, "og:description")
+        desc = feed_description(meta(html, "description") or meta(html, "og:description"), _para_texts(html))
         img = meta(html, "og:image")
         items.append({"url": url, "title": headline, "desc": desc, "img": img, "pub": pub})
 
@@ -98,7 +129,7 @@ def main():
     rss = ET.Element("rss", {"version": "2.0"})
     ch = ET.SubElement(rss, "channel")
     ET.SubElement(ch, "title").text = CHANNEL_TITLE
-    ET.SubElement(ch, "link").text = SITE + "/"
+    ET.SubElement(ch, "link").text = FEED_URL
     ET.SubElement(ch, "description").text = CHANNEL_DESC
     ET.SubElement(ch, "language").text = "en-us"
     ET.SubElement(ch, "{http://www.w3.org/2005/Atom}link",
@@ -112,10 +143,18 @@ def main():
         guid = ET.SubElement(item, "guid", {"isPermaLink": "true"})
         guid.text = it["url"]
         ET.SubElement(item, "pubDate").text = format_datetime(it["pub"])
+        ET.SubElement(item, "{http://purl.org/dc/elements/1.1/}creator").text = "Nuwan Janaka"
         ET.SubElement(item, "description").text = it["desc"]
         if it["img"]:
             ET.SubElement(item, "{http://search.yahoo.com/mrss/}content",
                           {"url": it["img"], "medium": "image"})
+            length, ctype = head_info(it["img"])
+            if not (ctype and ctype.startswith("image/")):
+                ext = it["img"].rsplit(".", 1)[-1].lower().split("?")[0]
+                ctype = {"webp": "image/webp", "png": "image/png",
+                         "jpg": "image/jpeg", "jpeg": "image/jpeg"}.get(ext, "image/jpeg")
+            ET.SubElement(item, "enclosure",
+                          {"url": it["img"], "length": str(length or 0), "type": ctype})
 
     xml = ET.tostring(rss, encoding="utf-8", xml_declaration=True)
     pretty = minidom.parseString(xml).toprettyxml(indent="  ", encoding="utf-8")

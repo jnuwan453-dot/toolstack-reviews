@@ -69,7 +69,7 @@
       "name": "Does Mixpanel have a free plan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — free plan for early-stage products."
+        "text": "Yes. The free plan includes up to 1 million events a month, unlimited seats, 10,000 session replays a month, and funnel and retention analysis, and Mixpanel says no credit card is required to start."
       }
     },
     {
@@ -77,7 +77,7 @@
       "name": "How much does Mixpanel cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usage-based — Growth starts from $0 and scales with event volume."
+        "text": "Growth starts at $0 because the first 2 million monthly events are free. Beyond that you pay by event volume — for example, Mixpanel lists 3 million events a month at $75 a month on annual billing — while Enterprise pricing is custom."
       }
     },
     {
@@ -85,7 +85,23 @@
       "name": "Who is Mixpanel best for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "According to the Best-for list on this page, Mixpanel is a strong fit for: Product teams analyzing signups, activation and retention; SaaS companies that need cohort and funnel analysis; Startups that want analytics that grow from free."
+        "text": "It suits product and growth teams who need to understand activation, conversion, and retention inside a web or mobile product, especially SaaS teams that will maintain a deliberate event-tracking plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What counts as an event in Mixpanel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An event is a tracked user action, such as a signup, a search, a checkout, or a feature being used. Because pricing follows event volume, teams should track meaningful actions rather than every minor click."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Mixpanel replace Google Analytics?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For product questions it can be the main tool, but it is not a like-for-like replacement for traffic-source and content reporting. Many teams run both: Google Analytics for acquisition, Mixpanel for what users do after they arrive."
       }
     }
   ]
@@ -153,7 +169,7 @@
 
 
 <p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Product analytics platform that tracks user actions and funnels to improve retention and conversion.</p>
-<p class="last-updated" style="margin:0 0 18px">Updated 30 November 2026 · Pricing checked on the updated date. · Research-based profile · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
+<p class="last-updated" style="margin:0 0 18px">Updated 21 December 2026 · Pricing checked on the updated date. · Research-based profile · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
 <div class="key-takeaways" style="margin:0 0 18px">
 <h2>Key Takeaways</h2>
 <ul>
@@ -177,22 +193,31 @@
 <div class="pc-col is-cons"><h3>Cons</h3><ul><li>You must define and instrument events properly or the data is meaningless</li><li>Event-volume pricing can surprise teams whose traffic spikes</li><li>Not a web-analytics replacement — pageview-style reporting is not its strength</li></ul></div>
 </div>
 <h2 id="pricing">Pricing</h2>
-<table class="data"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody><tr><td>Free</td><td>$0</td><td>per month</td><td>Core product analytics for early-stage products with limited monthly events</td></tr><tr><td>Growth</td><td>From $0</td><td>usage-based</td><td>Pay for the events you track beyond the free allowance, with funnels, retention and cohorts</td></tr><tr><td>Enterprise</td><td>Custom</td><td>custom</td><td>SSO, governance, data residency and support by quote</td></tr></tbody></table>
-<p class="updated">Source: <a href="https://mixpanel.com/pricing" target="_blank" rel="noopener nofollow">https://mixpanel.com/pricing</a> · Checked 30 Nov 2026.</p>
-<p>Pricing checked 30 November 2026 — plans change, confirm on the vendor's site before buying.</p>
+<table class="data"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody><tr><td>Free</td><td>$0</td><td>per month</td><td>Up to 1M events/month, unlimited seats, 10K session replays/month, funnels and retention</td></tr><tr><td>Growth</td><td>From $0</td><td>usage-based</td><td>First 2M events/month free, then pay by volume; saved cohorts, custom properties and SAML SSO</td></tr><tr><td>Enterprise</td><td>Custom</td><td>custom</td><td>Custom event volume, SCIM, anomaly detection, custom retention and dedicated success team</td></tr></tbody></table>
+<p class="updated">Source: <a href="https://mixpanel.com/pricing" target="_blank" rel="noopener nofollow">https://mixpanel.com/pricing</a> · Checked 21 Dec 2026.</p>
+<p>Pricing checked 21 December 2026 — plans change, confirm on the vendor's site before buying.</p>
 <h2 id="who-mixpanel-is-for-and-who-should-skip-it">Who Mixpanel is for — and who should skip it</h2>
 <div class="pc-grid">
 <div class="pc-col is-best"><h3>Best for</h3><ul><li>Product teams analyzing signups, activation and retention</li><li>SaaS companies that need cohort and funnel analysis</li><li>Startups that want analytics that grow from free</li></ul></div>
 <div class="pc-col is-not"><h3>Not for</h3><ul><li>Content sites that only need pageview reports</li><li>Teams that will not invest in an event-tracking plan</li></ul></div>
 </div>
+<h2>What Mixpanel does in practice</h2>
+<p>Mixpanel is built around events: actions such as signing up, starting a trial, inviting a teammate, or completing a purchase. Instead of asking only how many people visited a page, a product team can ask how many new users reached the moment the product becomes useful, where they dropped out, and whether they came back the following week. Funnels show step-by-step conversion, retention reports show repeat use by cohort, and flows show the paths people actually take. Session replay and heatmaps add context when a chart shows a problem but not the reason behind it.</p>
+<p>The free plan is more generous than many teams expect: Mixpanel lists up to 1 million events a month, unlimited seats, 10,000 session replays a month, and funnels and retention analysis, with no credit card required. Growth keeps the first 2 million events free, then charges by volume; on annual billing, 3 million events a month is listed at $75 a month and 5 million at $225 a month. That makes event hygiene a budget issue, not just a data issue — tracking every click on every page can push a small product into paid volume without answering better questions.</p>
+<h2>Getting started and choosing an alternative</h2>
+<p>Start with a short tracking plan before installing anything: name the five to ten actions that define activation and revenue, decide the properties each event needs, and agree who owns the definitions. Then instrument those events, check them in Mixpanel, and build one funnel and one retention report your team will review weekly. If your main question is where website traffic comes from, <a href="../tools/google-analytics.html">Google Analytics</a> is the better first tool; if you need to watch how visitors behave on a page, pair analytics with <a href="../tools/hotjar.html">Hotjar</a> rather than expecting Mixpanel alone to explain every drop-off.</p>
 <div class="faq-section">
 <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 <h3>Does Mixpanel have a free plan?</h3>
-<p>Yes — free plan for early-stage products.</p>
+<p>Yes. The free plan includes up to 1 million events a month, unlimited seats, 10,000 session replays a month, and funnel and retention analysis, and Mixpanel says no credit card is required to start.</p>
 <h3>How much does Mixpanel cost?</h3>
-<p>Usage-based — Growth starts from $0 and scales with event volume.</p>
+<p>Growth starts at $0 because the first 2 million monthly events are free. Beyond that you pay by event volume — for example, Mixpanel lists 3 million events a month at $75 a month on annual billing — while Enterprise pricing is custom.</p>
 <h3>Who is Mixpanel best for?</h3>
-<p>According to the Best-for list on this page, Mixpanel is a strong fit for: Product teams analyzing signups, activation and retention; SaaS companies that need cohort and funnel analysis; Startups that want analytics that grow from free.</p>
+<p>It suits product and growth teams who need to understand activation, conversion, and retention inside a web or mobile product, especially SaaS teams that will maintain a deliberate event-tracking plan.</p>
+<h3>What counts as an event in Mixpanel?</h3>
+<p>An event is a tracked user action, such as a signup, a search, a checkout, or a feature being used. Because pricing follows event volume, teams should track meaningful actions rather than every minor click.</p>
+<h3>Can Mixpanel replace Google Analytics?</h3>
+<p>For product questions it can be the main tool, but it is not a like-for-like replacement for traffic-source and content reporting. Many teams run both: Google Analytics for acquisition, Mixpanel for what users do after they arrive.</p>
 </div>
 <h2>Alternatives to consider</h2>
 <div class="alt-grid">

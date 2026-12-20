@@ -87,6 +87,22 @@
         "@type": "Answer",
         "text": "According to the Best-for list on this page, Supabase is a strong fit for: Developers who want a backend without managing servers; Startups building on Postgres with auth and APIs included; Teams that value open-source portability."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cap my Supabase bill?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Spend caps are on by default on the Pro plan. You only pay for usage beyond plan limits if you turn the cap off in the dashboard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I self-host Supabase for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Supabase offers a Docker setup and a CLI for self-hosting, and Supabase Studio is included in the Docker setup."
+      }
     }
   ]
 }
@@ -153,7 +169,7 @@
 
 
 <p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Open-source backend platform with a Postgres database, authentication, storage, and APIs for building apps quickly.</p>
-<p class="last-updated" style="margin:0 0 18px">Updated 30 November 2026 · Pricing checked on the updated date. · Research-based profile · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
+<p class="last-updated" style="margin:0 0 18px">Updated 21 December 2026 · Pricing last checked 30 November 2026; not re-verified on 21 December 2026. · Research-based profile · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
 <div class="key-takeaways" style="margin:0 0 18px">
 <h2>Key Takeaways</h2>
 <ul>
@@ -179,12 +195,16 @@
 <h2 id="pricing">Pricing</h2>
 <table class="data"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody><tr><td>Free</td><td>$0</td><td>per month</td><td>Postgres database, authentication, storage and edge functions; projects pause after 1 week of inactivity</td></tr><tr><td>Pro</td><td>From $25/month</td><td>per month</td><td>100,000 monthly active users, 8 GB disk per project, daily backups (7 days) and email support; includes $10/month compute credits</td></tr><tr><td>Team</td><td>From $599/month</td><td>per month</td><td>SSO, granular access controls, priority support and higher limits</td></tr><tr><td>Enterprise</td><td>Custom</td><td>custom</td><td>Custom infrastructure, SLAs and dedicated support</td></tr></tbody></table>
 <p class="updated">Source: <a href="https://supabase.com/pricing" target="_blank" rel="noopener nofollow">https://supabase.com/pricing</a> · Checked 30 Nov 2026.</p>
-<p>Pricing checked 30 November 2026 — plans change, confirm on the vendor's site before buying.</p>
+<p>Pricing checked 30 November 2026 — plans change, confirm on the vendor's site before buying. Paid prices were not re-verified on 21 December 2026, so treat them as last-checked figures, not current quotes.</p>
 <h2 id="who-supabase-is-for-and-who-should-skip-it">Who Supabase is for — and who should skip it</h2>
 <div class="pc-grid">
 <div class="pc-col is-best"><h3>Best for</h3><ul><li>Developers who want a backend without managing servers</li><li>Startups building on Postgres with auth and APIs included</li><li>Teams that value open-source portability</li></ul></div>
 <div class="pc-col is-not"><h3>Not for</h3><ul><li>Non-developers looking for a no-code app builder</li><li>Projects that need a database with zero configuration or security work</li></ul></div>
 </div>
+<h2 id="how-supabase-fits-together">How Supabase fits together</h2>
+<p>Every Supabase project is a full Postgres database, and Supabase generates a REST API from your schema automatically, so your app can read and write data without a hand-built server. Auth manages users and issues a signed JSON Web Token that the database itself can read, and row-level security uses that identity to scope data to each user — the step you must design carefully, because it is what stops one customer seeing another's rows. Storage adds S3-compatible object storage for uploads, with file metadata in Postgres so the same security policies protect files. Edge Functions run TypeScript server-side for logic that needs secret keys or calls third-party APIs, and Realtime streams database changes, broadcasts messages, and tracks presence over WebSockets for live, collaborative features. For a no-code route instead, see <a href="../tools/bubble.html">Bubble</a>; for spreadsheet-style data, see <a href="../tools/airtable.html">Airtable</a>.</p>
+<h2 id="controlling-supabase-costs">Controlling Supabase costs</h2>
+<p>The free plan includes two free projects, and you can pause and unpause projects as needed, keeping as many paused projects as you like. On Pro, spend caps are on by default, so your bill cannot run over plan limits unless you deliberately turn caps off to pay as you grow; usage is tracked in the dashboard against each project's limits. Supabase is also open source and self-hostable for free with its Docker setup or CLI, including Supabase Studio. That exit route matters: you can prototype on the hosted free tier, then decide later whether managed hosting or self-hosting fits your budget and skills.</p>
 <div class="faq-section">
 <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 <h3>Does Supabase have a free plan?</h3>
@@ -193,6 +213,10 @@
 <p>Paid plans start at $25/month for Pro.</p>
 <h3>Who is Supabase best for?</h3>
 <p>According to the Best-for list on this page, Supabase is a strong fit for: Developers who want a backend without managing servers; Startups building on Postgres with auth and APIs included; Teams that value open-source portability.</p>
+<h3>Can I cap my Supabase bill?</h3>
+<p>Yes. Spend caps are on by default on the Pro plan. You only pay for usage beyond plan limits if you turn the cap off in the dashboard.</p>
+<h3>Can I self-host Supabase for free?</h3>
+<p>Yes. Supabase offers a Docker setup and a CLI for self-hosting, and Supabase Studio is included in the Docker setup.</p>
 </div>
 <h2>Alternatives to consider</h2>
 <div class="alt-grid">

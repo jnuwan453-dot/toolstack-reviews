@@ -36,32 +36,6 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://thetoolstackreviews.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Tools Directory",
-      "item": "https://thetoolstackreviews.com/tools.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Google Analytics",
-      "item": "https://thetoolstackreviews.com/tools/google-analytics.html"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
@@ -86,6 +60,22 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "According to the Best-for list on this page, Google Analytics is a strong fit for: Every website that needs a baseline analytics setup; Marketers running Google Ads who need conversion data; Teams that will export raw data to BigQuery."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does GA4 keep exploration data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Default data retention for explorations is limited to 14 months, so export anything you need for longer comparisons, for example to BigQuery."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do small numbers disappear from some GA4 reports?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sampling and data thresholds can hide or round very small counts in certain reports, especially when Google signals data is involved."
       }
     }
   ]
@@ -153,7 +143,7 @@
 
 
 <p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Free web analytics platform that tracks traffic, user behavior, and conversions across sites and apps.</p>
-<p class="last-updated" style="margin:0 0 18px">Updated 30 November 2026 · Pricing checked on the updated date. · Research-based profile · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
+<p class="last-updated" style="margin:0 0 18px">Updated 21 December 2026 · Pricing checked 30 November 2026. · Research-based profile · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
 <div class="key-takeaways" style="margin:0 0 18px">
 <h2>Key Takeaways</h2>
 <ul>
@@ -185,6 +175,10 @@
 <div class="pc-col is-best"><h3>Best for</h3><ul><li>Every website that needs a baseline analytics setup</li><li>Marketers running Google Ads who need conversion data</li><li>Teams that will export raw data to BigQuery</li></ul></div>
 <div class="pc-col is-not"><h3>Not for</h3><ul><li>Anyone who wants simple, privacy-first stats at a glance</li><li>Businesses avoiding Google data collection entirely</li></ul></div>
 </div>
+<h2>Setting GA4 up so the numbers mean something</h2>
+<p>Installing the tag is only the first step. Decide which actions matter — purchases, sign-ups, form submissions, outbound clicks — and mark them as key events, link Google Ads and Search Console, and check that your own visits are not inflating the data. Turn on the free BigQuery export early if you may want raw event data later, because it cannot recover history from before it was enabled. Note the 14-month default retention for explorations, and expect sampling or thresholds to hide very small numbers in some reports.</p>
+<h2>GA4, Mixpanel or Hotjar?</h2>
+<p>GA4 answers where traffic came from and which pages and campaigns produced results, which is why it remains the baseline for most websites. <a href="../tools/mixpanel.html">Mixpanel</a> goes deeper on product behavior and user journeys inside an app, while <a href="../tools/hotjar.html">Hotjar</a> shows heatmaps and session recordings that explain what visitors actually did on a page. Many teams run GA4 for reporting and add one of those only when a specific question needs it, rather than paying for Analytics 360 before the free setup is even configured properly.</p>
 <div class="faq-section">
 <!-- seo-deepening-2026-12-19 -->
 <h2 id="is-google-analytics-free-and-when-is-paid-worth-it">Is Google Analytics free — and when is paid worth it?</h2>
@@ -197,6 +191,10 @@
 <p>$0 — GA4 is free; Analytics 360 is custom-priced enterprise.</p>
 <h3>Who is Google Analytics best for?</h3>
 <p>According to the Best-for list on this page, Google Analytics is a strong fit for: Every website that needs a baseline analytics setup; Marketers running Google Ads who need conversion data; Teams that will export raw data to BigQuery.</p>
+<h3>How long does GA4 keep exploration data?</h3>
+<p>Default data retention for explorations is limited to 14 months, so export anything you need for longer comparisons, for example to BigQuery.</p>
+<h3>Why do small numbers disappear from some GA4 reports?</h3>
+<p>Sampling and data thresholds can hide or round very small counts in certain reports, especially when Google signals data is involved.</p>
 </div>
 <h2>Alternatives to consider</h2>
 <div class="alt-grid">

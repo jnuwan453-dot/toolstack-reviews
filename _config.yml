@@ -3,5 +3,6 @@
 exclude:
   - scripts
   - queue
+  - _future
 include:
   - .well-known

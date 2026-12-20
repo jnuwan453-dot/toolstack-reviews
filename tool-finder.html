@@ -70,6 +70,7 @@
 <style>/* Print: clean article text only */
 @media print{header,nav,footer,form,button,aside,.site-header,.main-nav,.site-footer{display:none!important}body{background:#fff!important;color:#000!important}main,article{max-width:100%!important;width:100%!important;margin:0!important;padding:0!important;box-shadow:none!important}img{max-width:100%!important;height:auto!important}a{color:#000!important;text-decoration:underline}@page{margin:18mm}}
 </style>
+<meta name="twitter:image" content="https://thetoolstackreviews.com/images/hero.webp">
 </head>
 <body>
 <header class="site-header">
@@ -253,7 +254,7 @@ document.getElementById('finder-form').addEventListener('submit', function(e){
   }
   var html = top.map(function(r){
     var reasonText = r.reasons.length ? ('Why this fits: ' + r.reasons.join('; ') + '.') : 'A sensible starting point for the job you picked.';
-    return '<div class="rec-card"><h3 style="margin:0">' + r.c.name + ' <span class="tag ' + (r.c.tag === 'Free plan' ? 'free' : (r.c.tag === 'Free trial' ? 'trial' : 'paid')) + '">' + r.c.tag + '</span></h3><p>Start here because ' + r.c.why + '. ' + reasonText + '</p><a class="visit-link" href="tools.html?q=' + encodeURIComponent(r.c.name) + '">See it in the directory →</a> &nbsp;·&nbsp; <a class="visit-link" href="' + r.c.url + '" target="_blank" rel="noopener nofollow sponsored">Visit site →</a></div>';
+    return '<div class="rec-card"><h3 style="margin:0">' + r.c.name + ' <span class="tag ' + (r.c.tag === 'Free plan' ? 'free' : (r.c.tag === 'Free trial' ? 'trial' : 'paid')) + '">' + r.c.tag + '</span></h3><p>Start here because ' + r.c.why + '. ' + reasonText + '</p><a class="visit-link" href="tools.html?q=' + encodeURIComponent(r.c.name) + '">See it in the directory →</a> &nbsp;·&nbsp; <a class="visit-link" href="' + r.c.url + '" target="_blank" rel="noopener nofollow">Visit site →</a></div>';
   }).join('');
   document.getElementById('rec-list').innerHTML = html;
   var result = document.getElementById('finder-result');

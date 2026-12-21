@@ -58,11 +58,11 @@ def panel(path,text):
       f'<span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:{soft}">{html.escape(label)}</span></span></div>')
 def main():
     changed=[]
-    for path in sorted(glob.glob(os.path.join(ROOT,'tools','*.html'))+glob.glob(os.path.join(ROOT,'guides','*.html'))+glob.glob(os.path.join(ROOT,'comparisons','*.html'))):
+    for path in sorted(glob.glob(os.path.join(ROOT,'tools','*.html'))+glob.glob(os.path.join(ROOT,'guides','*.html'))+glob.glob(os.path.join(ROOT,'comparisons','*.html'))+glob.glob(os.path.join(ROOT,'_future','guides','*.html'))+glob.glob(os.path.join(ROOT,'_future','comparisons','*.html'))):
         text=open(path,errors='ignore').read()
         if STRIP.search(text):
             rel=os.path.relpath(path,ROOT)
-            new=STRIP.sub(lambda m: panel(rel,text),text)
+            new=STRIP.sub(lambda m: panel(rel.replace('_future/',''),text),text)
             open(path,'w').write(new); changed.append(rel)
     print(len(changed)); print('\n'.join(changed))
 if __name__=='__main__': main()

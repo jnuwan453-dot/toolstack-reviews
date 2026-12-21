@@ -2,20 +2,26 @@
 """
 build_feed.py — Generate the ToolStack Reviews RSS 2.0 feed (feed.xml).
 
-Source of truth: the LIVE sitemap (https://thetoolstackreviews.com/sitemap.xml).
-Every URL under /guides/ is fetched once; headline and publish date come from
+Source of truth: the sitemap. Default mode fetches the LIVE sitemap
+(https://thetoolstackreviews.com/sitemap.xml) and each article page;
+--local mode reads sitemap.xml and the article files from this checkout
+instead (used by publish_scheduled.py, so a just-published article is in
+the feed in the same commit, before it is live). Every URL under
+/guides/ and /comparisons/ is included; headline and publish date come from
 the page's own Article JSON-LD, description from its meta description and the
 hero image from og:image — so the feed can never drift from the live site.
 
-Output: valid RSS 2.0, newest first, max 50 items, with media:content image.
+Output: valid RSS 2.0, newest first, all published guides+comparisons
+(--max N caps it), channel link = homepage, with media:content image.
 Articles publish in the ~04:30 Asia/Colombo slot; that time is used with the
 page's datePublished date. Stdlib only — runs in GitHub Actions.
 
 Usage:
-    python3 build_feed.py [--out feed.xml] [--sitemap URL] [--max 50]
+    python3 build_feed.py [--out feed.xml] [--sitemap URL] [--max N] [--local]
 """
 import argparse
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -93,24 +99,40 @@ def article_jsonld(html):
     return {}
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="feed.xml")
-    ap.add_argument("--sitemap", default=SITE + "/sitemap.xml")
-    ap.add_argument("--max", type=int, default=50)
-    args = ap.parse_args()
-
-    sitemap = fetch(args.sitemap)
-    urls = [u for u in re.findall(r"<loc>(.*?)</loc>", sitemap) if "/guides/" in u]
-    print(f"sitemap guides: {len(urls)}")
+def build(out="feed.xml", sitemap_url=SITE + "/sitemap.xml",
+          max_items=0, local=False, root=None):
+    """Build the feed. local=True reads sitemap/articles/images from the
+    checkout at `root` (default: parent of scripts/); otherwise fetches
+    the live site. Returns the item count."""
+    if local:
+        root = root or os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__)))
+        with open(os.path.join(root, "sitemap.xml"), encoding="utf-8") as f:
+            sitemap = f.read()
+    else:
+        root = None
+        sitemap = fetch(sitemap_url)
+    urls = [u for u in re.findall(r"<loc>(.*?)</loc>", sitemap)
+            if "/guides/" in u or "/comparisons/" in u]
+    print(f"sitemap guides+comparisons: {len(urls)}")
 
     items = []
     for url in urls:
-        try:
-            html = fetch(url)
-        except Exception as e:
-            print(f"WARN fetch failed {url}: {e}", file=sys.stderr)
-            continue
+        if local:
+            rel = url.replace(SITE + "/", "")
+            try:
+                with open(os.path.join(root, rel), encoding="utf-8",
+                          errors="ignore") as f:
+                    html = f.read()
+            except Exception as e:
+                print(f"WARN local read failed {rel}: {e}", file=sys.stderr)
+                continue
+        else:
+            try:
+                html = fetch(url)
+            except Exception as e:
+                print(f"WARN fetch failed {url}: {e}", file=sys.stderr)
+                continue
         ld = article_jsonld(html)
         headline = ld.get("headline") or meta(html, "og:title") or url
         date_str = ld.get("datePublished") or ld.get("dateModified") or ""
@@ -124,12 +146,13 @@ def main():
         items.append({"url": url, "title": headline, "desc": desc, "img": img, "pub": pub})
 
     items.sort(key=lambda x: x["pub"], reverse=True)
-    items = items[: args.max]
+    if max_items:
+        items = items[:max_items]
 
     rss = ET.Element("rss", {"version": "2.0"})
     ch = ET.SubElement(rss, "channel")
     ET.SubElement(ch, "title").text = CHANNEL_TITLE
-    ET.SubElement(ch, "link").text = FEED_URL
+    ET.SubElement(ch, "link").text = SITE + "/"
     ET.SubElement(ch, "description").text = CHANNEL_DESC
     ET.SubElement(ch, "language").text = "en-us"
     ET.SubElement(ch, "{http://www.w3.org/2005/Atom}link",
@@ -148,7 +171,13 @@ def main():
         if it["img"]:
             ET.SubElement(item, "{http://search.yahoo.com/mrss/}content",
                           {"url": it["img"], "medium": "image"})
-            length, ctype = head_info(it["img"])
+            length, ctype = None, None
+            if local and it["img"].startswith(SITE + "/"):
+                img_path = os.path.join(root, it["img"].replace(SITE + "/", ""))
+                if os.path.exists(img_path):
+                    length = os.path.getsize(img_path)
+            if length is None and not local:
+                length, ctype = head_info(it["img"])
             if not (ctype and ctype.startswith("image/")):
                 ext = it["img"].rsplit(".", 1)[-1].lower().split("?")[0]
                 ctype = {"webp": "image/webp", "png": "image/png",
@@ -158,9 +187,23 @@ def main():
 
     xml = ET.tostring(rss, encoding="utf-8", xml_declaration=True)
     pretty = minidom.parseString(xml).toprettyxml(indent="  ", encoding="utf-8")
-    with open(args.out, "wb") as f:
+    with open(out, "wb") as f:
         f.write(pretty)
-    print(f"wrote {args.out}: {len(items)} items")
+    print(f"wrote {out}: {len(items)} items")
+    return len(items)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default="feed.xml")
+    ap.add_argument("--sitemap", default=SITE + "/sitemap.xml")
+    ap.add_argument("--max", type=int, default=0,
+                    help="cap item count (0 = all published)")
+    ap.add_argument("--local", action="store_true",
+                    help="read sitemap/articles from this checkout")
+    args = ap.parse_args()
+    build(out=args.out, sitemap_url=args.sitemap,
+          max_items=args.max, local=args.local)
     return 0
 
 

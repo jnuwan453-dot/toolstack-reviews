@@ -36,6 +36,16 @@ Fails loudly (exit 1) if an anchor or edit target is missing, so the
 workflow run fails and GitHub notifies the owner instead of silently
 corrupting a page. Idempotent. For testing, set PUBLISH_DATE=YYYY-MM-DD.
 
+FEED + FUTURE-LINK GUARD (added 2026-12-21, Batch B permanent fixes):
+every run rebuilds feed.xml from the local sitemap/articles
+(scripts/build_feed.py --local logic: guides + comparisons, newest
+first, channel link = homepage), re-links any plain-text anchor in
+queue/future-links.json whose target article is now in the sitemap,
+then link-checks every sitemap page: a live page linking a
+guides//comparisons/ article that is NOT in the sitemap (a future,
+unpublished article -> live 404) fails the run (exit 1) so the bad
+state is never committed.
+
 HOMEPAGE LATEST (added 2026-12-17, permanent fix): the homepage
 "Latest reviews & guides" grid used to be hand-written cards that went
 stale every day. Every run of this script now rebuilds that grid from
@@ -45,7 +55,7 @@ cards from the article's own title/description/hero image for new
 ones. It runs even when nothing is due, so the homepage can never sit
 stale after a publish.
 """
-import html, json, os, re, shutil, sys, urllib.request, zipfile
+import html, json, os, posixpath, re, shutil, sys, urllib.request, zipfile
 from datetime import date, datetime
 from pathlib import Path
 try:
@@ -375,6 +385,115 @@ def refresh_homepage_latest(entries) -> None:
     else:
         print("Homepage Latest already current.")
 
+
+FUTURE_LINKS_JSON = QUEUE_DIR / "future-links.json"
+
+def sitemap_pages() -> set:
+    sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+    return {(u.replace(SITE + "/", "") or "index.html")
+            for u in re.findall(r"<loc>(" + re.escape(SITE) + r"/[^<]*)</loc>", sm)}
+
+def _resolve_link(source_rel: str, href: str):
+    if href.startswith(SITE + "/"):
+        return href.replace(SITE + "/", "").split("#")[0].split("?")[0]
+    if href.startswith(("http://", "https://", "#", "mailto:", "tel:",
+                        "javascript:")):
+        return None
+    return posixpath.normpath(posixpath.join(
+        posixpath.dirname(source_rel), href.split("#")[0].split("?")[0]))
+
+def check_future_links() -> list:
+    """Live (sitemap) pages must never link a non-sitemap guide or
+    comparison: that target is a future article and the link 404s
+    until its publish date (19 such links found 2026-12-21)."""
+    pages = sitemap_pages()
+    problems = []
+    for rel in sorted(pages):
+        path = ROOT / rel
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        for href in re.findall(r'<a\b[^>]*href="([^"]+)"', text, re.I):
+            target = _resolve_link(rel, href)
+            if (target and (target.startswith("guides/")
+                            or target.startswith("comparisons/"))
+                    and target not in pages):
+                problems.append(f"{rel} -> {target}")
+    return problems
+
+def restore_future_links() -> None:
+    """Re-link plain-text anchors recorded in queue/future-links.json
+    once their target article is in the sitemap (its publish day).
+    Only text outside tags and outside existing <a>...</a> is touched,
+    at most the recorded number of occurrences per anchor."""
+    if not FUTURE_LINKS_JSON.exists():
+        return
+    entries = json.loads(FUTURE_LINKS_JSON.read_text(encoding="utf-8"))
+    pages = sitemap_pages()
+    # group duplicates: same source/target/anchor recorded N times
+    grouped = {}
+    for e in entries:
+        key = (e["source"], e["target"], e["anchor"])
+        grouped[key] = grouped.get(key, 0) + 1
+    for (source, target, anchor), count in sorted(grouped.items()):
+        if target not in pages:
+            continue
+        path = ROOT / source
+        if not path.exists():
+            print(f"WARNING: future-link source missing: {source}")
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r'<a\b[^>]*href="[^"]*' + re.escape(posixpath.basename(target))
+                     + r'"[^>]*>' + re.escape(anchor) + r'</a>', text):
+            continue  # already restored on an earlier run
+        rel_href = posixpath.relpath(target, posixpath.dirname(source) or ".")
+        remaining = count
+        # split keeping existing anchors and tags untouched
+        parts = re.split(r"(<a\b.*?</a>|<[^>]+>)", text, flags=re.S | re.I)
+        for i, part in enumerate(parts):
+            if remaining <= 0:
+                break
+            if part.startswith("<"):
+                continue
+            hits = part.count(anchor)
+            if hits:
+                take = min(hits, remaining)
+                parts[i] = part.replace(
+                    anchor, f'<a href="{rel_href}">{anchor}</a>', take)
+                remaining -= take
+        new_text = "".join(parts)
+        if new_text != text:
+            path.write_text(new_text, encoding="utf-8")
+            print(f"Restored future link: {source} -> {target} "
+                  f"({count - remaining}x '{anchor}')")
+        elif remaining:
+            print(f"WARNING: anchor not found to restore in {source}: "
+                  f"'{anchor}' -> {target}")
+
+def rebuild_feed() -> None:
+    """Rebuild feed.xml from local files (same commit as the publish,
+    so the feed can never lag a day behind the articles)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import build_feed
+    build_feed.build(out=str(ROOT / "feed.xml"), local=True, root=str(ROOT))
+
+def finish_run() -> int:
+    """Steps that run on every publish run, due or not: restore any
+    now-live future links, rebuild the feed, then fail loudly if a
+    live page still links an unpublished article."""
+    restore_future_links()
+    rebuild_feed()
+    problems = check_future_links()
+    if problems:
+        print("FUTURE-LINK CHECK FAILED — live pages link unpublished "
+              "articles (would 404):")
+        for prob in problems:
+            print(f"  {prob}")
+        return 1
+    print("Future-link check passed: no live page links a non-sitemap "
+          "guide/comparison.")
+    return 0
+
 INDEXNOW_KEY = "28ac563217a84294b18e66f9dc3d2c58"
 
 def ping_indexnow(urls) -> None:
@@ -420,7 +539,7 @@ def main() -> int:
     if not due:
         print("Nothing due.")
         refresh_homepage_latest(entries)
-        return 0
+        return finish_run()
     if WORK.exists():
         shutil.rmtree(WORK)
     WORK.mkdir(parents=True)
@@ -438,6 +557,9 @@ def main() -> int:
         json.dumps(entries, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8")
     refresh_homepage_latest(entries)
+    rc = finish_run()
+    if rc != 0:
+        return rc
     ping_indexnow([f"{SITE}/{e['article']}" for e in due]
                   + [f"{SITE}/", f"{SITE}/sitemap.xml"])
     return 0

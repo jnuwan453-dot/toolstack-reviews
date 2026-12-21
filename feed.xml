@@ -2,11 +2,31 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>ToolStack Reviews</title>
-    <link>https://thetoolstackreviews.com/feed.xml</link>
+    <link>https://thetoolstackreviews.com/</link>
     <description>Honest AI tool reviews, comparisons and practical guides — real pricing, no hype.</description>
     <language>en-us</language>
     <atom:link href="https://thetoolstackreviews.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 04:30:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:30:00 +0530</lastBuildDate>
+    <item>
+      <title>Canva Cora Review: What It Builds</title>
+      <link>https://thetoolstackreviews.com/guides/canva-cora-review.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/guides/canva-cora-review.html</guid>
+      <pubDate>Mon, 21 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Canva Cora is one AI agent inside Canva that builds editable posts, presentations, docs, websites and video. Free and Pro plans, checked 15 Dec 2026. One prompt, and Canva's new AI agent builds the whole project — posts, slides, docs, even a website — and hands it back fully editable. About this guide: Based on Canva's own Cora announcement and pricing information, with secondary reporting where noted, checked on 15 December 2026. Where a claim</description>
+      <media:content url="https://thetoolstackreviews.com/images/canva-cora-review-hook.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/canva-cora-review-hook.webp" length="91012" type="image/webp"/>
+    </item>
+    <item>
+      <title>Gemini Agent Review: Is It Free? — ToolStack Reviews</title>
+      <link>https://thetoolstackreviews.com/guides/gemini-agent-review.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/guides/gemini-agent-review.html</guid>
+      <pubDate>Mon, 21 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Is Google's Gemini agent free? Yes, at no cost in 4 launch countries. Who can use it across Gmail and Calendar, and what it asks before doing. Google's new agent lives inside one ongoing conversation and can reach into Gmail, Calendar, and Drive for you. Official sources: Gemini official site · Google official announcement . Start on the vendor's own site so you see current plans and prices before you sign up.</description>
+      <media:content url="https://thetoolstackreviews.com/images/gemini-agent-review-hook.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/gemini-agent-review-hook.webp" length="109554" type="image/webp"/>
+    </item>
     <item>
       <title>5 Best Zapier Alternatives 2026: Prices</title>
       <link>https://thetoolstackreviews.com/guides/zapier-alternatives.html</link>
@@ -26,6 +46,16 @@
       <description>Creatify Max makes video ads from a product link, launches them on Meta and TikTok, and waits for your approval before it spends. Pricing checked 21 Dec 2026. Paste a product link and Max writes the hook, makes the video ad, sets up the Meta or TikTok campaign, and then stops and waits for your approval.</description>
       <media:content url="https://thetoolstackreviews.com/images/creatify-max-review-hook.webp" medium="image"/>
       <enclosure url="https://thetoolstackreviews.com/images/creatify-max-review-hook.webp" length="117698" type="image/webp"/>
+    </item>
+    <item>
+      <title>ChatGPT dots vs Claude Duet vs Gemini agent: Proactive AI Assistants Compared</title>
+      <link>https://thetoolstackreviews.com/comparisons/chatgpt-dots-vs-claude-duet-vs-gemini-agent.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/chatgpt-dots-vs-claude-duet-vs-gemini-agent.html</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>OpenAI's dots, Claude Duet and Google's Gemini agent all landed in December 2026. What each does, what it costs, and who each is for. Checked 14 Dec 2026. About this comparison: Based on OpenAI, Anthropic and Google announcements, product pages and pricing, checked on 14 December 2026, from published vendor material only. Claims about what each agent can do are the vendors' unless stated otherwise. Links to vendor sites on this page are plain</description>
+      <media:content url="https://thetoolstackreviews.com/images/chatgpt-dots-vs-claude-duet-vs-gemini-agent-hook.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/chatgpt-dots-vs-claude-duet-vs-gemini-agent-hook.webp" length="116372" type="image/webp"/>
     </item>
     <item>
       <title>AI Now Builds Your Automations: What Zapier, Make and n8n Changed — and What It Costs</title>
@@ -136,6 +166,36 @@
       <description>Meta Muse Code is a terminal and CI coding agent from $5/month. Plans, limits and the catch — checked Dec 2026. Meta put a coding agent in your terminal for the price of a coffee — but the cheapest way to run it asks for something in return. About this guide: Based on Meta's official Muse Code documentation at dev.meta.ai and consistent December 2026 reporting, checked on 15 December 2026. Where a detail comes from secondary reporting rather</description>
       <media:content url="https://thetoolstackreviews.com/images/meta-muse-code-review-hook.webp" medium="image"/>
       <enclosure url="https://thetoolstackreviews.com/images/meta-muse-code-review-hook.webp" length="92816" type="image/webp"/>
+    </item>
+    <item>
+      <title>ChatGPT vs Gemini: Which AI Assistant Should You Pay For?</title>
+      <link>https://thetoolstackreviews.com/comparisons/chatgpt-vs-gemini.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/chatgpt-vs-gemini.html</guid>
+      <pubDate>Mon, 14 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>ChatGPT vs Gemini on pricing, free plans, integrations, research and creative features — the differences that decide which assistant to pay for. About this comparison: This head-to-head is based on each vendor’s published documentation, feature lists and pricing pages, checked in December 2026 — it is a research comparison, not a hands-on benchmark. Links to vendor sites on this page are plain links, not affiliate links — see our Affiliate</description>
+      <media:content url="https://thetoolstackreviews.com/images/chatgpt-vs-gemini-hook.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/chatgpt-vs-gemini-hook.webp" length="136232" type="image/webp"/>
+    </item>
+    <item>
+      <title>ElevenLabs vs Murf: Voice Platform or Voiceover Studio?</title>
+      <link>https://thetoolstackreviews.com/comparisons/elevenlabs-vs-murf.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/elevenlabs-vs-murf.html</guid>
+      <pubDate>Mon, 14 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>ElevenLabs vs Murf on pricing, voice cloning, editing workflow, languages and commercial rights — a platform for builders vs a studio for video teams. Both turn text into speech, but they are built for different people: ElevenLabs is a voice platform with cloning and an API; Murf is a studio for finished voiceovers.</description>
+      <media:content url="https://thetoolstackreviews.com/images/elevenlabs-vs-murf-hook.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/elevenlabs-vs-murf-hook.webp" length="126898" type="image/webp"/>
+    </item>
+    <item>
+      <title>Make vs n8n: Which Automation Platform Fits Your Work?</title>
+      <link>https://thetoolstackreviews.com/comparisons/make-vs-n8n.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/make-vs-n8n.html</guid>
+      <pubDate>Mon, 14 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Make vs n8n on pricing, billing units, self-hosting, ease of use and AI features — credits vs executions, with a clear pick for each kind of team. About this comparison: This head-to-head is based on each vendor’s published documentation, feature lists and pricing pages, checked in December 2026 — it is a research comparison, not a hands-on benchmark. Links to vendor sites on this page are plain links, not affiliate links — see our Affiliate</description>
+      <media:content url="https://thetoolstackreviews.com/images/make-vs-n8n-hook.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/make-vs-n8n-hook.webp" length="94494" type="image/webp"/>
     </item>
     <item>
       <title>Best AI Tools for Realtors: 7 Picks for Listings, Leads and Follow-Up</title>
@@ -376,6 +436,56 @@
       <description>Free AI tools that are actually useful: twelve with genuine free plans — no expiring trials — organized by job, with each plan's real limits stated. Only free plans worth staying on — with the real limits stated next to every pick. Starting prices and free-plan details below are taken from each tool’s review page on this site, where they were checked against the vendor’s own pricing page on 29 November 2026.</description>
       <media:content url="https://thetoolstackreviews.com/images/guide-free.webp" medium="image"/>
       <enclosure url="https://thetoolstackreviews.com/images/guide-free.webp" length="93204" type="image/webp"/>
+    </item>
+    <item>
+      <title>ChatGPT vs Claude</title>
+      <link>https://thetoolstackreviews.com/comparisons/chatgpt-vs-claude.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/chatgpt-vs-claude.html</guid>
+      <pubDate>Tue, 01 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>ChatGPT vs Claude on free tiers, long documents, coding help, paid plans and usage limits — with pricing verified from each vendor's own site. Two leading AI assistants compared on the work people actually hand them — writing, documents, coding and cost. Prices checked 19 Dec 2026 on each vendor’s official pricing page, except ChatGPT Go at $8 a month: OpenAI’s pricing page did not show that dollar figure when checked on 19 December 2026, so</description>
+      <media:content url="https://thetoolstackreviews.com/images/vs-assistants.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/vs-assistants.webp" length="117644" type="image/webp"/>
+    </item>
+    <item>
+      <title>Zapier vs Make</title>
+      <link>https://thetoolstackreviews.com/comparisons/zapier-vs-make.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/zapier-vs-make.html</guid>
+      <pubDate>Tue, 01 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Zapier vs Make on app coverage, free plans, usage metering, and what pricing looks like as automations grow — every price checked against the vendor. Two automation platforms compared — setup, scaling costs, and where the limits bite. Starting prices and free-plan details below are taken from each tool’s review page on this site, where they were checked against the vendor’s own pricing page on 29 November 2026.</description>
+      <media:content url="https://thetoolstackreviews.com/images/vs-automation.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/vs-automation.webp" length="76636" type="image/webp"/>
+    </item>
+    <item>
+      <title>Jasper vs Copy.ai</title>
+      <link>https://thetoolstackreviews.com/comparisons/jasper-vs-copy-ai.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/jasper-vs-copy-ai.html</guid>
+      <pubDate>Tue, 01 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Jasper vs Copy.ai on brand voice, campaign workflows, automation, integrations and pricing — including why one of them no longer publishes its prices. Two marketing-focused writers, compared on the campaign work they are sold for. Starting prices and free-plan details below are taken from each tool’s review page on this site, where they were checked against the vendor’s own pricing page on 29 November 2026.</description>
+      <media:content url="https://thetoolstackreviews.com/images/vs-writers.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/vs-writers.webp" length="76834" type="image/webp"/>
+    </item>
+    <item>
+      <title>Notion vs ClickUp</title>
+      <link>https://thetoolstackreviews.com/comparisons/notion-vs-clickup.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/notion-vs-clickup.html</guid>
+      <pubDate>Tue, 01 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Notion vs ClickUp on docs vs task management, free plans, AI pricing, and what per-seat costs do as a team grows — prices checked against each vendor. A docs-first workspace against a task-first project platform — and the point where teams outgrow each. Starting prices and free-plan details below are taken from each tool’s review page on this site, where they were checked against the vendor’s own pricing page on 29 November 2026.</description>
+      <media:content url="https://thetoolstackreviews.com/images/vs-workspace.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/vs-workspace.webp" length="118024" type="image/webp"/>
+    </item>
+    <item>
+      <title>Grammarly vs ProWritingAid</title>
+      <link>https://thetoolstackreviews.com/comparisons/grammarly-vs-prowritingaid.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/comparisons/grammarly-vs-prowritingaid.html</guid>
+      <pubDate>Tue, 01 Dec 2026 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Grammarly vs ProWritingAid: everyday writing checks vs deep long-form editing — feedback depth, free tiers, AI allowances and lifetime pricing, vendor-checked. Two editing assistants — one aimed at everyday business writing, one built for long-form. Starting prices and free-plan details below are taken from each tool’s review page on this site, where they were checked against the vendor’s own pricing page on 29 November 2026.</description>
+      <media:content url="https://thetoolstackreviews.com/images/vs-editors.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/vs-editors.webp" length="83292" type="image/webp"/>
     </item>
     <item>
       <title>7 Zapier Automations Every Small Business Should Set Up Today</title>

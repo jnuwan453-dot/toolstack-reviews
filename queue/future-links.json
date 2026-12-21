@@ -1,0 +1,199 @@
+[
+  {
+    "source": "tools/runway.html",
+    "target": "guides/runway-pricing-2026.html",
+    "anchor": "Runway pricing guide",
+    "href": "https://thetoolstackreviews.com/guides/runway-pricing-2026.html",
+    "publish_date": "2026-12-25"
+  },
+  {
+    "source": "tools/notion-ai.html",
+    "target": "guides/notion-alternatives.html",
+    "anchor": "Notion alternatives guide",
+    "href": "https://thetoolstackreviews.com/guides/notion-alternatives.html",
+    "publish_date": "2026-12-25"
+  },
+  {
+    "source": "comparisons/notion-vs-clickup.html",
+    "target": "guides/notion-alternatives.html",
+    "anchor": "Notion alternatives guide",
+    "href": "../guides/notion-alternatives.html",
+    "publish_date": "2026-12-25"
+  },
+  {
+    "source": "comparisons/notion-vs-clickup.html",
+    "target": "guides/asana-vs-clickup.html",
+    "anchor": "Asana vs ClickUp comparison",
+    "href": "../guides/asana-vs-clickup.html",
+    "publish_date": "2026-12-29"
+  },
+  {
+    "source": "tools/github-copilot.html",
+    "target": "guides/github-copilot-pricing.html",
+    "anchor": "GitHub Copilot pricing guide",
+    "href": "https://thetoolstackreviews.com/guides/github-copilot-pricing.html",
+    "publish_date": "2026-12-24"
+  },
+  {
+    "source": "tools/cursor.html",
+    "target": "comparisons/grok-build-vs-devin-desktop.html",
+    "anchor": "Grok Build vs Devin Desktop",
+    "href": "https://thetoolstackreviews.com/comparisons/grok-build-vs-devin-desktop.html",
+    "publish_date": "2026-12-30"
+  },
+  {
+    "source": "tools/salesforce.html",
+    "target": "guides/hubspot-alternatives.html",
+    "anchor": "HubSpot alternatives",
+    "href": "https://thetoolstackreviews.com/guides/hubspot-alternatives.html",
+    "publish_date": "2026-12-24"
+  },
+  {
+    "source": "tools/smallpdf.html",
+    "target": "guides/best-free-ai-tools-for-students.html",
+    "anchor": "best free AI tools for students",
+    "href": "https://thetoolstackreviews.com/guides/best-free-ai-tools-for-students.html",
+    "publish_date": "2026-12-26"
+  },
+  {
+    "source": "guides/copy-ai-review.html",
+    "target": "guides/is-jasper-worth-it.html",
+    "anchor": "Is Jasper worth it?",
+    "href": "is-jasper-worth-it.html",
+    "publish_date": "2026-12-31"
+  },
+  {
+    "source": "guides/surfer-seo-review.html",
+    "target": "guides/semrush-vs-ahrefs.html",
+    "anchor": "Semrush vs Ahrefs",
+    "href": "../guides/semrush-vs-ahrefs.html",
+    "publish_date": "2026-12-22"
+  },
+  {
+    "source": "guides/descript-review.html",
+    "target": "guides/best-ai-tools-for-youtubers.html",
+    "anchor": "best AI tools for YouTubers",
+    "href": "../guides/best-ai-tools-for-youtubers.html",
+    "publish_date": "2027-01-01"
+  },
+  {
+    "source": "guides/perplexity-review.html",
+    "target": "guides/best-free-ai-tools-for-students.html",
+    "anchor": "best free AI tools for students",
+    "href": "../guides/best-free-ai-tools-for-students.html",
+    "publish_date": "2026-12-26"
+  },
+  {
+    "source": "guides/cursor-is-now-grok-build.html",
+    "target": "comparisons/grok-build-vs-devin-desktop.html",
+    "anchor": "Grok Build vs Devin Desktop comparison",
+    "href": "../comparisons/grok-build-vs-devin-desktop.html",
+    "publish_date": "2026-12-30"
+  },
+  {
+    "source": "guides/canva-cora-review.html",
+    "target": "guides/is-canva-pro-worth-it.html",
+    "anchor": "is Canva Pro worth it?",
+    "href": "../guides/is-canva-pro-worth-it.html",
+    "publish_date": "2026-12-26"
+  },
+  {
+    "source": "guides/canva-cora-review.html",
+    "target": "guides/canva-alternatives.html",
+    "anchor": "Canva alternatives",
+    "href": "../guides/canva-alternatives.html",
+    "publish_date": "2027-01-01"
+  },
+  {
+    "source": "guides/gemini-agent-review.html",
+    "target": "guides/what-is-an-ai-agent.html",
+    "anchor": "what an AI agent is",
+    "href": "what-is-an-ai-agent.html",
+    "publish_date": "2026-12-22"
+  },
+  {
+    "source": "guides/gemini-agent-review.html",
+    "target": "guides/what-is-an-ai-agent.html",
+    "anchor": "what an AI agent is",
+    "href": "../guides/what-is-an-ai-agent.html",
+    "publish_date": "2026-12-22"
+  },
+  {
+    "source": "guides/gemini-agent-review.html",
+    "target": "guides/best-ai-tools-2027.html",
+    "anchor": "best AI tools for 2027",
+    "href": "../guides/best-ai-tools-2027.html",
+    "publish_date": "2026-12-27"
+  },
+  {
+    "source": "guides/gemini-agent-review.html",
+    "target": "guides/what-is-an-ai-agent.html",
+    "anchor": "What Is an AI Agent?",
+    "href": "what-is-an-ai-agent.html",
+    "publish_date": "2026-12-22"
+  },
+  {
+    "source": "guides/automate-your-youtube-workflow-with-ai.html",
+    "target": "guides/best-ai-tools-for-youtubers.html",
+    "anchor": "best AI tools for YouTubers",
+    "href": "../guides/best-ai-tools-for-youtubers.html",
+    "publish_date": "2027-01-01",
+    "source_publish_date": "2026-12-30"
+  },
+  {
+    "source": "guides/how-much-does-a-website-cost.html",
+    "target": "comparisons/wix-vs-webflow.html",
+    "anchor": "Wix vs Webflow",
+    "href": "../comparisons/wix-vs-webflow.html",
+    "publish_date": "2026-12-31",
+    "source_publish_date": "2026-12-23"
+  },
+  {
+    "source": "guides/is-canva-pro-worth-it.html",
+    "target": "guides/canva-alternatives.html",
+    "anchor": "Canva alternatives",
+    "href": "../guides/canva-alternatives.html",
+    "publish_date": "2027-01-01",
+    "source_publish_date": "2026-12-26"
+  },
+  {
+    "source": "guides/pixverse-v7-review.html",
+    "target": "guides/best-ai-tools-for-youtubers.html",
+    "anchor": "best AI tools for YouTubers",
+    "href": "best-ai-tools-for-youtubers.html",
+    "publish_date": "2027-01-01",
+    "source_publish_date": "2026-12-23"
+  },
+  {
+    "source": "guides/pixverse-v7-review.html",
+    "target": "guides/runway-pricing-2026.html",
+    "anchor": "Runway pricing explained",
+    "href": "../guides/runway-pricing-2026.html",
+    "publish_date": "2026-12-25",
+    "source_publish_date": "2026-12-23"
+  },
+  {
+    "source": "guides/what-is-an-ai-agent.html",
+    "target": "guides/build-an-ai-customer-support-chatbot.html",
+    "anchor": "build an AI customer support chatbot",
+    "href": "../guides/build-an-ai-customer-support-chatbot.html",
+    "publish_date": "2026-12-29",
+    "source_publish_date": "2026-12-22"
+  },
+  {
+    "source": "guides/what-is-an-ai-agent.html",
+    "target": "guides/best-ai-tools-2027.html",
+    "anchor": "best AI tools for 2027",
+    "href": "../guides/best-ai-tools-2027.html",
+    "publish_date": "2026-12-27",
+    "source_publish_date": "2026-12-22"
+  },
+  {
+    "source": "guides/what-is-an-ai-agent.html",
+    "target": "guides/build-an-ai-customer-support-chatbot.html",
+    "anchor": "building an AI customer support chatbot",
+    "href": "build-an-ai-customer-support-chatbot.html",
+    "publish_date": "2026-12-29",
+    "source_publish_date": "2026-12-22"
+  }
+]

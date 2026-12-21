@@ -641,12 +641,13 @@
     "article_file": "what-is-an-ai-agent.html",
     "hub": "best-tools.html",
     "image": "what-is-an-ai-agent-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-15",
     "approval_note": "Dec 22 SECOND article. First ToolStack evergreen explainer. Nuwan reviewed hero + title in chat and said Ok, queue both, 2026-12-15 Asia/Colombo.",
-    "category_hub": "categories/business-workflow-automation.html"
+    "category_hub": "categories/business-workflow-automation.html",
+    "published_on": "2026-12-22"
   },
   {
     "date": "2026-12-23",
@@ -684,12 +685,13 @@
     "article_file": "semrush-vs-ahrefs.html",
     "hub": "best-tools.html",
     "image": "semrush-vs-ahrefs-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo.",
-    "category_hub": "categories/marketing-seo-growth.html"
+    "category_hub": "categories/marketing-seo-growth.html",
+    "published_on": "2026-12-22"
   },
   {
     "date": "2026-12-23",

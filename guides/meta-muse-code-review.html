@@ -54,32 +54,7 @@
     "url": "https://thetoolstackreviews.com/", "sameAs": ["https://www.youtube.com/@TheToolStackReviews", "https://x.com/janakagx5n", "https://www.pinterest.com/Toolstackreviews/"]}
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://thetoolstackreviews.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Guides",
-      "item": "https://thetoolstackreviews.com/best-tools.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Meta Muse Code Review",
-      "item": "https://thetoolstackreviews.com/guides/meta-muse-code-review.html"
-    }
-  ]
-}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://thetoolstackreviews.com/best-tools.html"}, {"@type": "ListItem", "position": 3, "name": "AI Coding & App Builders", "item": "https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html"}, {"@type": "ListItem", "position": 4, "name": "Meta Muse Code Review", "item": "https://thetoolstackreviews.com/guides/meta-muse-code-review.html"}]}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,7 +138,7 @@
 <main><article>
 <div class="container photo-first-hero" style="padding-top:18px"><!-- visual-first-top -->
 <figure class="tool-shot" ><img fetchpriority="high" src="../images/meta-muse-code-review-hook.webp" srcset="../images/meta-muse-code-review-hook-480w.webp 480w, ../images/meta-muse-code-review-hook-800w.webp 800w, ../images/meta-muse-code-review-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 778px" alt="Meta Muse Code — Meta's terminal coding agent from $5 a month, with one big catch" width="1600" height="900" style="border-radius:14px;margin-bottom:22px"></figure></div>
-<div class="page-hero band" style="padding:16px 0 14px"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb" style="margin:0;color:#c9d6ea"><a href="../index.html">Home</a> &rsaquo; <a href="../best-tools.html">Guides</a></nav><h1 style="margin:6px 0 0">Meta Muse Code Review: A $5 Terminal Coding Agent, With a Catch</h1></div></div>
+<div class="page-hero band" style="padding:16px 0 14px"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb" style="margin:0;color:#c9d6ea"><a href="../index.html">Home</a> &rsaquo; <a href="../best-tools.html">Guides</a> &rsaquo; <a href="../categories/ai-coding-web-app-builders.html">AI Coding & App Builders</a></nav><h1 style="margin:6px 0 0">Meta Muse Code Review: A $5 Terminal Coding Agent, With a Catch</h1></div></div>
 <section style="padding-top:18px"><div class="container">
 <div class="prose" style="padding-top:0">
 
@@ -207,7 +182,7 @@
 <p>Verify the install with <code>muse --version</code>, then open your project folder and run <code>muse</code> to start the interactive terminal UI. You sign in through the browser, or use an API key; for CI, Meta documents a <code>META_API_KEY</code> environment variable so pipelines can authenticate without a person at the keyboard. As with any vendor install script, read it before piping it into your shell if you work with client code.</p>
 
 <h2 id="the-models-behind-it">The models behind it</h2>
-<p>Muse Code is built for Meta's Muse Spark family. Meta's documentation page lists Muse Spark 1.2 as the default, with the newer 1.3 also in the family. December 2026 reporting describes a wider bench: Muse Wonder and Wonder Full for the Power plans and above, plus Muse Ember and Muse Image. Treat that wider list as reported until you see it in your account. The structural point is lock-in: Muse Code runs Meta's models only, with no bring-your-own-model option.</p>
+<p>Muse Code is built for Meta's Muse Spark family. Meta's documentation page lists Muse Spark 1.2 as the default, with the newer 1.3 also in the family. December 2026 reporting describes a wider bench: Muse Wonder and Wonder Full for the Power plans and above, plus Muse Ember and <a href="../tools/meta-muse-image.html">Muse Image</a>. Treat that wider list as reported until you see it in your account. The structural point is lock-in: Muse Code runs Meta's models only, with no bring-your-own-model option.</p>
 
 <h2 id="pricing">Pricing</h2>
 <p>Pay by subscription for the CLI, or per token through the Meta Model API. The ladder below is from consistent December 2026 secondary reporting, checked 15 December 2026 — confirm it in your own checkout before committing.</p>
@@ -238,7 +213,7 @@
 </ul></div>
 </div>
 
-<h2>How it compares with Cursor, Copilot and Claude Code</h2>
+<h2>How it compares with <a href="../tools/cursor.html">Cursor</a>, <a href="../tools/github-copilot.html">Copilot</a> and <a href="../tools/claude.html">Claude</a> Code</h2>
 <p>These four tools overlap, but they are not the same shape. Cursor is editor-first, suiting people who want to steer changes visually — see our guide to <a href="cursor-is-now-grok-build.html">Cursor's move to Grok Build</a>. GitHub Copilot is woven into editors and GitHub itself. Claude Code is the closest rival in shape: a terminal agent you brief and supervise. Muse Code's pitch against all three is entry price and CI — $5 to start, plus a headless mode for pipelines. What it cannot claim yet is maturity: longer track records and bigger communities sit with the rivals, and quality comparisons today would rest on vendor claims, not settled independent evidence. If you are new to this category entirely, start with our <a href="best-ai-coding-tools-for-beginners.html">best AI coding tools for beginners</a> before paying for any of them.</p>
 
 <h2>Who it helps — and who should skip it</h2>

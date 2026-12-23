@@ -265,6 +265,7 @@ table.data th{background:var(--surface);font-weight:700}
 
 /* Breadcrumb, last-updated line and FAQ on tool detail pages */
 .breadcrumb{font-size:.86rem;color:var(--muted);margin:2px 0 6px}
+main>.breadcrumb{max-width:var(--max);margin:10px auto 6px;padding:0 20px;box-sizing:border-box}
 .breadcrumb a{color:var(--cyan,#0891b2);font-weight:600;text-decoration:none}
 .breadcrumb a:hover{text-decoration:underline}
 .breadcrumb span{color:#2c3a4a;font-weight:600}

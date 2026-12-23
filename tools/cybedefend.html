@@ -140,7 +140,11 @@
 @media print{header,nav,footer,form,button,aside,.site-header,.main-nav,.site-footer{display:none!important}body{background:#fff!important;color:#000!important}main,article{max-width:100%!important;width:100%!important;margin:0!important;padding:0!important;box-shadow:none!important}img{max-width:100%!important;height:auto!important}a{color:#000!important;text-decoration:underline}@page{margin:18mm}}
 </style>
 <meta name="twitter:image" content="https://thetoolstackreviews.com/images/cybedefend-hero.webp">
-</head>
+<style>
+.section-photo{margin:26px 0 6px;border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(16,8,48,.22)}
+.section-photo img{width:100%;height:auto;display:block;aspect-ratio:21/9;object-fit:cover}
+@media(max-width:640px){.section-photo img{aspect-ratio:16/10}}
+</style></head>
 <body>
 <header class="site-header">
   <div class="container header-inner">
@@ -186,7 +190,8 @@
 </nav>
 
 
-<h2 id="key-features">Key features</h2><ul class="feature-list">
+<figure class="section-photo"><img src="../images/cybedefend-section.webp" srcset="../images/cybedefend-section-480w.webp 480w, ../images/cybedefend-section-800w.webp 800w, ../images/cybedefend-section.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Security engineer at a laptop at night under a glowing protective dome of light in a dim office" width="1600" height="686" loading="lazy"></figure>
+<h2 id="key-features">What does CybeDefend do?</h2><ul class="feature-list">
 <li>One command — /cybedefend — inside Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode or Devin Desktop</li>
 <li>Layer 1: open-source scanners (Opengrep, Trivy, Gitleaks, zizmor and more) for code, dependencies, secrets, IaC, CI/CD and containers</li>
 <li>Layer 2: an AI scanner run by your own coding agent that hunts logic and access flaws scanners miss, and proves each with an exploit written as a test</li>
@@ -206,7 +211,8 @@
 <li>A very new project (repository created November 2026)</li>
 <li>The full platform expects Docker and some AppSec familiarity to run well</li>
 </ul></div></div>
-<h2 id="pricing">Pricing</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
+<figure class="section-photo"><img src="../images/guide-freelancers.webp" srcset="../images/guide-freelancers-480w.webp 480w, ../images/guide-freelancers-800w.webp 800w, ../images/guide-freelancers.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Colorful workspace scene illustrating pricing comparison" width="1600" height="686" loading="lazy"></figure>
+<h2 id="pricing">How much does CybeDefend cost in 2026?</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
 <tr><td>Community Edition</td><td>$0</td><td>open source (AGPL-3.0), self-hosted</td><td>The /cybedefend skill, scanner integration layer and dashboard, running on your machine with Docker</td></tr>
 <tr><td>Cloud (Pro & Team)</td><td>Per seat — see the official site</td><td>hosted</td><td>The same platform run for your team: one queue for every finding, AI triage and fixes, policies on every commit, SOC 2 / ISO 27001 evidence; hosted in Paris or a US region</td></tr>
 <tr><td>Enterprise</td><td>Custom</td><td>on quote</td><td>On-premise or air-gapped deployment with committed support</td></tr>
@@ -223,13 +229,16 @@
 <li>Teams that want a fully hosted tool with zero self-hosting and public pricing</li>
 <li>Anyone whose stack is outside its supported languages and frameworks</li>
 </ul></div></div>
-<h2 id="frequently-asked-questions">Frequently asked questions</h2><div class="faq-list">
+<figure class="section-photo"><img src="../images/vs-writers.webp" srcset="../images/vs-writers-480w.webp 480w, ../images/vs-writers-800w.webp 800w, ../images/vs-writers.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Warm evening workspace scene illustrating a buying decision" width="1600" height="686" loading="lazy"></figure>
+<h2>Is CybeDefend worth it?</h2>
+<p>CybeDefend suits developers shipping agent-written code who want one security audit inside their coding agent, combining open-source scanners with an AI scanner that proves each flaw with a test, and the Community Edition is free, open source (AGPL-3.0) and self-hosted so code stays on your machine. Skip it if you are non-technical, want a fully hosted tool with zero self-hosting, or need public cloud pricing, since cloud seats are priced per seat without published figures.</p>
+<h2 id="frequently-asked-questions">What do people ask about CybeDefend?</h2><div class="faq-list">
 <div class="faq-item"><h3>Is CybeDefend really open source?</h3><p>Yes. The /cybedefend skill, the scanner integration layer and the Community Edition dashboard are open source under AGPL-3.0 and run on your machine. The code is on GitHub.</p></div>
 <div class="faq-item"><h3>How much does CybeDefend cost?</h3><p>The Community Edition is free and self-hosted. The cloud edition is priced per seat (Pro and Team) and Enterprise is quoted; the vendor does not publish the seat prices, so check the official site.</p></div>
 <div class="faq-item"><h3>Who is CybeDefend best for?</h3><p>Developers and teams whose coding agents write a lot of code, and who want a full security audit — scanners plus an AI scanner that proves flaws — inside the same agent workflow.</p></div>
 </div>
 <section aria-label="Related guides" style="margin:34px 0;padding:26px 22px;border-radius:20px;background:linear-gradient(135deg,#1e1b4b,#4338ca)"><h2 style="margin:0 0 18px;color:#fff;font-size:1.45rem;line-height:1.2">Code, with company</h2><div style="display:flex;flex-wrap:wrap;gap:16px"><a href="../guides/best-ai-coding-tools-for-beginners.html" style="flex:1 1 240px;max-width:340px;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28);display:block"><img src="../images/best-ai-coding-tools-for-beginners-hook.webp" alt="Best AI Coding Tools for Beginners guide cover" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block"><span style="display:block;padding:16px 18px 18px"><span style="display:block;font-size:1.12rem;font-weight:800;color:#101828;line-height:1.25">Start where you are &rarr;</span><span style="display:block;font-size:.95rem;font-weight:600;color:#344054;margin-top:4px">Best AI Coding Tools for Beginners</span><span style="display:block;font-size:.9rem;color:#667085;margin-top:2px">6 picks, honest limits</span></span></a><a href="../guides/best-ai-tools-for-startups.html" style="flex:1 1 240px;max-width:340px;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28);display:block"><img src="../images/best-ai-tools-for-startups-hook.webp" alt="Best AI Tools for Startups: 7 Picks guide cover" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block"><span style="display:block;padding:16px 18px 18px"><span style="display:block;font-size:1.12rem;font-weight:800;color:#101828;line-height:1.25">Start free, stay lean &rarr;</span><span style="display:block;font-size:.95rem;font-weight:600;color:#344054;margin-top:4px">Best AI Tools for Startups: 7 Picks</span><span style="display:block;font-size:.9rem;color:#667085;margin-top:2px">Tools that start free</span></span></a></div></section>
-<h2 id="alternatives-to-consider">Alternatives to consider</h2><div class="alt-grid">
+<h2 id="alternatives-to-consider">What are the best CybeDefend alternatives?</h2><div class="alt-grid">
 <a class="alt-card" href="../tools/github-copilot.html"><strong>GitHub Copilot</strong><span>AI pair programmer built into GitHub and popular code editors.</span></a>
 <a class="alt-card" href="../tools/cursor.html"><strong>Cursor</strong><span>AI-first code editor for writing, editing, and debugging code with agents.</span></a>
 <a class="alt-card" href="../tools/postman.html"><strong>Postman</strong><span>API platform for designing, testing and documenting APIs.</span></a>

@@ -140,7 +140,11 @@
 @media print{header,nav,footer,form,button,aside,.site-header,.main-nav,.site-footer{display:none!important}body{background:#fff!important;color:#000!important}main,article{max-width:100%!important;width:100%!important;margin:0!important;padding:0!important;box-shadow:none!important}img{max-width:100%!important;height:auto!important}a{color:#000!important;text-decoration:underline}@page{margin:18mm}}
 </style>
 <meta name="twitter:image" content="https://thetoolstackreviews.com/images/createos-sandbox-hero.webp">
-</head>
+<style>
+.section-photo{margin:26px 0 6px;border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(16,8,48,.22)}
+.section-photo img{width:100%;height:auto;display:block;aspect-ratio:21/9;object-fit:cover}
+@media(max-width:640px){.section-photo img{aspect-ratio:16/10}}
+</style></head>
 <body>
 <header class="site-header">
   <div class="container header-inner">
@@ -186,7 +190,8 @@
 </nav>
 
 
-<h2 id="key-features">Key features</h2><ul class="feature-list">
+<figure class="section-photo"><img src="../images/createos-sandbox-section.webp" srcset="../images/createos-sandbox-section-480w.webp 480w, ../images/createos-sandbox-section-800w.webp 800w, ../images/createos-sandbox-section.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Developer looking at a row of isolated glass server pods in a dark blue-lit data center" width="1600" height="686" loading="lazy"></figure>
+<h2 id="key-features">What does CreateOS Sandbox do?</h2><ul class="feature-list">
 <li>True machine isolation: one Firecracker micro-VM with its own guest kernel per sandbox, not a shared-kernel container</li>
 <li>Host-enforced egress rules: outbound access is open until you set a rule, then everything else is denied from outside the guest</li>
 <li>Run commands, stream output, long-running processes and PTYs; upload and download files</li>
@@ -206,7 +211,8 @@
 <li>Costs scale with runtime, so long-lived unpaused sandboxes need monitoring</li>
 <li>Self-hosting means running KVM hosts yourself</li>
 </ul></div></div>
-<h2 id="pricing">Pricing</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
+<figure class="section-photo"><img src="../images/vs-workspace.webp" srcset="../images/vs-workspace-480w.webp 480w, ../images/vs-workspace-800w.webp 800w, ../images/vs-workspace.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Colorful workspace scene illustrating pricing comparison" width="1600" height="686" loading="lazy"></figure>
+<h2 id="pricing">How much does CreateOS Sandbox cost in 2026?</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
 <tr><td>Free start</td><td>$0</td><td>one-time credits</td><td>500 free credits for new accounts; 1 open sandbox on the free tier</td></tr>
 <tr><td>Hosted Sandbox</td><td>$0.03616363 per vCPU-hour</td><td>billed per second</td><td>Plus $0.01159025 per GiB-RAM-hour and $0.0001584 per GB-hour of storage; $0 egress; pausing stops vCPU billing</td></tr>
 <tr><td>Self-hosted</td><td>$0</td><td>open source</td><td>The CreateOS Sandbox server is Apache-2.0 on GitHub — run it on your own Linux hosts with KVM</td></tr>
@@ -223,13 +229,16 @@
 <li>Workloads that need GPUs; shapes top out at CPU/RAM configurations</li>
 <li>Anyone who wants a flat monthly price with no usage metering</li>
 </ul></div></div>
-<h2 id="frequently-asked-questions">Frequently asked questions</h2><div class="faq-list">
+<figure class="section-photo"><img src="../images/guide-free.webp" srcset="../images/guide-free-480w.webp 480w, ../images/guide-free-800w.webp 800w, ../images/guide-free.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Warm evening workspace scene illustrating a buying decision" width="1600" height="686" loading="lazy"></figure>
+<h2>Is CreateOS Sandbox worth it?</h2>
+<p>CreateOS Sandbox is a strong fit for developers whose AI agents write and run untrusted code, because every session gets its own Firecracker micro-VM with its own kernel, and per-second billing at about $0.036 per vCPU-hour (with 500 free credits to start and an open-source server to self-host) keeps experiments cheap. Skip it if you are non-technical, need GPUs, want a flat monthly price with no usage metering, or only run simple trusted scripts where this level of isolation is overkill.</p>
+<h2 id="frequently-asked-questions">What do people ask about CreateOS Sandbox?</h2><div class="faq-list">
 <div class="faq-item"><h3>Is CreateOS Sandbox a container service?</h3><p>No. Every sandbox is a Firecracker micro-VM with its own guest kernel, so the isolation boundary is a machine, not a shared-kernel namespace.</p></div>
 <div class="faq-item"><h3>How much does CreateOS Sandbox cost?</h3><p>It is billed per second — about $0.036 per vCPU-hour plus memory and storage rates, with $0 egress — and new accounts start with 500 free credits. The server is also open source (Apache-2.0) if you prefer to self-host.</p></div>
 <div class="faq-item"><h3>Who is CreateOS Sandbox for?</h3><p>Developers and platforms that let AI agents write and run code, and need that code isolated from their own systems and from other tenants.</p></div>
 </div>
 <section aria-label="Related guides" style="margin:34px 0;padding:26px 22px;border-radius:20px;background:linear-gradient(135deg,#111827,#0d9488)"><h2 style="margin:0 0 18px;color:#fff;font-size:1.45rem;line-height:1.2">Ship the next thing</h2><div style="display:flex;flex-wrap:wrap;gap:16px"><a href="../guides/best-ai-coding-tools-for-beginners.html" style="flex:1 1 240px;max-width:340px;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28);display:block"><img src="../images/best-ai-coding-tools-for-beginners-hook.webp" alt="Best AI Coding Tools for Beginners guide cover" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block"><span style="display:block;padding:16px 18px 18px"><span style="display:block;font-size:1.12rem;font-weight:800;color:#101828;line-height:1.25">Start where you are &rarr;</span><span style="display:block;font-size:.95rem;font-weight:600;color:#344054;margin-top:4px">Best AI Coding Tools for Beginners</span><span style="display:block;font-size:.9rem;color:#667085;margin-top:2px">6 picks, honest limits</span></span></a><a href="../guides/best-ai-tools-for-startups.html" style="flex:1 1 240px;max-width:340px;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28);display:block"><img src="../images/best-ai-tools-for-startups-hook.webp" alt="Best AI Tools for Startups: 7 Picks guide cover" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block"><span style="display:block;padding:16px 18px 18px"><span style="display:block;font-size:1.12rem;font-weight:800;color:#101828;line-height:1.25">Start free, stay lean &rarr;</span><span style="display:block;font-size:.95rem;font-weight:600;color:#344054;margin-top:4px">Best AI Tools for Startups: 7 Picks</span><span style="display:block;font-size:.9rem;color:#667085;margin-top:2px">Tools that start free</span></span></a></div></section>
-<h2 id="alternatives-to-consider">Alternatives to consider</h2><div class="alt-grid">
+<h2 id="alternatives-to-consider">What are the best CreateOS Sandbox alternatives?</h2><div class="alt-grid">
 <a class="alt-card" href="../tools/supabase.html"><strong>Supabase</strong><span>Open-source backend platform with database, auth and storage for app builders.</span></a>
 <a class="alt-card" href="../tools/replit.html"><strong>Replit</strong><span>Browser-based coding platform for building and deploying apps with AI help.</span></a>
 <a class="alt-card" href="../tools/postman.html"><strong>Postman</strong><span>API platform for designing, testing and documenting APIs.</span></a>

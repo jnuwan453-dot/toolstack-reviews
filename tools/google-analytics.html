@@ -139,7 +139,11 @@
   ]
 }
 </script>
-</head>
+<style>
+.section-photo{margin:26px 0 6px;border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(16,8,48,.22)}
+.section-photo img{width:100%;height:auto;display:block;aspect-ratio:21/9;object-fit:cover}
+@media(max-width:640px){.section-photo img{aspect-ratio:16/10}}
+</style></head>
 <body>
 <header class="site-header">
   <div class="container header-inner">
@@ -187,16 +191,18 @@
 </nav>
 
 
-<h2 id="pros-and-cons">Pros and cons</h2>
+<figure class="section-photo"><img src="../images/google-analytics-section.webp" srcset="../images/google-analytics-section-480w.webp 480w, ../images/google-analytics-section-800w.webp 800w, ../images/google-analytics-section.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Marketer in a dark office studying a wall of glowing light curves and flowing visitor paths" width="1600" height="686" loading="lazy"></figure>
+<h2 id="pros-and-cons">What are Google Analytics's pros and cons?</h2>
 <div class="pc-grid">
 <div class="pc-col is-pros"><h3>Pros</h3><ul><li>The industry standard — almost every marketer knows it and every tool integrates</li><li>Event-based model covers websites and apps in one property</li><li>Free BigQuery export gives you raw data most free tools lock away</li><li>Connects directly to Google Ads and Search Console</li></ul></div>
 <div class="pc-col is-cons"><h3>Cons</h3><ul><li>The GA4 interface is a learning curve for Universal Analytics veterans</li><li>Default data retention for explorations is limited to 14 months</li><li>Sampling and thresholds can hide small numbers in some reports</li></ul></div>
 </div>
-<h2 id="pricing">Pricing</h2>
+<figure class="section-photo"><img src="../images/vs-automation.webp" srcset="../images/vs-automation-480w.webp 480w, ../images/vs-automation-800w.webp 800w, ../images/vs-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Colorful workspace scene illustrating pricing comparison" width="1600" height="686" loading="lazy"></figure>
+<h2 id="pricing">How much does Google Analytics cost in 2026?</h2>
 <table class="data"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody><tr><td>GA4</td><td>$0</td><td>free</td><td>Full event-based analytics for websites and apps: reports, explorations, audiences and BigQuery export</td></tr><tr><td>Analytics 360</td><td>Custom</td><td>custom</td><td>Enterprise tier with higher data limits, unsampled explorations, longer retention and support by quote</td></tr></tbody></table>
 <p class="updated">Source: <a href="https://marketingplatform.google.com/about/analytics/" target="_blank" rel="noopener nofollow">https://marketingplatform.google.com/about/analytics/</a> · Checked 30 Nov 2026.</p>
 <p>Pricing checked 30 November 2026 — plans change, confirm on the vendor's site before buying.</p>
-<h2 id="who-google-analytics-is-for-and-who-should-skip-it">Who Google Analytics is for — and who should skip it</h2>
+<h2 id="who-google-analytics-is-for-and-who-should-skip-it">Who is Google Analytics best for, and who should skip it?</h2>
 <div class="pc-grid">
 <div class="pc-col is-best"><h3>Best for</h3><ul><li>Every website that needs a baseline analytics setup</li><li>Marketers running Google Ads who need conversion data</li><li>Teams that will export raw data to BigQuery</li></ul></div>
 <div class="pc-col is-not"><h3>Not for</h3><ul><li>Anyone who wants simple, privacy-first stats at a glance</li><li>Businesses avoiding Google data collection entirely</li></ul></div>
@@ -207,6 +213,7 @@
 <p>GA4 answers where traffic came from and which pages and campaigns produced results, which is why it remains the baseline for most websites. <a href="../tools/mixpanel.html">Mixpanel</a> goes deeper on product behavior and user journeys inside an app, while <a href="../tools/hotjar.html">Hotjar</a> shows heatmaps and session recordings that explain what visitors actually did on a page. Many teams run GA4 for reporting and add one of those only when a specific question needs it, rather than paying for Analytics 360 before the free setup is even configured properly.</p>
 <div class="faq-section">
 <!-- seo-deepening-2026-12-19 -->
+<figure class="section-photo"><img src="../images/guide-writing.webp" srcset="../images/guide-writing-480w.webp 480w, ../images/guide-writing-800w.webp 800w, ../images/guide-writing.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Warm evening workspace scene illustrating a buying decision" width="1600" height="686" loading="lazy"></figure>
 <h2 id="is-google-analytics-free-and-when-is-paid-worth-it">Is Google Analytics free — and when is paid worth it?</h2>
 <p>For most small websites, the free version is the sensible starting point: it covers traffic sources, popular pages, and basic conversion reporting without a subscription. Paid analytics makes sense only when a team needs higher data limits, stronger support, or enterprise controls. Before upgrading, check whether the real problem is missing tracking setup rather than missing features.</p>
 <p>Compare it with <a href="mixpanel.html">Mixpanel</a> for product-event analysis, and see our <a href="../guides/best-email-marketing-tools.html">best email marketing tools</a> if traffic is coming from campaigns you need to measure.</p>
@@ -222,7 +229,7 @@
 <h3>Why do small numbers disappear from some GA4 reports?</h3>
 <p>Sampling and data thresholds can hide or round very small counts in certain reports, especially when Google signals data is involved.</p>
 </div>
-<h2>Alternatives to consider</h2>
+<h2>What are the best Google Analytics alternatives?</h2>
 <div class="alt-grid">
 <div class="alt-card"><h3><a href="../tools/mixpanel.html">Mixpanel</a></h3><p>Product analytics platform that tracks user actions and funnels to improve retention and conversion.</p></div><div class="alt-card"><h3><a href="../tools/hotjar.html">Hotjar</a></h3><p>Behavior analytics tool with heatmaps and session recordings that show how visitors use a site.</p></div><div class="alt-card"><h3><a href="../tools/semrush.html">Semrush</a></h3><p>All-in-one SEO and competitive research suite for keyword tracking, site audits, and competitor analysis.</p></div>
 </div>

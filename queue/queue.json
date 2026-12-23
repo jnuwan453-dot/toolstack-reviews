@@ -243,12 +243,13 @@
     "article_file": "hubspot-alternatives.html",
     "hub": "best-tools.html",
     "image": "hubspot-alternatives-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Shown in chat 2026-12-06 with the rebuilt hook photo (money tree + alternative badges); Nuwan approved.",
-    "category_hub": "categories/reviews-comparisons.html"
+    "category_hub": "categories/reviews-comparisons.html",
+    "published_on": "2026-12-24"
   },
   {
     "date": "2026-12-25",
@@ -716,12 +717,13 @@
     "article_file": "github-copilot-pricing.html",
     "hub": "best-tools.html",
     "image": "github-copilot-pricing-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
-    "category_hub": "categories/ai-coding-web-app-builders.html"
+    "category_hub": "categories/ai-coding-web-app-builders.html",
+    "published_on": "2026-12-24"
   },
   {
     "date": "2026-12-25",

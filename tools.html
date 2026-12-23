@@ -124,6 +124,12 @@
   <button type="button" class="chip" data-cat="Marketing &amp; SEO">Marketing &amp; SEO</button>
   <button type="button" class="chip" data-cat="AI Models">AI Models</button>
 </div>
+<div class="chips" id="dir-price-chips" role="group" aria-label="Filter by price">
+  <button type="button" class="chip active" data-price="All">All prices</button>
+  <button type="button" class="chip" data-price="Free plan">Free plan</button>
+  <button type="button" class="chip" data-price="Free trial">Free trial</button>
+  <button type="button" class="chip" data-price="Paid only">Paid only</button>
+</div>
 <p class="dir-count" id="dir-count"></p>
 <div class="tool-grid" id="tool-grid"></div>
 <div class="empty-note" id="dir-empty" hidden>No tools match that search yet. Try a shorter keyword, or browse a category above. You can also <a href="submit.html">submit a tool</a> for us to add.</div>
@@ -357,13 +363,15 @@ var countEl = document.getElementById('dir-count');
 var emptyEl = document.getElementById('dir-empty');
 var searchEl = document.getElementById('dir-search');
 var activeCat = 'All';
+var activePrice = 'All';
 function tagClass(tag){ return tag === 'Free plan' ? 'free' : (tag === 'Free trial' ? 'trial' : 'paid'); }
 function render(){
   var q = searchEl.value.trim().toLowerCase();
   var shown = TOOLS.filter(function(t){
     var inCat = (activeCat === 'All' || t.cat === activeCat);
+    var inPrice = (activePrice === 'All' || t.tag === activePrice || (activePrice === 'Free plan' && t.tag === 'Free editor'));
     var inQuery = !q || (t.name + ' ' + t.cat + ' ' + t.desc).toLowerCase().indexOf(q) !== -1;
-    return inCat && inQuery;
+    return inCat && inPrice && inQuery;
   });
   grid.innerHTML = shown.map(function(t){
     var badge = t.reviewed ? ' <span class="badge reviewed">Reviewed</span>' : '';
@@ -372,7 +380,7 @@ function render(){
       : '<div class="tool-logo-band"><img src="' + t.logo + '" alt="' + t.name + ' logo" width="128" height="128" loading="lazy"></div>';
     return '<article class="tool-card has-img">' + media + '<div class="tool-body"><div class="tool-top"><div><span class="tool-cat">' + t.cat + '</span><h3>' + t.name + badge + '</h3></div><span class="tag ' + tagClass(t.tag) + '">' + t.tag + '</span></div><p>' + t.desc + '</p><div class="tool-actions"><a class="details-link" href="' + t.page + '">Full details →</a><a class="visit-link" href="' + t.url + '" target="_blank" rel="noopener nofollow">Visit site →</a></div>' + '<div class="share-row"><button type="button" class="share-btn" data-share data-url="https://thetoolstackreviews.com/' + t.page + '" data-name="' + t.name + '" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="share-btn-label">Share</span></button><button type="button" class="share-btn" data-copy data-url="https://thetoolstackreviews.com/' + t.page + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="share-btn-label">Copy link</span></button></div>' + '</div></article>';
   }).join('');
-  countEl.textContent = 'Showing ' + shown.length + ' of ' + TOOLS.length + ' tools' + (activeCat !== 'All' ? ' in ' + activeCat : '') + (q ? ' matching "' + searchEl.value.trim() + '"' : '') + '.';
+  countEl.textContent = 'Showing ' + shown.length + ' of ' + TOOLS.length + ' tools' + (activeCat !== 'All' ? ' in ' + activeCat : '') + (activePrice !== 'All' ? ' · ' + activePrice : '') + (q ? ' matching \"' + searchEl.value.trim() + '\"' : '') + '.';
   emptyEl.hidden = shown.length !== 0;
 }
 document.getElementById('dir-chips').addEventListener('click', function(e){
@@ -383,11 +391,28 @@ document.getElementById('dir-chips').addEventListener('click', function(e){
   activeCat = btn.getAttribute('data-cat');
   render();
 });
+document.getElementById('dir-price-chips').addEventListener('click', function(e){
+  var btn = e.target.closest('.chip'); if(!btn) return;
+  var chips = this.querySelectorAll('.chip');
+  for (var i = 0; i < chips.length; i++) chips[i].classList.remove('active');
+  btn.classList.add('active');
+  activePrice = btn.getAttribute('data-price');
+  render();
+});
 searchEl.addEventListener('input', render);
 (function initFromQuery(){
   var params = new URLSearchParams(window.location.search);
   var q = params.get('q');
   var cat = params.get('cat');
+  var price = params.get('price');
+  if (price) {
+    var pchips = document.querySelectorAll('#dir-price-chips .chip');
+    for (var j = 0; j < pchips.length; j++) {
+      var pv = pchips[j].getAttribute('data-price');
+      pchips[j].classList.toggle('active', pv === price);
+      if (pv === price) activePrice = price;
+    }
+  }
   if (cat) {
     var chips = document.querySelectorAll('#dir-chips .chip');
     for (var i = 0; i < chips.length; i++) {

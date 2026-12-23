@@ -105,24 +105,6 @@
   }
 ]
 </script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is MiniMax M4?", "acceptedAnswer": {"@type": "Answer", "text": "M4 is MiniMax's flagship multimodal model, launched in December 2026: a 2.74T-parameter mixture-of-experts model with about 66B active parameters, a 1M-token context window and always-on reasoning."}}, {"@type": "Question", "name": "How much does MiniMax M4 cost?", "acceptedAnswer": {"@type": "Answer", "text": "On the MiniMax API it is $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached input tokens. A subscription route (M Plan) is also offered."}}, {"@type": "Question", "name": "Is MiniMax M4 open source?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. MiniMax says open weights will follow within weeks of launch, and the license has not been announced. Until then, access is through the API, M Plan or MiniMax Code."}}]}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "ChatGPT",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web",
-  "url": "https://chatgpt.com",
-  "offers": {
-    "@type": "Offer",
-    "price": 8,
-    "priceCurrency": "USD"
-  }
-}
-</script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
   window.OneSignalDeferred = window.OneSignalDeferred || [];
@@ -140,7 +122,11 @@
 @media print{header,nav,footer,form,button,aside,.site-header,.main-nav,.site-footer{display:none!important}body{background:#fff!important;color:#000!important}main,article{max-width:100%!important;width:100%!important;margin:0!important;padding:0!important;box-shadow:none!important}img{max-width:100%!important;height:auto!important}a{color:#000!important;text-decoration:underline}@page{margin:18mm}}
 </style>
 <meta name="twitter:image" content="https://thetoolstackreviews.com/images/minimax-m4-hero.webp">
-</head>
+<style>
+.section-photo{margin:26px 0 6px;border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(16,8,48,.22)}
+.section-photo img{width:100%;height:auto;display:block;aspect-ratio:21/9;object-fit:cover}
+@media(max-width:640px){.section-photo img{aspect-ratio:16/10}}
+</style></head>
 <body>
 <header class="site-header">
   <div class="container header-inner">
@@ -178,15 +164,17 @@
 </ul>
 </div>
 <nav aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px">
-<a href="#key-features" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Key features</a>
+<a href="#key-features" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">What it does</a>
+<a href="#pros-and-cons" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Pros &amp; cons</a>
 <a href="#pricing" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Pricing</a>
+<a href="#who-minimax-m4-is-for-and-who-should-skip-it" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Best for</a>
 <a href="#frequently-asked-questions" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">FAQ</a>
 <a href="#alternatives-to-consider" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Alternatives</a>
 <a href="https://www.minimax.io" target="_blank" rel="noopener" style="padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(90deg,#6d28d9,#0891b2)">Visit MiniMax M4 &rarr;</a>
 </nav>
 
 
-<h2 id="key-features">Key features</h2><ul class="feature-list">
+<h2 id="key-features">What does MiniMax M4 do?</h2><ul class="feature-list">
 <li>Mixture-of-experts design: 2.74 trillion total parameters, about 66B active per token</li>
 <li>1M-token context window for long documents and long agent runs</li>
 <li>Multimodal input — text, image, video and audio — with text output and tool calling</li>
@@ -194,6 +182,7 @@
 <li>Available through the MiniMax API (OpenAI/Anthropic-compatible), the M Plan subscription and MiniMax Code</li>
 <li>Open weights announced as coming within weeks of launch</li>
 </ul>
+<h2 id="pros-and-cons">What are MiniMax M4's pros and cons?</h2>
 <div class="pros-cons"><div class="pros"><h3>Pros</h3><ul>
 <li>Aggressive API pricing for a flagship-class model, including very cheap cached input</li>
 <li>1M-token context suits long-horizon agent and document workloads</li>
@@ -206,14 +195,16 @@
 <li>Reasoning defaults to max effort, which can raise cost and latency if you do not tune it</li>
 <li>A brand-new model (December 2026) with a short production track record</li>
 </ul></div></div>
-<h2 id="pricing">Pricing</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
+<figure class="section-photo"><img src="../images/vs-assistants.webp" srcset="../images/vs-assistants-480w.webp 480w, ../images/vs-assistants-800w.webp 800w, ../images/vs-assistants.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Two glowing orbs exchanging streams of light illustrating a pricing comparison" width="1600" height="686" loading="lazy"></figure>
+<h2 id="pricing">How much does MiniMax M4 cost in 2026?</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
 <tr><td>MiniMax API</td><td>$0.80 / $3.10 per million tokens</td><td>input / output, per million tokens</td><td>Cached input $0.05 per million tokens; OpenAI- and Anthropic-compatible endpoints; multimodal input (text, image, video, audio)</td></tr>
 <tr><td>M Plan subscription</td><td>Subscription — see the official site</td><td>per month</td><td>Consumer/developer subscription route to M4 with higher limits, through MiniMax's own plans</td></tr>
 <tr><td>MiniMax Code</td><td>Included routes vary</td><td>app</td><td>MiniMax's coding product powered by M4</td></tr>
 </tbody></table></div>
 <p class="source-line">Source: <a href="https://www.minimax.io" target="_blank" rel="noopener nofollow">https://www.minimax.io</a> · Checked 21 December 2026</p>
 <p>Token prices are MiniMax's published launch rates (checked 21 December 2026). Open weights were announced as 'coming within weeks' with the license not yet published — do not plan a self-hosted deployment until the weights and license actually land.</p>
-<div class="who-grid"><div class="who-box"><h3>Who it's for</h3><ul>
+<h2 id="who-minimax-m4-is-for-and-who-should-skip-it">Who is MiniMax M4 best for, and who should skip it?</h2>
+<div class="who-grid"><div class="who-box"><h3>Best for</h3><ul>
 <li>Developers building agents who need long context at a low per-token price</li>
 <li>Teams evaluating alternatives to US frontier models for cost reasons</li>
 <li>Workloads mixing text, image, video and audio inputs</li>
@@ -223,12 +214,15 @@
 <li>Regulated teams that require established vendor compliance paperwork</li>
 <li>Casual users — this is an API model, not a consumer app</li>
 </ul></div></div>
+<figure class="section-photo"><img src="../images/minimax-m4-section.webp" srcset="../images/minimax-m4-section-480w.webp 480w, ../images/minimax-m4-section-800w.webp 800w, ../images/minimax-m4-section.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Engineer silhouetted in a vast data center hall with cyan and violet light trails between server racks" width="1600" height="686" loading="lazy"></figure>
+<h2>Is MiniMax M4 worth it?</h2>
+<p>For developers building agents, MiniMax M4 is worth evaluating on price and context alone: $0.80 per million input tokens, $3.10 per million output tokens and $0.05 cached input (checked 21 December 2026), with a 1M-token context window and text, image, video and audio input. Treat the launch benchmark claims as MiniMax's own figures, tune the reasoning effort down from its max default if cost or latency matters, and do not plan a self-hosted deployment yet — the open weights and their license were promised within weeks, not released. Casual users should skip it; this is an API model, not a consumer app.</p>
 <h2 id="frequently-asked-questions">Frequently asked questions</h2><div class="faq-list">
 <div class="faq-item"><h3>What is MiniMax M4?</h3><p>M4 is MiniMax's flagship multimodal model, launched in December 2026: a 2.74T-parameter mixture-of-experts model with about 66B active parameters, a 1M-token context window and always-on reasoning.</p></div>
 <div class="faq-item"><h3>How much does MiniMax M4 cost?</h3><p>On the MiniMax API it is $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached input tokens. A subscription route (M Plan) is also offered.</p></div>
 <div class="faq-item"><h3>Is MiniMax M4 open source?</h3><p>Not yet. MiniMax says open weights will follow within weeks of launch, and the license has not been announced. Until then, access is through the API, M Plan or MiniMax Code.</p></div>
 </div>
-<h2 id="alternatives-to-consider">Alternatives to consider</h2><div class="alt-grid">
+<h2 id="alternatives-to-consider">What are the best MiniMax M4 alternatives?</h2><div class="alt-grid">
 <a class="alt-card" href="../tools/claude.html"><strong>Claude</strong><span>Anthropic's AI assistant known for long-context reasoning, writing and coding.</span></a>
 <a class="alt-card" href="../tools/chatgpt.html"><strong>ChatGPT</strong><span>OpenAI's AI assistant for chat, writing, coding, and everyday productivity tasks.</span></a>
 <a class="alt-card" href="../tools/perplexity.html"><strong>Perplexity</strong><span>AI answer engine that searches the web and cites sources in its answers.</span></a>

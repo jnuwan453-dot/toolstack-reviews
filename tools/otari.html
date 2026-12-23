@@ -105,24 +105,6 @@
   }
 ]
 </script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Otari open source?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The gateway is Apache-2.0 on GitHub (mozilla-ai/otari) and can be self-hosted free. otari.ai is the hosted version run by Mozilla AI on the same code."}}, {"@type": "Question", "name": "How much does Otari cost?", "acceptedAnswer": {"@type": "Answer", "text": "Self-hosting is free apart from your own infrastructure and provider bills. The hosted service charges per-token usage with a 4.5% fee on wallet top-ups (no fee when you use your own provider keys), and early-access subscriptions start at $10/month."}}, {"@type": "Question", "name": "Who is Otari best for?", "acceptedAnswer": {"@type": "Answer", "text": "Developers and teams that call several model providers and want one endpoint with virtual keys, budgets, routing and usage tracking — without giving up the option to self-host."}}]}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "ChatGPT",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web",
-  "url": "https://chatgpt.com",
-  "offers": {
-    "@type": "Offer",
-    "price": 8,
-    "priceCurrency": "USD"
-  }
-}
-</script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
   window.OneSignalDeferred = window.OneSignalDeferred || [];
@@ -138,6 +120,10 @@
 </script>
 <style>/* Print: clean article text only */
 @media print{header,nav,footer,form,button,aside,.site-header,.main-nav,.site-footer{display:none!important}body{background:#fff!important;color:#000!important}main,article{max-width:100%!important;width:100%!important;margin:0!important;padding:0!important;box-shadow:none!important}img{max-width:100%!important;height:auto!important}a{color:#000!important;text-decoration:underline}@page{margin:18mm}}
+.section-photo{margin:26px 0 6px;border-radius:20px;overflow:hidden;box-shadow:0 16px 40px rgba(16,8,48,.22)}
+.section-photo img{width:100%;height:auto;display:block;aspect-ratio:21/9;object-fit:cover}
+.section-photo figcaption{padding:10px 16px;font-size:.88rem;line-height:1.45;color:#475569;background:#f8fafc}
+@media(max-width:640px){.section-photo img{aspect-ratio:16/10}}
 </style>
 <meta name="twitter:image" content="https://thetoolstackreviews.com/images/otari-hero.webp">
 </head>
@@ -184,9 +170,11 @@
 <a href="#alternatives-to-consider" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Alternatives</a>
 <a href="https://otari.ai" target="_blank" rel="noopener" style="padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(90deg,#6d28d9,#0891b2)">Visit Otari &rarr;</a>
 </nav>
+<figure class="section-photo"><img src="../images/otari-section.webp" srcset="../images/otari-section-480w.webp 480w, ../images/otari-section-800w.webp 800w, ../images/otari-section.webp 1600w" sizes="(max-width: 700px) 92vw, 900px" alt="Developer connecting colorful network cables into a server rack in a dark office lit in blue and teal" width="1600" height="900" loading="lazy"><figcaption>Illustrative photo: many cables converging into one rack — a visual stand-in for Otari putting every model provider behind one endpoint you control. Not a screenshot of Otari.</figcaption></figure>
 
 
-<h2 id="key-features">Key features</h2><ul class="feature-list">
+
+<h2 id="key-features">What does Otari do?</h2><ul class="feature-list">
 <li>One endpoint speaking OpenAI, Anthropic and OpenAI Responses formats for 40+ providers</li>
 <li>Virtual API keys: hashed, named, optionally expiring keys so clients never see upstream credentials</li>
 <li>Per-user budgets checked before a request is sent, with usage and cost recorded after it settles</li>
@@ -194,6 +182,7 @@
 <li>Routing and fallback policies, guardrails, and a dashboard for providers, keys, members and activity</li>
 <li>Privacy-first design: only metadata is tracked; prompts and responses do not pass through Otari's servers on the hosted path, per Mozilla AI</li>
 </ul>
+<h2 id="pros-and-cons">What are Otari's pros and cons?</h2>
 <div class="pros-cons"><div class="pros"><h3>Pros</h3><ul>
 <li>Open source under Apache-2.0, so the gateway itself carries no license cost or lock-in</li>
 <li>Built by Mozilla AI, which sells no models — the routing layer has no house model to push</li>
@@ -206,7 +195,7 @@
 <li>You still pay each model provider's token prices on top</li>
 <li>A young platform (2026) with an active, changing codebase</li>
 </ul></div></div>
-<h2 id="pricing">Pricing</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
+<h2 id="pricing">How much does Otari cost in 2026?</h2><div class="table-wrap"><table class="pricing-table"><thead><tr><th>Tier</th><th>Price</th><th>Billing</th><th>Key limits &amp; features</th></tr></thead><tbody>
 <tr><td>Self-hosted Otari</td><td>$0</td><td>open source (Apache-2.0)</td><td>Run the gateway on your own infrastructure with Docker; you pay only your model providers and hosting</td></tr>
 <tr><td>Otari.ai hosted</td><td>Per-token + 4.5%</td><td>fee on wallet top-ups</td><td>Managed platform on the same code; no fee on requests that use your own provider keys; $2 credit at sign-up</td></tr>
 <tr><td>Otari Go</td><td>$10/month</td><td>per month</td><td>Hosted subscription with a $30 open-weight model allowance (closed models excluded), per the vendor's billing docs</td></tr>
@@ -214,6 +203,7 @@
 </tbody></table></div>
 <p class="source-line">Source: <a href="https://otari.ai" target="_blank" rel="noopener nofollow">https://otari.ai</a> · Checked 21 December 2026</p>
 <p>Hosted pricing is from Mozilla AI's published billing documentation (checked 21 December 2026); subscription details can change. Self-hosting removes the platform fee entirely — your costs are the providers' token prices plus your own infrastructure.</p>
+<h2 id="who-otari-is-for-and-who-should-skip-it">Who is Otari best for, and who should skip it?</h2>
 <div class="who-grid"><div class="who-box"><h3>Who it's for</h3><ul>
 <li>Developers and teams juggling keys and bills from several model providers</li>
 <li>Agent builders who need per-user budgets and usage logs</li>
@@ -224,13 +214,16 @@
 <li>People who only ever call one model from one provider</li>
 <li>Teams that want a fully managed service with no open-source component to think about</li>
 </ul></div></div>
+<h2 id="is-otari-worth-it">Is Otari worth it?</h2>
+<p>For developers and teams juggling keys and bills from several model providers, yes. Self-hosting the Apache-2.0 gateway is free apart from your own infrastructure and provider bills, and virtual API keys with per-user budgets solve the shared-API-key problem for teams and agents. Because Mozilla AI sells no models, the routing layer has no house model to push.</p>
+<p>The hosted path costs more than the headline suggests: usage adds a 4.5% fee on wallet top-ups, Otari Go is $10/month and Pro is $40/month, hosted subscription allowances exclude closed models, and you still pay each provider's token prices on top. Skip it if you only ever call one model from one provider, or if nobody on the team wants to run developer infrastructure.</p>
 <h2 id="frequently-asked-questions">Frequently asked questions</h2><div class="faq-list">
 <div class="faq-item"><h3>Is Otari open source?</h3><p>Yes. The gateway is Apache-2.0 on GitHub (mozilla-ai/otari) and can be self-hosted free. otari.ai is the hosted version run by Mozilla AI on the same code.</p></div>
 <div class="faq-item"><h3>How much does Otari cost?</h3><p>Self-hosting is free apart from your own infrastructure and provider bills. The hosted service charges per-token usage with a 4.5% fee on wallet top-ups (no fee when you use your own provider keys), and early-access subscriptions start at $10/month.</p></div>
 <div class="faq-item"><h3>Who is Otari best for?</h3><p>Developers and teams that call several model providers and want one endpoint with virtual keys, budgets, routing and usage tracking — without giving up the option to self-host.</p></div>
 </div>
 <section aria-label="Related guides" style="margin:34px 0;padding:26px 22px;border-radius:20px;background:linear-gradient(135deg,#111827,#ca8a04)"><h2 style="margin:0 0 18px;color:#fff;font-size:1.45rem;line-height:1.2">Workflows that run themselves</h2><div style="display:flex;flex-wrap:wrap;gap:16px"><a href="../guides/zapier-alternatives.html" style="flex:1 1 240px;max-width:340px;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28);display:block"><img src="../images/zapier-alternatives-hook.webp" alt="5 Best Zapier Alternatives 2026 guide cover" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block"><span style="display:block;padding:16px 18px 18px"><span style="display:block;font-size:1.12rem;font-weight:800;color:#101828;line-height:1.25">Beyond Zapier &rarr;</span><span style="display:block;font-size:.95rem;font-weight:600;color:#344054;margin-top:4px">5 Best Zapier Alternatives 2026</span><span style="display:block;font-size:.9rem;color:#667085;margin-top:2px">Prices compared honestly</span></span></a><a href="../guides/automation-shakeup-zapier-make-n8n-december-2026.html" style="flex:1 1 240px;max-width:340px;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28);display:block"><img src="../images/automation-shakeup-zapier-make-n8n-hook.webp" alt="Zapier, Make and n8n Changed guide cover" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block"><span style="display:block;padding:16px 18px 18px"><span style="display:block;font-size:1.12rem;font-weight:800;color:#101828;line-height:1.25">Automation just changed &rarr;</span><span style="display:block;font-size:.95rem;font-weight:600;color:#344054;margin-top:4px">Zapier, Make and n8n Changed</span><span style="display:block;font-size:.9rem;color:#667085;margin-top:2px">What it costs now</span></span></a></div></section>
-<h2 id="alternatives-to-consider">Alternatives to consider</h2><div class="alt-grid">
+<h2 id="alternatives-to-consider">What are the best Otari alternatives?</h2><div class="alt-grid">
 <a class="alt-card" href="../tools/postman.html"><strong>Postman</strong><span>API platform for designing, testing and documenting APIs.</span></a>
 <a class="alt-card" href="../tools/zapier.html"><strong>Zapier</strong><span>No-code automation platform connecting thousands of business apps.</span></a>
 <a class="alt-card" href="../tools/make.html"><strong>Make</strong><span>Visual automation platform for building multi-step workflows and AI scenarios.</span></a>

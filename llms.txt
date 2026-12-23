@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 171 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 176 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -53,3 +53,8 @@
 - [Sitemap](https://thetoolstackreviews.com/sitemap.xml)
 - [RSS feed](https://thetoolstackreviews.com/feed.xml)
 - [LocalSend](https://thetoolstackreviews.com/tools/localsend.html): Free, open-source AirDrop alternative for every device on the same Wi-Fi.
+- [AppFlowy](https://thetoolstackreviews.com/tools/appflowy.html): Open-source Notion alternative for notes, docs and projects — local, offline or self-hosted, with a small free cloud.
+- [MoneyPrinterTurbo](https://thetoolstackreviews.com/tools/moneyprinterturbo.html): Free open-source short-video automation — with honest warnings on API costs, reused-content and music copyright risks.
+- [OpenSEO](https://thetoolstackreviews.com/tools/openseo.html): Open-source SEO tool: free software, pay-as-you-go data — keyword, rank, backlink and audit data without the suite bill.
+- [Recordly](https://thetoolstackreviews.com/tools/recordly.html): Free-for-personal-use screen recorder with auto-zooms — commercial use of the official app needs Plus.
+- [Upscayl](https://thetoolstackreviews.com/tools/upscayl.html): Free open-source AI image upscaler that runs locally — needs a Vulkan-compatible GPU.

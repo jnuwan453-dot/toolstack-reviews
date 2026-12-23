@@ -170,11 +170,11 @@
 <p>Every AI image tool can make a picture. The frustrating part has always been the second step: you like the image, except for one object, one color, or one line of text — and asking for a small fix usually means the model redraws everything and breaks three things you wanted to keep. Nano Banana 3, Google's image model launched on December 8, 2026, is aimed squarely at that problem. Google calls it its "best and most precise image model yet" — a vendor claim we will treat as a claim, not a verdict — and the feature list is built around editing one piece of an image at a time.</p>
 <p>That makes this a different kind of release from a typical generator upgrade. Layers, transparent backgrounds, exact color codes and editable text are designer-grade controls, and Google is putting them in the Gemini app and Google Search, not just in a paid developer tool. This review covers what Nano Banana 3 actually does, where you can use it, what it costs, and where the honest caveats are.</p>
 
-<h2 id="what-nano-banana-3-is">What Nano Banana 3 is</h2>
+<h2 id="what-nano-banana-3-is">What is Nano Banana 3?</h2>
 <p>Nano Banana 3 is Google DeepMind's newest image generation and editing model, introduced on December 8, 2026 and rolling out globally from the same day. For most people it lives inside products they already use: the Gemini app, Google Search and <a href="../tools/gemini-notebook.html">Gemini Notebook</a> are open to everyone, Google says, while Google AI Pro, Ultra and AI Pro for Education subscribers also get it in the Google Pics app and inside Google Docs, Slides and Drive. Creators get it in <a href="../tools/google-flow.html">Google Flow</a>, developers through the Gemini API and Google AI Studio on the paid tier, and Google says integrations are rolling out in Adobe, Figma Weave, Comfy and Unreal Engine. Availability and specific features vary by product, so the exact controls you see depend on where you open it.</p>
 <p>The core idea is that the model understands an image as separate pieces — objects, subjects and details — rather than one flat picture. That single change is what makes the headline features possible: if the model knows where one object ends and the background begins, it can edit that object, lift it onto its own layer, or remove the background behind it without regenerating the whole scene.</p>
 
-<h2 id="key-features">Key features</h2>
+<h2 id="key-features">What are the key features?</h2>
 <h3>Object-level edits: tap, doodle or prompt</h3>
 <p>The flagship control is isolation. Google says Nano Banana 3 can identify the pixel boundaries of an object from a simple tap, a doodle over it, or a written description, then edit only that object while the rest of the scene stays untouched. In the Gemini app this arrives with a redesigned image experience: a template and style gallery to start from, the ability to create up to four images at once — up to 10 for Google AI Pro and Ultra subscribers — and custom styles you build from reference images or saved colors and fonts, then apply with an @mention such as @mybrand. For a small business making social posts, flyers or product shots, "change the headline, keep the layout" is exactly the edit that used to force a full restart.</p>
 <h3>Layers and transparent backgrounds</h3>
@@ -184,7 +184,7 @@
 <h3>Resolution and provenance</h3>
 <p>Output is native 1K or 2K, with options to upscale to 4K and 8K — useful if a social graphic later needs to become a print asset. And every image generated or edited with Nano Banana 3 carries an imperceptible SynthID watermark plus C2PA Content Credentials, so its origin and edit history can be checked in the Gemini app, Google Search or Gemini in Chrome. For businesses publishing AI-assisted visuals, that built-in provenance is a feature, not fine print.</p>
 
-<h2 id="pricing">Pricing</h2>
+<h2 id="pricing">How much does it cost?</h2>
 <table class="data"><thead><tr><th>Where</th><th>Price</th><th>What you get</th></tr></thead><tbody>
 <tr><td>Gemini app / Google Search / Gemini Notebook</td><td>Included; limits vary by subscription</td><td>Access for all Gemini users 18 and older; up to 4 images at once, or up to 10 for Google AI Pro and Ultra subscribers</td></tr>
 <tr><td>Google Pics, Docs, Slides, Drive</td><td>Google AI Pro / Ultra / AI Pro for Education</td><td>Nano Banana 3 inside Google's productivity apps</td></tr>
@@ -195,7 +195,7 @@
 <p>The pricing story is unusually friendly. In the Gemini app there is nothing extra to buy to try it, though Google has not published a free-tier quota — limits vary by subscription, so check what your account shows. For developers, the per-image prices at 1K, 2K and 4K are identical to the previous Nano Banana 2.1 on Google's own pricing page, so upgrading the model does not raise the bill; the new cost is the 8K tier at $0.3402 an image, roughly ten times a 1K image, which is worth reserving for work that truly needs it. Note that input and thinking tokens are billed on top of the per-image figure, so real API costs run slightly above the headline numbers.</p>
 
 <img class="card-img" src="../images/sub-1-image.webp" srcset="../images/sub-1-image-480w.webp 480w, ../images/sub-1-image-800w.webp 800w, ../images/sub-1-image.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="AI image generation and editing tools" width="1600" height="900" loading="lazy" style="border-radius:14px;margin:22px 0">
-<h2 id="pros-and-cons">Pros and cons</h2>
+<h2 id="pros-and-cons">What are the pros and cons?</h2>
 <div class="pc-grid">
 <div class="pc-col is-pros"><h3>Pros</h3><ul>
 <li>Object-level editing, layer splitting and transparent backgrounds — designer controls inside a mainstream consumer app</li>
@@ -211,18 +211,18 @@
 </ul></div>
 </div>
 
-<h2>Who Nano Banana 3 is best for — and who should skip it</h2>
+<h2>Who is Nano Banana 3 best for, and who should skip it?</h2>
 <p><strong>Best for:</strong> small businesses and freelancers who produce their own visuals — product shots with clean cutouts, social posts that need one element changed, flyers where the headline swaps but the layout stays. Designers get the most from layers, transparency and SVG text, especially in Flow or through the API, and developers building image features get a stronger model at the same per-image price as its predecessor. If you already pay for Google AI Pro or Ultra, the higher image limits and Docs/Slides access make it an easy add to your workflow.</p>
 <p><strong>Not for:</strong> anyone who needs a settled quality verdict in December 2026 — wait for independent testing before moving a production workflow onto it. It is also not the tool if you need images with no provenance markers, since the SynthID watermark and Content Credentials are always applied, or if your work depends on a specific third-party integration that Google lists as still rolling out. And if you only generate the occasional image from scratch, the editing controls may be more than you need; our <a href="ai-image-generators.html">AI image generators guide</a> covers simpler options.</p>
 
-<h2>Alternatives to consider</h2>
+<h2>What alternatives should you consider?</h2>
 <div class="alt-grid">
 <div class="alt-card"><h3><a href="ai-image-generators.html">AI Image Generators Guide</a></h3><p>Our full comparison of the leading image tools, including where Nano Banana 3 fits against dedicated generators and editors.</p></div>
 <div class="alt-card"><h3><a href="../tools/midjourney.html">Midjourney</a></h3><p>A dedicated image generator many creators still prefer for a distinctive artistic look; see our profile for plans and features.</p></div>
 <div class="alt-card"><h3><a href="../tools/canva.html">Canva</a></h3><p>If your workflow is templates, brand kits and finished social graphics rather than model-level editing, Canva remains the practical all-in-one option.</p></div>
 </div>
 
-<h2>The bottom line</h2>
+<h2>What is the bottom line?</h2>
 <p>Nano Banana 3's real news is not prettier pictures — it is control. Isolating one object, splitting an image into layers, exporting transparent assets and editing text inside an SVG are the controls that turn an image generator into an editing workflow, and Google has put them in the Gemini app and Search as well as the API, at unchanged per-image prices for developers. The caveats are equally clear: the quality claims are Google's own for now, limits and features vary by product and plan, and the API has no free tier. If you make visuals for a business, it is worth trying on your next real project — change one thing, and see whether everything else truly stays put.</p>
 
 <div class="faq-section">
@@ -251,9 +251,9 @@
   <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
   <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free and unlock the prompts, tools and guides that help you choose the right AI tools — and get more freelance work done.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
-    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
-    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
-    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
   </div>
   <!-- Google sign-in (alongside the email form below) -->
   <div class="g-signin" style="margin:18px 0 0">

@@ -202,7 +202,7 @@ table.data th{background:var(--surface);font-weight:700}
 .page-hero.band a{color:var(--cyan-bright)}
 .page-hero-flex{display:flex;gap:28px;align-items:center}
 .page-hero-text{flex:1;min-width:0}
-.page-hero-img{width:300px;height:auto;max-width:38%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.25);box-shadow:0 16px 36px rgba(0,0,0,.4);flex-shrink:0}
+.page-hero-img{width:300px;height:auto;max-width:38%;aspect-ratio:16/9;object-fit:contain;background:#0b1533;border-radius:14px;border:1px solid rgba(255,255,255,.25);box-shadow:0 16px 36px rgba(0,0,0,.4);flex-shrink:0}
 
 /* Prose pages */
 .prose{max-width:780px;padding:36px 0 56px}

@@ -134,8 +134,8 @@
 <a href="#who-should-pick-which" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Who should pick which</a>
 </nav>
 <div class="disclosure-box"><p><strong>About this comparison:</strong> This head-to-head is based on each vendor&rsquo;s published documentation, feature lists and pricing pages, checked in December 2026 — it is a research comparison, not a hands-on benchmark. Links to vendor sites on this page are plain links, not affiliate links — see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>.</p></div>
-<h2>Quick picks at a glance</h2>
-<p class="section-intro">Prices below are taken from each vendor&rsquo;s official pricing page, checked 21 December 2026. Make bills in US dollars; n8n Cloud prices are published in euros.</p>
+<h2>What are the quick picks?</h2>
+<p class="section-intro">Prices below are taken from each vendor&rsquo;s official pricing page, checked 21 December 2026. Make bills in US dollars; n8n Cloud prices are published in euros, shown here in euros as published — not converted, so no stale exchange rate can mislead you.</p>
 <table class="quick-picks"><thead><tr><th>Tool</th><th>Best for</th><th>Starting price</th><th>Free plan</th><th>Visit site</th></tr></thead><tbody>
 <tr><td><a href="../tools/make.html">Make</a></td><td>Non-technical teams who want automation without code or servers</td><td>$12/month billed annually in the US (Core, 10,000 credits; $9 on the default list)</td><td>Yes — 1,000 credits/month</td><td><a href="https://www.make.com" target="_blank" rel="noopener">Visit Make &rarr;</a></td></tr>
 <tr><td><a href="../tools/n8n.html">n8n</a></td><td>Technical users who want self-hosting, code and per-run pricing</td><td>&euro;20/month billed annually (Cloud Starter, 2,500 executions)</td><td>Self-hosted Community Edition is free; Cloud has a trial</td><td><a href="https://n8n.io" target="_blank" rel="noopener">Visit n8n &rarr;</a></td></tr>
@@ -150,12 +150,12 @@
 
 
 
-<h2 id="the-quick-verdict">The quick verdict</h2>
+<h2 id="the-quick-verdict">What is the quick verdict?</h2>
 <p>Build the same workflow on both platforms and you will get two very different bills. That is not a pricing detail — it is the whole decision. Here is how Make and n8n actually compare.</p>
 <p>Make and n8n both connect your apps and move data between them on a visual canvas, but they are aimed at different people. <strong>Make</strong> is the friendlier product: a polished scenario builder, thousands of ready-made app modules, and nothing to install or maintain. <strong>n8n</strong> is the more powerful and more technical one: it can be self-hosted for free, it lets you drop into code when the visual tools run out, and it charges per workflow run rather than per step. If you do not want to think about servers, expressions or JSON, choose Make. If you are comfortable with a little technical work — or your automation volume is large enough that per-step pricing hurts — choose n8n.</p>
 
 <img class="card-img" src="../images/trend-make.webp" srcset="../images/trend-make-480w.webp 480w, ../images/trend-make-800w.webp 800w, ../images/trend-make.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Automation scenarios connecting everyday apps" width="1600" height="900" loading="lazy" style="border-radius:14px;margin:22px 0">
-<h2 id="feature-by-feature">Feature by feature</h2>
+<h2 id="feature-by-feature">How do they compare feature by feature?</h2>
 <table>
 <thead><tr><th>Feature</th><th>Make</th><th>n8n</th></tr></thead>
 <tbody>
@@ -173,7 +173,7 @@
 <p>The deepest difference is the billing unit, because it quietly decides which platform is cheaper for <em>your</em> workflows. On Make, every module action in a run consumes credits, so a long scenario that loops over a spreadsheet can burn through an allowance quickly. On n8n, that same run counts once. The flip side: a tiny two-step workflow that fires every few minutes costs almost nothing on Make&rsquo;s free tier, while on n8n Cloud each of those runs eats into a smaller execution allowance.</p>
 <p>Integration breadth cuts the other way. Make&rsquo;s catalog of prebuilt apps is much larger, and each module walks you through setup with labeled fields. n8n covers the popular tools, but sooner or later you will meet a service with no dedicated node, and the answer is an HTTP request node and the service&rsquo;s API documentation. For a developer that is a Tuesday; for a marketer it is a wall.</p>
 
-<h2 id="pricing-compared">Pricing compared</h2>
+<h2 id="pricing-compared">How do the prices compare?</h2>
 <table>
 <thead><tr><th>Plan</th><th>Make</th><th>n8n</th></tr></thead>
 <tbody>
@@ -185,12 +185,12 @@
 </table>
 <p>Two cautions when comparing these numbers. First, the units are not interchangeable: 10,000 Make credits and 10,000 n8n executions describe very different amounts of work. Second, Make&rsquo;s paid plans all start at the same 10,000 credits and scale by a credit slider, so a heavy Make account pays more for volume, not just features. n8n self-hosters skip that entirely — their ceiling is the server they rent. Prices checked 21 December 2026 on make.com and n8n.io; confirm before you buy, as both vendors adjust pricing.</p>
 
-<h2 id="who-should-pick-which">Who should pick which</h2>
+<h2 id="who-should-pick-which">Who should pick which one?</h2>
 <p><strong>Pick Make if</strong> you are a marketer, operations lead, freelancer or small-business owner who wants automations running today. The builder is genuinely approachable, the app catalog covers the long tail of business software, and there is nothing to host, patch or back up. It is also the safer choice when the person maintaining the automations is not technical — a scenario can be understood and fixed by whoever inherits it.</p>
 <p><strong>Pick n8n if</strong> you are a developer, a technical founder, or a team whose workflows are long, data-heavy or sensitive. Self-hosting removes per-step costs and keeps customer data on your own machines, the code nodes remove the ceiling no-code tools eventually hit, and per-execution pricing makes heavy workflows predictable. The price of admission is real: you (or someone on your team) must be willing to run a server and read the occasional API document.</p>
 <p>Many teams end up splitting the difference — Make for the marketing stack, n8n for internal data pipelines — and there is no rule against it. But because workflows cannot be converted between the two, decide per workflow, and document what lives where.</p>
 
-<h2>The bottom line</h2>
+<h2>What is the bottom line?</h2>
 <p>Make is the better default for most small teams: easier to learn, broader app coverage, nothing to maintain, and a free plan that covers a light posting or notification schedule. n8n is the better tool when automation is infrastructure — high volume, custom logic, or data that must stay in-house. For plan details, pros and cons, see our <a href="../tools/make.html">Make profile</a> and <a href="../tools/n8n.html">n8n profile</a>, and for the other big name in this space, our <a href="../comparisons/zapier-vs-make.html">Zapier vs Make comparison</a>.</p>
 
 <div class="faq-section">
@@ -221,9 +221,9 @@
   <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
   <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free and unlock the prompts, tools and guides that help you choose the right AI tools — and get more freelance work done.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
-    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
-    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
-    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
   </div>
   <!-- Google sign-in (alongside the email form below) -->
   <div class="g-signin" style="margin:18px 0 0">

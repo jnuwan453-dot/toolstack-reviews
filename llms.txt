@@ -93,3 +93,8 @@
 
 - [Learn AI Tools Free](https://thetoolstackreviews.com/learn.html): Beginner learning paths for AI tools plus official free courses.
 - [AI Basics for Beginners](https://thetoolstackreviews.com/ai-basics.html): Free step-by-step AI basics path.
+- [Prompting Well](https://thetoolstackreviews.com/prompting-well.html): Free prompting learning path — goal, context, format, examples and checking answers.
+- [AI for Freelancers](https://thetoolstackreviews.com/ai-for-freelancers.html): Free freelancer learning path — proposals, client emails, invoices and cost tracking.
+- [AI Video & Audio Creator](https://thetoolstackreviews.com/ai-video-audio-creator.html): Free creator learning path — planning, scripting, voice, editing and publishing.
+- [AI Coding Starter](https://thetoolstackreviews.com/ai-coding-starter.html): Free beginner coding learning path — choosing tools, reading code and testing.
+- [Free Tools Starter](https://thetoolstackreviews.com/free-tools-starter.html): Free tools learning path — writing, design, notes and search with useful free plans.

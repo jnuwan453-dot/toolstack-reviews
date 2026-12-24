@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 194 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 199 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -23,6 +23,7 @@
 - [Business & Workflow Automation](https://thetoolstackreviews.com/categories/business-workflow-automation.html)
 - [Marketing, SEO & Growth Tools](https://thetoolstackreviews.com/categories/marketing-seo-growth.html)
 - [Productivity & Workspace SaaS](https://thetoolstackreviews.com/categories/productivity-workspace.html)
+- [Free Everyday Tools](https://thetoolstackreviews.com/categories/free-everyday-tools.html)
 - [Startup AI Tools](https://thetoolstackreviews.com/categories/startup-ai-tools.html)
 - [In-Depth Reviews & Comparisons](https://thetoolstackreviews.com/categories/reviews-comparisons.html)
 
@@ -76,3 +77,8 @@
 - [Cinetic](https://thetoolstackreviews.com/tools/cinetic.html): Free MIT launch-film skill for coding agents; agent costs separate, checked 24 December 2026.
 - [LayerPx](https://thetoolstackreviews.com/tools/layerpx.html): Notes-to-plan workspace; solo free, Office $29/month flat, checked 24 December 2026.
 - [Snap by Brila](https://thetoolstackreviews.com/tools/snap-by-brila.html): Free video-to-website builder on a subdomain; 2 free sites, checked 24 December 2026.
+- [PairDrop](https://thetoolstackreviews.com/tools/pairdrop.html): Free open-source browser file sharing, no app or signup; non-AI everyday tool, checked 24 December 2026.
+- [ShareX](https://thetoolstackreviews.com/tools/sharex.html): Free open-source Windows screenshot, recording and annotation tool; non-AI core, checked 24 December 2026.
+- [Stirling-PDF](https://thetoolstackreviews.com/tools/stirling-pdf.html): 100+ PDF tools run locally or self-hosted; free manual tools, Team $1/user/month, checked 24 December 2026.
+- [Bitwarden](https://thetoolstackreviews.com/tools/bitwarden.html): Free password manager, unlimited passwords and devices; Premium $19.80/year, checked 24 December 2026.
+- [KDE Connect](https://thetoolstackreviews.com/tools/kde-connect.html): Free phone-to-PC link over home Wi-Fi, no account; non-AI everyday tool, checked 24 December 2026.

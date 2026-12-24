@@ -1,0 +1,278 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://cdn.onesignal.com"><link rel="preconnect" href="https://groot.mailerlite.com"><link rel="preconnect" href="https://accounts.google.com">
+<link rel="preload" as="image" href="../images/pairdrop/hero.webp" fetchpriority="high">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PairDrop: Free Browser File Sharing, No App or Signup</title>
+<meta name="description" content="PairDrop is a free, open-source, non-AI tool for AirDrop-style file sharing in your browser, with no app and no signup. Checked 24 December 2026.">
+<meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://thetoolstackreviews.com/tools/pairdrop.html"><link rel="stylesheet" href="../styles.css"><link rel="icon" href="../favicon.svg">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ToolStack Reviews"><meta property="og:title" content="PairDrop: Free AirDrop-Style File Sharing in Your Browser"><meta property="og:description" content="Everyday free tool, not AI. No app, no signup, GPL-3.0 open source. Checked 24 December 2026."><meta property="og:url" content="https://thetoolstackreviews.com/tools/pairdrop.html"><meta property="og:image" content="https://thetoolstackreviews.com/images/pairdrop/hero.webp">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="PairDrop: Free Browser File Sharing, No App or Signup"><meta name="twitter:description" content="AirDrop-style sharing for any device, right in the browser. Checked 24 December 2026."><meta name="twitter:image" content="https://thetoolstackreviews.com/images/pairdrop/hero.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thetoolstackreviews.com/"},{"@type":"ListItem","position":2,"name":"Tools Directory","item":"https://thetoolstackreviews.com/tools.html"},{"@type":"ListItem","position":3,"name":"PairDrop","item":"https://thetoolstackreviews.com/tools/pairdrop.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is PairDrop free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. PairDrop is truly free to use, checked 24 December 2026, with no paid plan and no signup. The project is supported by voluntary donations, and the GPL-3.0 source code is free to inspect, use, and self-host under that license."}}, {"@type": "Question", "name": "Is PairDrop an AI tool?", "acceptedAnswer": {"@type": "Answer", "text": "No. PairDrop is an everyday free file-sharing tool, not an AI product. It does not use artificial intelligence to summarize, generate, or analyze anything; it simply moves files and text between devices through your browser."}}, {"@type": "Question", "name": "Do I need to install an app or create an account to use PairDrop?", "acceptedAnswer": {"@type": "Answer", "text": "No. Open PairDrop in a modern web browser on each device and the devices can find each other on the same network. There is no app to install and no account or signup, which is what makes it handy on a borrowed or work computer."}}, {"@type": "Question", "name": "Can PairDrop send files over the internet, not just on the same Wi-Fi?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Beyond same-network sharing, PairDrop lets you pair devices or use a temporary public room so transfers can work over the internet between different networks. Keep any room code private, because anyone who has it may be able to join that room."}}, {"@type": "Question", "name": "Is PairDrop private and safe to use?", "acceptedAnswer": {"@type": "Answer", "text": "PairDrop is designed for direct browser-to-browser transfer, and its open-source code can be inspected, but you still trust the hosted site and its signaling and relay servers to help devices connect. For sensitive files, consider self-hosting, verify the person you are sending to, and keep room codes private."}}, {"@type": "Question", "name": "How is PairDrop different from LocalSend?", "acceptedAnswer": {"@type": "Answer", "text": "LocalSend is an installed app for fast transfers on your local network, while PairDrop runs entirely in the browser with nothing to install and adds paired-device and public-room transfers over the internet. Choose PairDrop for zero-setup sharing anywhere; choose LocalSend when you prefer a dedicated local-network app."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PairDrop","applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","url":"https://pairdrop.net/","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<style>
+.section-photo{margin:30px 0 6px;border-radius:24px;overflow:hidden;box-shadow:0 20px 55px rgba(4,40,38,.28)}
+.section-photo img{width:100%;height:auto;display:block}
+.photo-caption{font-size:.88rem;color:#667085;margin:8px 2px 20px}
+.hero-v2{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(3,32,32,.45);margin-top:18px;background:#04201f}
+.hero-v2 img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,5vw,64px);max-width:66%;background:linear-gradient(90deg,rgba(3,26,26,.90),rgba(3,26,26,.50) 58%,transparent)}
+.hero-pill{display:inline-block;width:fit-content;background:linear-gradient(90deg,#f5c451,#ffd97a);color:#3a2a00;font-weight:800;letter-spacing:.08em;font-size:.78rem;padding:8px 14px;border-radius:999px;text-transform:uppercase;line-height:1.4;max-width:100%}
+.hero-overlay h1{color:#fff;font-size:clamp(2rem,5.2vw,4.2rem);line-height:1.02;margin:18px 0 14px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero-overlay p{color:#e6f5f1;font-size:clamp(1rem,1.7vw,1.3rem);line-height:1.5;margin:0;max-width:34rem}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-stats span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);color:#fff;padding:9px 14px;border-radius:999px;font-weight:700;font-size:.92rem;line-height:1.35}
+.premium-card{background:linear-gradient(145deg,#04201f,#0b4f4a);color:#eaf7f3;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 22px 55px rgba(4,60,55,.32)}
+.premium-card h2{color:#fff;margin-top:0}.premium-card p{color:#eaf7f3}.premium-card a{color:#f5c451}
+.verdict{background:linear-gradient(145deg,#ecfdf5,#fff);border:1px solid #6ee7b7;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(6,95,70,.14)}
+.warning-card{background:linear-gradient(145deg,#fff7ed,#fff);border:1px solid #fdba74;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(154,52,18,.14)}
+.warning-card h2{margin-top:0}
+.nonai-banner{background:linear-gradient(90deg,#fff7d6,#fff);border:1px solid #f5c451;border-radius:16px;padding:16px 20px;margin:18px 0;font-weight:600}
+@media(max-width:700px){.hero-overlay{max-width:100%;justify-content:flex-end;padding:22px;background:linear-gradient(0deg,rgba(3,26,26,.93),rgba(3,26,26,.25) 62%,transparent)}.hero-v2 img{aspect-ratio:4/5;object-position:70% center}.hero-overlay h1{font-size:2rem}.hero-overlay p{font-size:1rem}.hero-stats{gap:8px;margin-top:16px}.hero-stats span{font-size:.84rem;padding:7px 11px}.hero-pill{font-size:.7rem}}
+</style></head>
+<body><header class="site-header"><div class="container header-inner"><a class="logo" href="../index.html">ToolStack Reviews</a><nav class="main-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../categories.html">Categories</a><a href="../tools.html">Tools Directory</a><a href="../best-tools.html">Best Tools</a><a href="../comparisons.html">Comparisons</a><a href="../deals.html">Deals</a><a href="../tool-finder.html">Tool Finder</a><a href="../about.html">About</a></nav></div></header>
+<main><article>
+<div class="container"><div class="hero-v2"><img src="../images/pairdrop/hero.webp" srcset="../images/pairdrop/hero-480w.webp 480w, ../images/pairdrop/hero-800w.webp 800w, ../images/pairdrop/hero.webp 2048w" sizes="(max-width: 700px) 92vw, 1100px" alt="Smartphone and laptop on a dark desk at dusk with a glowing arc of light flowing between them" width="2048" height="1152" fetchpriority="high"><div class="hero-overlay"><span class="hero-pill">Everyday free tool · Not AI · No app, no signup</span><h1>AirDrop for every device. Right in your browser.</h1><p>PairDrop moves files between phones, tablets, and computers with nothing to install and no account to create — open it, pick a device, send.</p><div class="hero-stats"><span>Truly free</span><span>GPL-3.0 open source</span><span>About 12,089 GitHub stars</span></div></div></div><p class="photo-caption">Illustrative photo, not a screenshot of PairDrop.</p></div>
+<div class="container"><p style="margin:14px 0 0"><a href="../categories/free-everyday-tools.html">← Free Everyday Tools</a> · <a href="../categories/productivity-workspace.html">Productivity &amp; Workspace</a></p></div>
+<section style="padding-top:18px"><div class="container"><div class="prose" style="padding-top:0">
+<div class="nonai-banner">Honest label: PairDrop is an <strong>everyday free tool, not an AI tool</strong>. We list it because it solves a daily problem brilliantly — moving a file from one device to another — not because it uses artificial intelligence. It does not.</div>
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">AirDrop is wonderful until one device is not an Apple device. Then the simple job of moving a photo, a PDF, or a video from your phone to a laptop turns into emailing yourself, hunting for a cable, or uploading to a cloud drive you did not want to use. PairDrop removes that friction: it is an AirDrop-style file-sharing tool that runs entirely in a modern web browser, so an Android phone, an iPhone, a Windows laptop, a Mac, and a Linux machine can all share with each other — no app to install and no signup to complete.</p>
+<p class="last-updated" style="margin:0 0 18px">By Nuwan Janaka · Founder &amp; Editor · Updated 24 December 2026 · Pricing checked 24 December 2026 · Research-based profile from the official PairDrop site and GitHub repository · <a href="https://thetoolstackreviews.com/affiliate-disclosure.html">Affiliate disclosure</a></p>
+<div class="key-takeaways" style="margin:0 0 18px"><h2>Key Takeaways</h2><ul>
+<li>PairDrop is a <strong>free, open-source, non-AI everyday tool</strong> for AirDrop-style file sharing in your browser — no app and no signup.</li>
+<li>Devices on the <strong>same network</strong> can find each other automatically; <strong>paired devices and temporary public rooms</strong> extend sharing over the internet.</li>
+<li>It is <strong>truly free</strong>, supported by donations, and <strong>GPL-3.0 licensed</strong> on GitHub (schlagmichdoch/PairDrop, about 12,089 stars when checked; v1.11.5 released 21 December 2026).</li>
+<li><strong>Keep the browser open</strong> during a transfer, expect huge videos to take longer, and keep public-room codes private.</li>
+<li>Compared with <a href="https://thetoolstackreviews.com/tools/localsend.html">LocalSend</a>, PairDrop wins on zero setup and internet rooms; LocalSend suits people who prefer an installed local-network app.</li></ul></div>
+<p><a class="btn" href="https://pairdrop.net/" rel="noopener">Visit PairDrop →</a> <a class="btn" href="https://github.com/schlagmichdoch/PairDrop" rel="noopener">View on GitHub →</a></p>
+
+<h2>What is PairDrop?</h2>
+<p>PairDrop is a browser-based file-sharing web app inspired by Apple's AirDrop and maintained as a fork of Snapdrop. Open it on two devices and, when they share a network, each device appears for the other so you can send files and text directly between them. Because it runs in the browser, it works across operating systems that normally refuse to talk to each other, and it works on a borrowed, work, or hotel computer where installing software is not an option.</p>
+<p>What lifts PairDrop above a simple same-Wi-Fi trick is reach. You can pair devices so they can find each other again, and you can create a temporary public room to share with someone on a completely different network over the internet. That turns a local convenience into a practical way to send a document to a colleague, a photo set to a family member, or a file from your phone to your own laptop in another building — still with no account and nothing installed on either side.</p>
+
+<figure class="section-photo"><img src="../images/pairdrop/cafe.webp" srcset="../images/pairdrop/cafe-480w.webp 480w, ../images/pairdrop/cafe-800w.webp 800w, ../images/pairdrop/cafe.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Two people in a bright cafe sharing between a phone and a tablet with a glowing light trail between the devices" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative photo, not a screenshot. PairDrop is made for exactly this moment: two different devices, one quick send, no cables.</p>
+
+<h2>What can PairDrop do?</h2>
+<p>The everyday workflow is deliberately small: open PairDrop on both devices, select the receiving device, choose your files or paste text, and accept the transfer on the other side. Photos, documents, and everyday files are the sweet spot, and text sharing is quietly useful for moving a link, an address, or a long code from your phone to your computer without retyping it. Paired devices make repeat sharing between your own phone and laptop faster, while a public room gives you a temporary meeting point for someone far away.</p>
+<p>For technical users, PairDrop is also self-hostable: the GPL-3.0 source and official Docker image let you run your own instance instead of relying on the public hosted site. That option matters for teams, schools, and privacy-minded households that want AirDrop-style sharing inside their own network and under their own control. Most people will never need it — the hosted version is the point — but knowing the code is open and inspectable is a real trust advantage over a closed upload site.</p>
+
+<div class="warning-card"><h2>What should you watch out for with PairDrop?</h2>
+<p>Four honest warnings. First, <strong>keep the browser open</strong> on both devices until the transfer finishes; closing the tab or letting a phone lock and suspend the browser can interrupt a send. Second, <strong>huge videos will be slower</strong> than a cable or a local-network app, especially over the internet, so plan extra time for very large files. Third, you are <strong>trusting the hosted signaling and relay (TURN) servers</strong> to help devices connect when you use the public site — self-hosting is the answer if that trust does not suit your files.</p>
+<p>Finally, <strong>keep public-room codes private</strong> and only accept transfers from devices you recognize. A room code is effectively an invitation, so share it through a channel you trust, close the room when you are done, and never accept an unexpected file from a stranger on a shared network. Used with that basic care, PairDrop is a clean, honest tool; used carelessly on public Wi-Fi, any sharing tool deserves a second thought.</p></div>
+
+<h2>What are PairDrop's pros and cons?</h2>
+<h3>Pros</h3><ul>
+<li><strong>Zero setup:</strong> no app to install and no signup — open the browser and share, even on a borrowed computer.</li>
+<li><strong>Truly free:</strong> no paid plan or feature paywall, checked 24 December 2026; donations support the project.</li>
+<li><strong>Works across platforms:</strong> Android, iPhone, Windows, Mac, and Linux devices can share with each other.</li>
+<li><strong>Beyond one network:</strong> paired devices and temporary public rooms work over the internet, not only on the same Wi-Fi.</li>
+<li><strong>Open source:</strong> GPL-3.0 code on GitHub can be inspected or self-hosted, with about 12,089 stars when checked.</li>
+<li><strong>Actively maintained:</strong> v1.11.5 was released on 21 December 2026.</li></ul>
+<h3>Cons</h3><ul>
+<li><strong>Browser must stay open:</strong> closing a tab or locking a phone can interrupt a transfer.</li>
+<li><strong>Huge files are slower:</strong> very large videos take longer, especially over internet rooms.</li>
+<li><strong>Hosted trust:</strong> the public site's signaling and relay servers help devices connect; sensitive use may call for self-hosting.</li>
+<li><strong>Room codes need care:</strong> anyone with a public-room code may be able to join, so keep codes private.</li>
+<li><strong>Not a storage service:</strong> PairDrop moves files between live devices; it is not cloud storage or a backup.</li></ul>
+
+<div class="premium-card"><h2>How much does PairDrop cost in 2026?</h2>
+<p>PairDrop is <strong>truly free</strong>, checked 24 December 2026: there is no subscription, no paid tier, and no signup wall. The project is supported by voluntary donations, and because the code is GPL-3.0 open source, you can also self-host it on your own server or home network at no license cost — you would only pay for your own hosting, if anything. That makes PairDrop one of the easiest recommendations on this site: the full tool, for everyone, at $0.</p>
+<p>If PairDrop saves you from one cable hunt or one awkward cloud upload a week, a small donation is a fair way to say thanks and keep a useful independent project maintained. But it is genuinely optional, and no feature on this page depends on paying.</p>
+</div>
+
+<figure class="section-photo"><img src="../images/pairdrop/travel.webp" srcset="../images/pairdrop/travel-480w.webp 480w, ../images/pairdrop/travel-800w.webp 800w, ../images/pairdrop/travel.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Traveler at an airport window at sunset with a phone and laptop, city skyline and runway lights behind" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative photo, not a screenshot. Paired devices and public rooms let PairDrop work over the internet, not only on one Wi-Fi network.</p>
+
+<div class="verdict"><h2>Is PairDrop worth it?</h2>
+<p>Yes — it is one of the clearest yeses we can give a free tool. PairDrop takes a daily annoyance, moving files between devices that do not share an ecosystem, and solves it in the browser with no install, no account, and no cost. The open-source GPL-3.0 code, active maintenance, and internet rooms make it more capable than a same-network-only trick, while the honest limits — keep the browser open, huge videos take longer, guard your room codes — are easy to live with.</p>
+<p>Bookmark it on your phone and computer before you need it. The next time someone asks you to send a file to a device that is not built to receive it, you will be the person who just opens a browser tab and gets it done.</p>
+</div>
+
+<h2>Who is PairDrop best for, and who should skip it?</h2>
+<p><strong>Best for:</strong> anyone with a mix of Android, iPhone, Windows, Mac, or Linux devices; freelancers and students moving files between phone and laptop; families sharing photos without a shared cloud account; and anyone using a borrowed or work computer where installing an app is not allowed. It is also a kind first recommendation for less technical relatives, because there is nothing to install and no password to forget.</p>
+<p><strong>Skip it if:</strong> you regularly move very large video files and need maximum local speed every time, you need cloud storage with sharing links that live for weeks, or your organization requires a managed, audited transfer system. In those cases a dedicated app, a cable, or proper cloud storage will serve you better — PairDrop is a live hand-off, not an archive.</p>
+
+<h2>What are the best PairDrop alternatives?</h2>
+<p>The closest alternative we already list is <a href="https://thetoolstackreviews.com/tools/localsend.html">LocalSend</a>, an open-source installed app for fast transfers on your local network. Honestly compared: LocalSend is excellent when both devices are yours, on the same network, and you are happy to install an app on each; PairDrop wins when setup must be zero, when the other device is not yours, or when the transfer has to cross the internet through paired devices or a public room. Many people reasonably keep both — LocalSend at home, PairDrop everywhere else.</p>
+<p>Apple's AirDrop and Google's Quick Share remain the smoothest options inside their own ecosystems, but each stops at its border. Cloud drives solve a different problem — storage and links over time — at the cost of accounts, uploads, and quotas. PairDrop's place in the toolbox is the instant, account-free hand-off between any two browsers, and nothing else fills that exact spot quite as simply.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is PairDrop free?</h3><p>Yes. PairDrop is truly free to use, checked 24 December 2026, with no paid plan and no signup. The project is supported by voluntary donations, and the GPL-3.0 source code is free to inspect, use, and self-host under that license.</p>
+<h3>Is PairDrop an AI tool?</h3><p>No. PairDrop is an everyday free file-sharing tool, not an AI product. It does not use artificial intelligence to summarize, generate, or analyze anything; it simply moves files and text between devices through your browser.</p>
+<h3>Do I need to install an app or create an account to use PairDrop?</h3><p>No. Open PairDrop in a modern web browser on each device and the devices can find each other on the same network. There is no app to install and no account or signup, which is what makes it handy on a borrowed or work computer.</p>
+<h3>Can PairDrop send files over the internet, not just on the same Wi-Fi?</h3><p>Yes. Beyond same-network sharing, PairDrop lets you pair devices or use a temporary public room so transfers can work over the internet between different networks. Keep any room code private, because anyone who has it may be able to join that room.</p>
+<h3>Is PairDrop private and safe to use?</h3><p>PairDrop is designed for direct browser-to-browser transfer, and its open-source code can be inspected, but you still trust the hosted site and its signaling and relay servers to help devices connect. For sensitive files, consider self-hosting, verify the person you are sending to, and keep room codes private.</p>
+<h3>How is PairDrop different from LocalSend?</h3><p>LocalSend is an installed app for fast transfers on your local network, while PairDrop runs entirely in the browser with nothing to install and adds paired-device and public-room transfers over the internet. Choose PairDrop for zero-setup sharing anywhere; choose LocalSend when you prefer a dedicated local-network app.</p>
+<p style="margin-top:24px"><strong>Sources:</strong> official PairDrop site (pairdrop.net) and official GitHub repository schlagmichdoch/PairDrop (README, GPL-3.0 license, v1.11.5 release of 21 December 2026, about 12,089 stars), checked 24 December 2026.</p>
+</div></div></section></article></main>
+<!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
+<div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
+  <div style="margin-bottom:16px;background:linear-gradient(120deg,#082f49,#0891b2 60%,#2dd4bf);border-radius:12px;min-height:150px;display:flex;align-items:center;gap:18px;padding:22px;box-sizing:border-box;overflow:visible"><span style="background:#fff;border-radius:16px;padding:12px;display:inline-flex;flex:0 0 auto"><img src="../images/pairdrop/hero.webp" alt="PairDrop illustrative image" width="64" height="64" loading="lazy" decoding="async" style="width:64px;height:64px;object-fit:contain;display:block"></span><span style="min-width:0"><span style="display:block;font-size:30px;font-weight:900;line-height:1.15;color:#fff">Walk your shop. Talk. You're online.</span><span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#a5f3fc">SNAP BY BRILA ON TOOLSTACK REVIEWS</span></span></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
+    <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
+  </div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
+  <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free and unlock the prompts, tools and guides that help you choose the right AI tools — and get more freelance work done.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+  </div>
+  <!-- Google sign-in (alongside the email form below) -->
+  <div class="g-signin" style="margin:18px 0 0">
+    <div id="g-signin-button"></div>
+    <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0;color:#fff"></p>
+    <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox to unlock the free library.</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#a89fd6;font-size:12px;letter-spacing:.08em"><span style="flex:1;border-top:1px solid #3b2d7a"></span>OR JOIN WITH EMAIL<span style="flex:1;border-top:1px solid #3b2d7a"></span></div>
+  <!-- MailerLite form: Master Prompt Library Signup (created by Nuwan 2026-12-14, double opt-in, group Toolstack Reviews) -->
+<div id="mlb2-49898572" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49898572">
+  <div class="ml-form-align-center">
+    <div class="ml-form-embedWrapper embedForm" style="background:transparent;width:100%;max-width:520px">
+      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form" style="padding:0">
+        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/subscribe" data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #4c3a9e;background:#171038;color:#fff;font-size:15px">
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1">
+          <div class="ml-form-embedSubmit" style="margin-top:10px">
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free — open the library</button>
+            <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true">
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display:none">
+        <div class="ml-form-successContent">
+          <h3 style="color:#fff;margin:0 0 6px;font-size:1rem">Almost there!</h3>
+          <p style="color:#d6cdf5;margin:0">Check your inbox and click the confirmation link to open your free library.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function ml_webform_success_49898572() {
+    try {
+      window.top.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    } catch (e) {
+      window.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    }
+  }
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>
+  fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
+</script>
+<!-- /MailerLite form: Master Prompt Library Signup -->
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library — every article on this site stays free to read, no account needed.</div>
+  <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
+</div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_CONFIG = {
+    offer: "ts-library",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninOnCredential(response) {
+    gSigninShowMsg("Almost done — sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../author.html">Author: Nuwan Janaka</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<!--XMAS2026--><style id="xmas-ts">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#0f766e 0 22px,#f97316 22px 44px,#fff7ed 44px 66px,#be123c 66px 88px)}.xmas-badge{position:fixed;bottom:16px;right:16px;z-index:9998;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;padding:9px 15px;border-radius:14px;font:700 13px system-ui;box-shadow:0 10px 28px rgba(154,52,18,.22)}.xmas-dots{position:fixed;top:10px;left:0;right:0;height:14px;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,#f97316 3px,transparent 4px),radial-gradient(circle,#0f766e 3px,transparent 4px),radial-gradient(circle,#eab308 3px,transparent 4px);background-size:90px 14px,90px 14px,90px 14px;background-position:10px 0,40px 4px,70px 0;opacity:.85}@media(max-width:600px){.xmas-badge{display:none}}</style><div class="xmas-dots"></div><div class="xmas-badge">🎄 Merry Christmas from ToolStack</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
+<script src="../share.js" defer></script>
+</body></html>

@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 182 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 184 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -64,3 +64,5 @@
 - [OpenSEO](https://thetoolstackreviews.com/tools/openseo.html): Open-source SEO tool: free software, pay-as-you-go data — keyword, rank, backlink and audit data without the suite bill.
 - [Recordly](https://thetoolstackreviews.com/tools/recordly.html): Free-for-personal-use screen recorder with auto-zooms — commercial use of the official app needs Plus.
 - [Upscayl](https://thetoolstackreviews.com/tools/upscayl.html): Free open-source AI image upscaler that runs locally — needs a Vulkan-compatible GPU.
+- [Skydive](https://thetoolstackreviews.com/tools/skydive.html): OpenAI real-time computer use in the ChatGPT desktop app for Mac and Windows; not free, from $100/month, checked 24 December 2026.
+- [Stitch Loop](https://thetoolstackreviews.com/tools/stitch-loop.html): Google Labs long-running product agent for GitHub code and live metrics; global waitlist only, no published price, checked 24 December 2026.

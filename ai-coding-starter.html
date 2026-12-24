@@ -19,79 +19,324 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://thetoolstackreviews.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "AI Coding Starter", "item": "https://thetoolstackreviews.com/ai-coding-starter.html"}]}</script>
 <title>How do beginners start coding with AI help? | ToolStack Reviews</title><meta name="description" content="A beginner coding learning path: what AI assistants can and cannot do, choosing tools, reading code, testing, and honest learning.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to know how to code before starting?", "acceptedAnswer": {"@type": "Answer", "text": "No. This path assumes you are a beginner. It teaches you to ask for explanations, read code before running it, and test in small steps, so the AI helps you learn instead of replacing the learning."}}, {"@type": "Question", "name": "Is AI-generated code safe to use?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically. Read it first, test it on harmless data, and be careful with anything involving passwords, payments or deleting files. If you do not understand a line, ask for an explanation before you run it."}}, {"@type": "Question", "name": "Can students use AI for coding assignments?", "acceptedAnswer": {"@type": "Answer", "text": "For learning — explanations, debugging hints, reviewing your own code — usually yes, but your school or university policy decides. Submitting AI-written code as your own work is not honest use."}}, {"@type": "Question", "name": "Is there a certificate or exam at the end?", "acceptedAnswer": {"@type": "Answer", "text": "No. ToolStack Reviews does not issue certificates or run exams. You finish with one small project you built and can explain."}}]}</script><style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#172b3a;background:#f6f9fb;line-height:1.65}
-header{background:#0f2a43;color:#fff;padding:18px 0}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none}nav a{color:#cfe0ea;margin-left:18px;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.hero{background:linear-gradient(135deg,#0f2a43,#0b3b4f);color:#fff;padding:48px 0 56px}
-.hero h1{font-size:2.75rem;line-height:1.08;margin:14px 0;max-width:820px}
-.hero p{font-size:1.13rem;color:#d7e6ef;max-width:760px}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to know how to code before starting?", "acceptedAnswer": {"@type": "Answer", "text": "No. This path assumes you are a beginner. It teaches you to ask for explanations, read code before running it, and test in small steps, so the AI helps you learn instead of replacing the learning."}}, {"@type": "Question", "name": "Is AI-generated code safe to use?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically. Read it first, test it on harmless data, and be careful with anything involving passwords, payments or deleting files. If you do not understand a line, ask for an explanation before you run it."}}, {"@type": "Question", "name": "Can students use AI for coding assignments?", "acceptedAnswer": {"@type": "Answer", "text": "For learning — explanations, debugging hints, reviewing your own code — usually yes, but your school or university policy decides. Submitting AI-written code as your own work is not honest use."}}, {"@type": "Question", "name": "Is there a certificate or exam at the end?", "acceptedAnswer": {"@type": "Answer", "text": "No. ToolStack Reviews does not issue certificates or run exams. You finish with one small project you built and can explain."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#172b3a;background:#f6f9fb;line-height:1.7;font-size:17px}
+
+header{background:#0f2a43;color:#fff;padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none}
+nav a{color:#cfe0ea;margin-left:18px;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#0f2a43,#0b3b4f);color:#fff;padding:52px 0 60px}
+.hero h1{font-size:2.9rem;line-height:1.08;margin:16px 0;max-width:840px}
+.hero p{font-size:1.14rem;color:#d7e6ef;max-width:800px}
 .pill{display:inline-block;background:#0e7c7b;color:#fff;border-radius:999px;padding:7px 16px;font-weight:700;font-size:.85rem}
-figure{margin:28px 0 0}figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block}
+figure{margin:30px 0 0}
+figure img{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 18px 44px rgba(0,0,0,.28)}
 figcaption{color:#cfe0ea;font-size:.92rem;margin-top:10px}
-section{padding:52px 0}h2{font-size:2rem;line-height:1.2;margin:0 0 12px}h3{margin:0 0 8px;font-size:1.25rem}
-.lead{max-width:800px;color:#40586b;font-size:1.06rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:22px;margin-top:28px}
-.card{background:#fff;border:1px solid #dce6ee;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(15,42,67,.07);display:flex;flex-direction:column}
-.card img{width:100%;height:200px;object-fit:cover;display:block}.card .pad{padding:22px;display:flex;flex-direction:column;flex:1}
-.card .btn{margin-top:auto;align-self:flex-start}
-.meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.module figure{margin:0 0 8px}
+.module figcaption{color:#5a7184}
+section{padding:54px 0}
+h2{font-size:2.05rem;line-height:1.2;margin:0 0 14px}
+h3{margin:30px 0 8px;font-size:1.32rem;line-height:1.3;color:#0f2a43}
+.lead{max-width:820px;color:#40586b;font-size:1.08rem}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .tag{background:#e6f4f4;color:#0b5f5e;border-radius:999px;padding:4px 11px;font-size:.82rem;font-weight:700}
-.btn{display:inline-block;background:#0e7c7b;color:#fff!important;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:10px;border:0;cursor:pointer;font-size:1rem}
+.hero .tag{background:rgba(255,255,255,.14);color:#e6f4f4}
+.btn{display:inline-block;background:#0e7c7b;color:#fff!important;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
 .btn.ghost{background:#fff;color:#0b5f5e!important;border:2px solid #0e7c7b}
-a{color:#0b6b6a}.alt{background:#eaf2f7}
-.module{background:#fff;border:1px solid #dce6ee;border-left:7px solid #0e7c7b;border-radius:18px;padding:30px;margin:24px 0;box-shadow:0 8px 24px rgba(15,42,67,.05)}
+a{color:#0b6b6a}
+.alt{background:#eaf2f7}
+.module{background:#fff;border:1px solid #dce6ee;border-left:7px solid #0e7c7b;border-radius:20px;padding:34px;margin:30px 0;box-shadow:0 10px 30px rgba(15,42,67,.07)}
 .step{color:#0e7c7b;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem;margin:0 0 6px}
-.practice{background:#eef8f7;border:1px solid #bfe3e0;border-radius:14px;padding:18px 22px;margin-top:18px}
-.practice strong{color:#0b5f5e}.links{margin-top:16px}.links a{font-weight:700}
+.outcomes{background:#f2f8fb;border:1px solid #d7e6ef;border-radius:14px;padding:18px 24px;margin:20px 0}
+.outcomes p{margin:0 0 8px;font-weight:800;color:#0f2a43}
+.outcomes ul,.mistakes ul{margin:0;padding-left:22px}
+.example{background:#0f2a43;color:#e8f2f8;border-radius:16px;padding:22px 26px;margin:24px 0}
+.example h3{color:#fff;margin-top:0}
+.example .label{display:inline-block;background:#b45309;color:#fff;border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.example pre{background:#0a1e30;border:1px solid #24506e;border-radius:12px;padding:16px;overflow-x:auto;font-size:.92rem;line-height:1.55;color:#d9f2ec;white-space:pre-wrap;word-break:break-word}
+.practice{background:#eef8f7;border:1px solid #bfe3e0;border-radius:14px;padding:20px 26px;margin:24px 0}
+.practice h3{margin-top:0;color:#0b5f5e}
+.practice ol{margin:8px 0;padding-left:24px}
+.mistakes{background:#fff7e6;border:1px solid #f0d9a8;border-radius:14px;padding:20px 26px;margin:24px 0}
+.mistakes h3{margin-top:0;color:#8a5a12}
+.takeaway{border-left:6px solid #0e7c7b;background:#f6fbfb;border-radius:0 14px 14px 0;padding:18px 24px;margin:24px 0}
+.takeaway p{margin:0 0 8px;font-weight:800;color:#0f2a43}
+.takeaway ul{margin:0;padding-left:22px}
+.links{margin-top:18px}
+.links a{font-weight:700}
 .check{background:#fff;border:1px solid #dce6ee;border-radius:18px;padding:28px;box-shadow:0 8px 24px rgba(15,42,67,.06)}
 .check label{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid #edf2f6;cursor:pointer}
-.check input{width:20px;height:20px;margin-top:3px;accent-color:#0e7c7b}
-.bar{height:16px;background:#e2ecf2;border-radius:999px;overflow:hidden;margin:16px 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0e7c7b,#14b8a6);transition:width .3s}
-.note{background:#fff7e6;border:1px solid #f0d9a8;border-radius:14px;padding:20px 24px}
+.check input{width:20px;height:20px;margin-top:4px;accent-color:#0e7c7b;flex:none}
+.bar{height:16px;background:#e2ecf2;border-radius:999px;overflow:hidden;margin:16px 0}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0e7c7b,#14b8a6);transition:width .3s}
+.note{background:#fff7e6;border:1px solid #f0d9a8;border-radius:16px;padding:28px}
 .faq details{background:#fff;border:1px solid #dce6ee;border-radius:14px;padding:18px 22px;margin:12px 0}
 .faq summary{font-weight:800;cursor:pointer}
-.picker{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}
-.pick{border:2px solid #0e7c7b;background:#fff;color:#0b5f5e;padding:12px 22px;border-radius:999px;font-weight:800;cursor:pointer;font-size:1rem}
-.pick[aria-pressed=true]{background:#0e7c7b;color:#fff}
-.result{background:#fff;border-left:6px solid #0e7c7b;border-radius:14px;padding:24px;box-shadow:0 8px 24px rgba(15,42,67,.07)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.split img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block}
-footer{background:#0f2a43;color:#cfe0ea;padding:36px 0}footer a{color:#fff}
-@media(max-width:820px){.hero h1{font-size:2.05rem}.split{grid-template-columns:1fr}nav a{margin:0 12px 0 0}.module{padding:22px}}
-</style></head><body>
+footer{background:#0f2a43;color:#cfe0ea;padding:36px 0}
+footer a{color:#fff}
+@media(max-width:820px){.hero h1{font-size:2.1rem}nav a{margin:0 12px 0 0}.module{padding:24px 20px}body{font-size:16px}}
+</style>
+</head><body>
+
 <header><div class="wrap"><a class="logo" href="https://thetoolstackreviews.com/learn.html">ToolStack Reviews · Learn</a>
 <nav><a href="https://thetoolstackreviews.com/learn.html">Learn hub</a><a href="https://thetoolstackreviews.com/tools.html">Tools</a><a href="https://thetoolstackreviews.com/guides/free-ai-tools.html">Guides</a><a href="https://thetoolstackreviews.com/templates.html">Templates</a><a href="https://thetoolstackreviews.com/free-library.html">Free Library</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap"><span class="pill">Learn · AI Coding Starter</span>
-<h1>How do beginners start coding with AI help?</h1><p>AI coding assistants can explain, draft and debug — but they can also produce confident code that is wrong, insecure, or impossible for you to maintain. This path is for beginners who want the help without skipping the learning. You will choose a beginner-friendly tool, learn to ask for explanations instead of just answers, read code before you run it, and test everything in small steps. By the end you will have built one small project you actually understand, which is worth far more than a large one you cannot explain.</p>
+<h1>How do beginners start coding with AI help?</h1>
+<p>AI coding assistants can explain, draft and debug — but they can also produce confident code that is wrong, insecure, or impossible for you to maintain. This path is for beginners who want the help without skipping the learning. You will choose a beginner-friendly tool, learn to ask for explanations instead of just answers, read code before you run it, and test everything in small steps. By the end you will have built one small project you actually understand, which is worth far more than a large one you cannot explain.</p>
+<p>One safety rule runs through every module: never paste passwords, API keys, payment details, or other secrets into an AI chat or into code an assistant gives you, and always review and test generated code before you trust it. The assistant is a fast drafting partner. You stay the person responsible for what runs.</p>
 <div class="meta"><span class="tag">Beginner coder</span><span class="tag">About 4 hours</span><span class="tag">New coders and curious builders</span><span class="tag">5 modules with practice steps</span></div>
-<figure><img src="images/learn-coding.webp" srcset="images/learn-coding-480w.webp 480w, images/learn-coding-800w.webp 800w, images/learn-coding.webp 1600w" sizes="(max-width:820px) 100vw, 1080px" fetchpriority="high" alt="Two beginners learning to code together at a laptop in a calm evening workspace" width="1600" height="900"><figcaption>Illustrative image: learning to code together at a desk. It is not a screenshot of any tool.</figcaption></figure>
+<figure><img src="images/learn-coding.webp" alt="Two beginners learning to code together at a laptop in a calm evening workspace" width="1600" height="900" fetchpriority="high"><figcaption>Illustrative image: learning to code together at a desk. It is not a screenshot of any tool.</figcaption></figure>
 </div></section>
+
 <section><div class="wrap"><h2>How does this path work?</h2>
-<p class="lead">Work through the five modules in order. Each one explains a small idea in plain words, gives you a practice step on a real task, and links to guides and tool pages already on ToolStack Reviews. Tick modules off in the progress checklist as you finish them — your progress is saved in this browser only. There is no exam and no certificate; the result is work you have actually done.</p>
-<article class="module"><p class="step">Module 1 of 5</p><h2>What can AI coding assistants do, and where do they fail?</h2><p>They are strong at boilerplate, explanations, examples and spotting common mistakes. They are weak at knowing your whole project, current library versions, and whether code is safe to run. Treat suggestions as a draft from a fast but careless partner: useful, and always in need of your review before it touches anything important.</p>
-<div class="practice"><strong>Practice step:</strong> Ask an assistant to explain a short piece of code line by line, then change one value and predict the result before you run it.</div>
-<p class="links">Useful next: <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">Best AI coding tools for beginners</a> · <a href="https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html">AI coding and web app builders category</a></p></article><article class="module"><p class="step">Module 2 of 5</p><h2>Which beginner-friendly tool should you try first?</h2><p>Choose based on how you learn. An editor assistant suits people who want to write code themselves with help nearby; a browser builder suits people who want to see a working page quickly. Start with one, finish a small project in it, and only then compare — tool-hopping is how beginners stay beginners.</p>
-<div class="practice"><strong>Practice step:</strong> Pick one tool from the beginner guide, install or open it, and complete its first tutorial or example project in one sitting.</div>
-<p class="links">Useful next: <a href="https://thetoolstackreviews.com/tools/cursor.html">Cursor tool page</a> · <a href="https://thetoolstackreviews.com/tools/github-copilot.html">GitHub Copilot tool page</a></p></article><article class="module"><p class="step">Module 3 of 5</p><h2>How do you ask for code you can actually understand?</h2><p>Ask for small pieces, with explanations: “show me a function that does X, explain each line, and tell me what could go wrong.” Request examples with real values, not placeholders. If the answer is too big to follow, ask for the first step only — understanding compounds, confusion does too.</p>
-<div class="practice"><strong>Practice step:</strong> Build one small feature by asking for it in three steps, explaining each step back in your own words before asking for the next.</div>
-<p class="links">Useful next: <a href="https://thetoolstackreviews.com/tools/replit.html">Replit tool page</a> · <a href="https://thetoolstackreviews.com/ai-prompt-checklist.html">Prompt checklist</a></p></article><article class="module"><p class="step">Module 4 of 5</p><h2>How do you read and test code before you trust it?</h2><p>Read every line before you run it, especially anything that deletes, sends, or connects to the internet. Run code on test data first, check the output against what you expected, and keep a copy you can return to when something breaks. “It ran without errors” is not the same as “it is correct.”</p>
-<div class="practice"><strong>Practice step:</strong> Take your practice project, write down three inputs and the outputs you expect, then test each one and fix what disagrees.</div>
-<p class="links">Useful next: <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">Beginner coding tools guide</a> · <a href="https://thetoolstackreviews.com/compare-tools.html">Compare tools side by side</a></p></article><article class="module"><p class="step">Module 5 of 5</p><h2>What small project should you build first?</h2><p>Pick something useful and finishable in a weekend: a personal start page, a simple calculator, a to-do list that saves in the browser. Small and finished beats large and abandoned, and a project you use teaches you what to learn next. Write down what you built and what surprised you.</p>
-<div class="practice"><strong>Practice step:</strong> Choose one small project, list its three core features, and build only those. Show it to one person and note their first question.</div>
-<p class="links">Useful next: <a href="https://thetoolstackreviews.com/tools/bolt-new.html">Bolt.new tool page</a> · <a href="https://thetoolstackreviews.com/tools/lovable.html">Lovable tool page</a></p></article>
+<p class="lead">Work through the five modules in order. Each one explains an idea in plain words, shows a worked example, gives you a step-by-step practice task, names the mistakes beginners usually make, and ends with a short checklist. Tick modules off in the progress checklist as you finish them — your progress is saved in this browser only. There is no exam and no certificate; the result is work you have actually done and can explain.</p>
+
+<article class="module" id="module-1">
+<p class="step">Module 1 of 5</p>
+<h2>What can AI coding assistants do, and where do they fail?</h2>
+<figure><img src="images/meta-muse-code-section.webp" alt="A person reviewing work on two monitors at a desk in the evening" width="1600" height="686" loading="lazy"><figcaption>Illustrative image: reviewing code on screen before trusting it. It is not a screenshot of any tool.</figcaption></figure>
+<div class="outcomes"><p>By the end of this module you can:</p><ul>
+<li>Name the jobs AI assistants are genuinely good at, and the jobs where they regularly fail.</li>
+<li>Explain why confident-sounding code can still be wrong.</li>
+<li>Decide, for any suggestion, whether it is safe to try, needs checking first, or should not be run at all.</li>
+</ul></div>
+<p>An AI coding assistant is best understood as a very fast, very well-read drafting partner who has never seen your project and does not know what matters to you. It has read enormous amounts of code and explanation, so it recognizes common patterns instantly. What it does not have is your context: your files, your goal, your deadline, or the consequences if something breaks. Almost every beginner disappointment with these tools comes from expecting the second kind of knowledge while the tool only has the first.</p>
+<h3>Where assistants are strong</h3>
+<p>They are strong at boilerplate — the repetitive setup code every project needs — because that code looks similar everywhere. They are strong at explanations: ask what a line does, why an error appeared, or how two approaches differ, and you usually get a clear answer in seconds. They are strong at examples, turning an abstract idea into a small working sample you can poke at. And they are useful at spotting common mistakes, because common mistakes are exactly the patterns they have seen most often. For a beginner, this is a real gift: the blank page stops being frightening, and every error message becomes a conversation instead of a dead end.</p>
+<h3>Where they fail, and why it looks like confidence</h3>
+<p>The failures follow a pattern. An assistant may invent a function or setting that does not exist, because a plausible name fits the pattern of real ones. It may use an old version of a library, because its training includes years of outdated examples. It may solve the problem you described instead of the problem you actually have, because it cannot see your screen, your data, or your intent. Most importantly, it does not know whether code is safe: code that deletes files, sends data to the internet, or handles passwords can be written just as fluently as harmless code. The tone never changes. Correct code and broken code arrive in the same confident voice, which is why your review — not the assistant's confidence — is the quality check.</p>
+<h3>A simple rule for every suggestion</h3>
+<p>Sort each suggestion into one of three buckets. Safe to try: small, reversible, and easy to check, like changing a color or printing a message. Check first: anything that changes data, connects to a service, or you do not fully understand — read it line by line and test it on harmless sample data. Never run as-is: anything involving passwords, payments, deleting files, or code you cannot explain. And one rule has no exceptions: never paste secrets — passwords, API keys, private tokens — into an AI chat, and never accept code that asks you to hard-code a secret where others could read it. If a task truly needs a secret, stop and learn how that service expects secrets to be stored before you continue.</p>
+<div class="example"><span class="label">Fictional worked example</span>
+<h3>Worked example: a discount that quietly overcharges</h3>
+<p>Imagine you ask an assistant: "Write a function that takes a price and a discount percent and returns the final price." A plausible draft comes back:</p>
+<pre>function finalPrice(price, percent) {
+  return price - percent;
+}</pre>
+<p>It runs without errors, and it is wrong: it subtracts the percent number itself instead of that percent of the price. A $200 item at 10% off should cost $180, but this returns $190. Nothing crashes, so a beginner who only checks "did it run?" ships an overcharge. The fix is one line — <code>return price - (price * percent / 100);</code> — but you only find it by testing with numbers whose answer you already know. That habit, checking output against expectation, is the core skill of this whole path.</p></div>
+<div class="practice"><h3>Practice step by step</h3><ol>
+<li>Open any AI assistant you already have access to. Do not sign up for anything new yet.</li>
+<li>Paste in a short piece of code from this page — for example the discount function above — and ask: "Explain each line in plain words, and tell me what could go wrong."</li>
+<li>Before running anything, write down what you expect for a price of 200 and a discount of 10.</li>
+<li>Change one value, predict the new result on paper, and only then run the code or ask the assistant to trace it.</li>
+<li>Write one sentence about where the assistant's explanation helped and one about anything it left unclear.</li>
+</ol></div>
+<div class="mistakes"><h3>Common mistakes in this module</h3><ul>
+<li>Treating a fluent answer as a verified answer. Fluency is not evidence.</li>
+<li>Asking for a whole app at once, then being unable to judge any part of it.</li>
+<li>Pasting real passwords, keys, or customer data into a chat to "give it context." Never do this.</li>
+<li>Running code that deletes, sends, or connects before reading it, because it "looked standard."</li>
+</ul></div>
+<div class="takeaway"><p>Module 1 checklist</p><ul>
+<li>I can name three things assistants do well and three ways they fail.</li>
+<li>I know the three buckets: safe to try, check first, never run as-is.</li>
+<li>I will never paste secrets into an AI chat or generated code.</li>
+</ul></div>
+<p class="links">Useful next: <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">Best AI coding tools for beginners</a> · <a href="https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html">AI coding and web app builders category</a></p>
+</article>
+
+<article class="module" id="module-2">
+<p class="step">Module 2 of 5</p>
+<h2>Which beginner-friendly tool should you try first?</h2>
+<figure><img src="images/windsurf-section.webp" alt="A person working at a wide desk with three monitors in a calm evening room" width="1600" height="900" loading="lazy"><figcaption>Illustrative image: a coding workspace at home. It is not a screenshot of any tool.</figcaption></figure>
+<div class="outcomes"><p>By the end of this module you can:</p><ul>
+<li>Explain the difference between an editor assistant, a browser builder, and a chat assistant.</li>
+<li>Choose one first tool based on how you learn, not on hype or price claims.</li>
+<li>Finish one small example project in that tool before comparing anything else.</li>
+</ul></div>
+<p>Beginners usually stall here, not because the tools are hard, but because there are so many of them and every one claims to be the easiest. The honest truth is that your first tool matters far less than finishing something in it. A finished small project in an ordinary tool teaches you more than five abandoned trials in fashionable ones. So this module is not about finding the "best" tool. It is about picking a reasonable one, on purpose, and staying with it long enough to learn.</p>
+<h3>The three kinds of tool you will meet</h3>
+<p>An editor assistant lives inside a code editor on your computer and helps while you write: suggesting lines, explaining errors, and drafting functions you asked for. It suits people who want to learn coding itself, because you see every file and every line. A browser builder works the other way around: you describe a page or small app in plain words, and it assembles a working version you can preview and adjust. It suits people who want to see something real quickly and learn by changing it. A general chat assistant sits outside both: you paste code in, ask questions, and copy answers back. It is the simplest to start with and the easiest to misuse, because nothing checks that the code fits your project. None of these is "the beginner tool." Each matches a different way of learning, and the right first choice is the one that matches yours.</p>
+<h3>How to choose without fooling yourself</h3>
+<p>Ask three questions. First, what do I want at the end of my first week: understanding, or a visible page? Understanding points to an editor assistant or chat; a visible page points to a browser builder. Second, what will I actually open every day? A tool that needs a heavy install on an old laptop may lose to one that runs in a browser tab, whatever its features. Third, what does the free level really allow, checked on the tool's own pricing page today — not a video, not a review, including this site? Prices and free limits change often, so treat any number you did not check yourself as unverified. Write your answers down. A choice you can explain is a choice you will stick with when the first error message appears.</p>
+<h3>One tool, one small finish line</h3>
+<p>Once you choose, set a finish line small enough to reach in one or two sittings: complete the tool's own first tutorial, or rebuild a tiny example you already understand. Resist comparing tools mid-project. Every switch resets your familiarity to zero and quietly teaches you that starting is the skill, when finishing is. Only after your small project works — and you can say how it works — does comparison become useful, because then you are comparing against experience instead of marketing. If the tool genuinely blocks you, for example it will not run on your machine, switching is sensible. Switching because another tool looked exciting in a feed is not.</p>
+<div class="example"><span class="label">Fictional worked example</span>
+<h3>Worked example: one learner, one decision</h3>
+<p>Maya is a fictional learner. She wants a simple page listing her study group's meeting times, and she learns by seeing results. Her answers: visible page first, browser only (her laptop is old), free level checked on the tool's own site. She picks one browser builder and sets her finish line: "a page with our name, three meeting times, and one button that shows a message." She builds exactly that in one sitting, breaks the button once, fixes it by asking for an explanation, and stops. She has not learned "coding" in a week — but she has a finished thing, a feel for asking questions, and a basis for judging the next tool. That is the correct size of a first win.</p></div>
+<div class="practice"><h3>Practice step by step</h3><ol>
+<li>Write your answers to the three questions: understanding or visible page, what you will open daily, and what the free level allows today.</li>
+<li>Pick one tool from the beginner guide linked below. One. Write down why, in one sentence.</li>
+<li>Open or install it, and complete its first tutorial or example project in one sitting.</li>
+<li>Deliberately change one thing — a heading, a color, a number — and make it work again.</li>
+<li>Note the first moment you felt stuck and what unstuck you. Keep that note; it is your personal user manual.</li>
+</ol></div>
+<div class="mistakes"><h3>Common mistakes in this module</h3><ul>
+<li>Tool-hopping: starting in a new tool every few days and finishing in none of them.</li>
+<li>Choosing by price claims in videos or posts instead of the tool's own current pricing page.</li>
+<li>Picking the most powerful tool rather than the one matched to how you learn.</li>
+<li>Signing in with accounts or granting file access you do not understand. Read permission prompts; never paste passwords or keys into a tool that asks for them in chat.</li>
+</ul></div>
+<div class="takeaway"><p>Module 2 checklist</p><ul>
+<li>I chose one tool and can say why in one sentence.</li>
+<li>I finished its first tutorial or a tiny example of my own.</li>
+<li>I checked the free level on the tool's own site, not from a claim elsewhere.</li>
+</ul></div>
+<p class="links">Useful next: <a href="https://thetoolstackreviews.com/tools/cursor.html">Cursor tool page</a> · <a href="https://thetoolstackreviews.com/tools/github-copilot.html">GitHub Copilot tool page</a></p>
+</article>
+
+<article class="module" id="module-3">
+<p class="step">Module 3 of 5</p>
+<h2>How do you ask for code you can actually understand?</h2>
+<figure><img src="images/bolt-new-section.webp" alt="Two people discussing a project together at a desk with laptops in the evening" width="1600" height="686" loading="lazy"><figcaption>Illustrative image: talking through an idea before building it. It is not a screenshot of any tool.</figcaption></figure>
+<div class="outcomes"><p>By the end of this module you can:</p><ul>
+<li>Write a request that states the goal, the inputs, the expected output, and your level.</li>
+<li>Ask for code in small pieces with explanations, instead of one large answer.</li>
+<li>Tell when an answer is too big to trust, and shrink the request until it is not.</li>
+</ul></div>
+<p>The quality of what an assistant gives you is mostly decided before it answers, by the quality of what you asked. A vague request forces the assistant to guess your goal, your data, and your level — and it guesses fluently, which is the dangerous kind. A clear request does the opposite: it turns the assistant into a tutor who builds exactly the small piece you asked for and explains it at your level. This module teaches that request shape. It is the highest-value habit in the whole path, because it improves every tool you will ever use.</p>
+<h3>The four parts of a good request</h3>
+<p>State the goal in one sentence: what should exist when this works. State the inputs with real example values, not placeholders — "a bill of 84 dollars and a tip of 15 percent" teaches more than "some numbers." State the expected output just as concretely, so you can check the result later. And state your level and the format you want: "I am a beginner; show one small function, explain each line in plain words, and tell me what could go wrong." Those four parts take thirty seconds to write and remove most of the guessing. Notice what is not in the request: secrets. Never include passwords, API keys, private data, or real customer information to "help it understand." Describe the shape of the data with made-up values instead.</p>
+<h3>Small pieces, explained back</h3>
+<p>Ask for the smallest piece that moves you forward: one function, one button, one form field. Then, before asking for the next piece, explain the piece back in your own words — to the assistant, to a friend, or in a notebook. This feels slow and is actually the fast path, because misunderstanding compounds: piece four built on a shaky piece two collapses in ways that take hours to untangle. If an answer arrives too large to follow, that is information, not failure. Reply: "That is too much at once. Give me only the first step, explain it, and wait." A good assistant handles this gracefully, and you stay in control of the pace. Understanding is the product here; code is just how it is delivered.</p>
+<h3>When the answer does not fit</h3>
+<p>Sometimes the code is fine but wrong for you: it uses a library you do not have, a style you cannot read, or features beyond your level. Say so plainly and constrain the retry: "Use only plain JavaScript, no libraries. Keep it under twenty lines. Use names that say what things are." Constraints are not rudeness; they are how you steer. The same applies to errors: paste the exact error message and the smallest piece of code that triggers it, and ask what the error means before asking for a fix. You will learn more from one explained error than from ten silently replaced files.</p>
+<div class="example"><span class="label">Fictional worked example</span>
+<h3>Worked example: a weak request and a strong one</h3>
+<p>Weak: "Make me a tip calculator app." The assistant must guess everything, and will likely return a large file you cannot judge. Strong:</p>
+<pre>I am a beginner learning JavaScript. Write one small function
+called tipAmount. It takes a bill amount and a tip percent,
+for example 84 and 15, and returns the tip, which should be
+12.6. Explain each line in plain words and tell me what
+happens if someone enters 0 or a negative number.</pre>
+<p>The strong request names the goal, gives real values, states the expected answer, sets the level, and asks about edge cases. The reply can be small, checkable, and teachable — and you already know the test that proves it works. That is the whole technique in miniature.</p></div>
+<div class="practice"><h3>Practice step by step</h3><ol>
+<li>Choose one small feature for your practice project: a calculation, a button, a greeting that changes by time of day.</li>
+<li>Write the four-part request: goal, real example inputs, expected output, your level and format. Use made-up data only — no secrets, ever.</li>
+<li>Ask for the first piece only. Read the explanation, then explain it back in your own words before continuing.</li>
+<li>Repeat for the second and third pieces, checking each against your expected output as you go.</li>
+<li>Save your best request wording somewhere you can reuse. Good prompts are tools; keep them.</li>
+</ol></div>
+<div class="mistakes"><h3>Common mistakes in this module</h3><ul>
+<li>Asking for a whole app, then being unable to explain or fix any part of it.</li>
+<li>Using placeholder values, so neither you nor the assistant can check the result.</li>
+<li>Accepting code you cannot follow because asking again feels like losing face. It is the opposite.</li>
+<li>Pasting real passwords, keys, or private data into a prompt for context. Describe the shape; invent the values.</li>
+</ul></div>
+<div class="takeaway"><p>Module 3 checklist</p><ul>
+<li>My requests state goal, example inputs, expected output, and my level.</li>
+<li>I build in small pieces and explain each back before the next.</li>
+<li>I shrink any answer that is too big to follow, without hesitation.</li>
+</ul></div>
+<p class="links">Useful next: <a href="https://thetoolstackreviews.com/tools/replit.html">Replit tool page</a> · <a href="https://thetoolstackreviews.com/ai-prompt-checklist.html">Prompt checklist</a></p>
+</article>
+
+<article class="module" id="module-4">
+<p class="step">Module 4 of 5</p>
+<h2>How do you read and test code before you trust it?</h2>
+<figure><img src="images/replit-section.webp" alt="A person working carefully on a laptop at a desk by a window at night" width="1600" height="896" loading="lazy"><figcaption>Illustrative image: checking work carefully before running it. It is not a screenshot of any tool.</figcaption></figure>
+<div class="outcomes"><p>By the end of this module you can:</p><ul>
+<li>Read generated code line by line and spot the lines that deserve extra caution.</li>
+<li>Write simple test cases — input, expected output — before you run anything.</li>
+<li>Keep a safe copy to return to, and test on harmless data first, every time.</li>
+</ul></div>
+<p>"It ran without errors" is the most misleading sentence in beginner coding. Code can run perfectly and still compute the wrong answer, save the wrong thing, or quietly do something you never asked for. Professional developers know this, which is why they review and test code written by people they trust. Generated code deserves at least the same respect. This module gives you a review-and-test routine small enough to actually use, every time, without turning a hobby into paperwork.</p>
+<h3>Read first, especially the dangerous verbs</h3>
+<p>Before running generated code, read every line and ask what it does in plain words. You do not need to understand every symbol; you need to understand the actions. Slow down for the dangerous verbs: delete, remove, overwrite, send, upload, connect, pay, and anything mentioning passwords, keys, or tokens. Ask yourself three questions. What does this change? Where does data go? Can I undo it? If you cannot answer for a line, ask the assistant to explain that line before you run anything — and if the explanation still does not make sense, do not run it. Code you cannot explain is code you do not control, whatever it promises. This is also where secrets get protected: if generated code contains a place to paste an API key or password directly into a file others might see, stop. That is not how secrets are stored, and learning the proper way comes before using the feature.</p>
+<h3>Test with answers you already know</h3>
+<p>Testing, at beginner scale, is one habit: decide the expected output before you run the code, using inputs whose answers you can work out by hand. Three cases cover most small features: a normal case, an edge case like zero or an empty field, and a "wrong" case like text where a number belongs. Write them down — input, expected, actual — and only trust the feature when all three agree. When one disagrees, you have found a bug on your terms, with a small example you can show the assistant: "For a bill of 84 and 15 percent I expected 12.6 and got 99. Here is the function. What is wrong?" That question gets a useful answer. "It does not work" does not.</p>
+<h3>Harmless data and a way back</h3>
+<p>Always test on data you can afford to lose: made-up names, sample numbers, a copy of a file rather than the original. Never let new code loose on your only copy of anything, and never test with real passwords, payment details, or other people's information. Keep a way back, too: before a big change, save a copy of the working version with the date in its name, or learn your tool's version history. Beginners imagine professionals never break things. In reality professionals break things constantly — they just arrange to notice quickly and recover easily. Your copies and test cases are the beginner version of exactly that arrangement.</p>
+<div class="example"><span class="label">Fictional worked example</span>
+<h3>Worked example: three tests catch two bugs</h3>
+<p>Continuing the fictional tip calculator from Module 3, suppose the assistant returns:</p>
+<pre>function tipAmount(bill, percent) {
+  return bill + percent;
+}</pre>
+<p>Your written tests: bill 84, percent 15, expect 12.6 — actual 99, fail. Bill 50, percent 0, expect 0 — actual 50, fail. Bill 0, percent 20, expect 0 — actual 20, fail. Three small tests expose the bug completely: the function adds instead of taking a percent. After the fix to <code>return bill * percent / 100;</code>, all three pass. Notice that no test needed real money, real accounts, or any secret — made-up numbers did the whole job, safely.</p></div>
+<div class="practice"><h3>Practice step by step</h3><ol>
+<li>Take your practice project from Modules 2 and 3. Save a dated copy of the working version first.</li>
+<li>Read through the code once, marking any line that deletes, sends, connects, or touches passwords or keys. Get explanations for anything unclear.</li>
+<li>Write three test cases: normal, edge, and wrong input, each with the output you expect.</li>
+<li>Run each test on made-up data only, and record expected versus actual.</li>
+<li>Fix what disagrees, one issue at a time, re-running all three tests after each fix.</li>
+</ol></div>
+<div class="mistakes"><h3>Common mistakes in this module</h3><ul>
+<li>Trusting code because it ran, without checking the output against an expectation.</li>
+<li>Testing on real data, real accounts, or the only copy of a file.</li>
+<li>Running code with dangerous verbs you have not read, because it "looked standard."</li>
+<li>Pasting a real API key or password into generated code to make a test pass. Never do this; use made-up values and learn proper secret storage first.</li>
+</ul></div>
+<div class="takeaway"><p>Module 4 checklist</p><ul>
+<li>I read generated code before running it, and I can explain its actions.</li>
+<li>I test normal, edge, and wrong inputs against expected outputs.</li>
+<li>I test on harmless data and keep a dated copy to return to.</li>
+</ul></div>
+<p class="links">Useful next: <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">Beginner coding tools guide</a> · <a href="https://thetoolstackreviews.com/compare-tools.html">Compare tools side by side</a></p>
+</article>
+
+<article class="module" id="module-5">
+<p class="step">Module 5 of 5</p>
+<h2>What small project should you build first?</h2>
+<figure><img src="images/lovable-section.webp" alt="A person planning a project at a desk with a laptop in warm evening light" width="1600" height="686" loading="lazy"><figcaption>Illustrative image: planning a small project before building it. It is not a screenshot of any tool.</figcaption></figure>
+<div class="outcomes"><p>By the end of this module you can:</p><ul>
+<li>Choose a first project that is useful, finishable in a weekend, and safe to experiment on.</li>
+<li>Cut a project down to three core features and build only those, in a sensible order.</li>
+<li>Show the result to one person and turn their reaction into your next learning step.</li>
+</ul></div>
+<p>Everything in this path points at one moment: a small thing you built, working, that you can explain. Not a course completed, not a tool mastered — a finished project. Choosing it well matters more than building it quickly. Too large, and you will abandon it and quietly conclude that coding is not for you, when the real problem was scope. Too trivial, and you learn nothing you did not already know. The sweet spot is a project you will actually use, sized so that a weekend of short sessions can finish it.</p>
+<h3>Choosing something useful and finishable</h3>
+<p>Good first projects share three traits. They are personal: a start page with your links, a calculator for something you compute often, a to-do list that saves in the browser, a page for a club, class, or small business you know. Personal projects keep motivation alive because the user is real. They are small: you can describe the whole thing in two sentences without the word "and" appearing five times. And they are safe: no payments, no other people's private data, no passwords or keys, nothing that breaks something important if it goes wrong. If your idea needs accounts or payments, shrink it until it does not — a local version that only you use teaches the same core skills without the risk.</p>
+<h3>Three core features, built in order</h3>
+<p>Write down every feature you can imagine, then circle the three without which the project is pointless. Those are your build list; everything else goes on a "later" list you are allowed to ignore. Build in the order a user experiences them: first the page or screen exists, then the main action works, then the result is shown or saved. Use Module 3 requests for each piece and Module 4 tests after each piece, so the project is never broken in more than one place at a time. When — not if — you get stuck, shrink the piece you are asking about before you change tools or restart. Most stuck moments are really scope moments wearing a disguise.</p>
+<h3>Finish, show, and write it down</h3>
+<p>Finished means the three core features work and you have tested them, not that the project is perfect. At that point, show it to one person — ideally someone who would actually use it — and watch without helping. Their first question or first confusion is the most honest feedback you will ever get, and it tells you what to learn next far better than any syllabus. Finally, write a short note: what you built, what surprised you, what you would do differently. That note is your real proof. It proves the learning happened, and rereading it before your second project will save you from repeating your first project's mistakes.</p>
+<div class="example"><span class="label">Fictional worked example</span>
+<h3>Worked example: a weekend project, scoped honestly</h3>
+<p>Sam is a fictional learner who wants "an app for my running club." Scoped down, version one is a single page with three core features: it shows the next three run dates, a button adds a runner's first name to a list stored only in the browser, and a clear button empties the list. No accounts, no payments, no real personal data beyond first names Sam invents for testing. Saturday: the page and dates. Sunday morning: the add-name button, tested with made-up names, including an empty field. Sunday afternoon: the clear button, three tests, then Sam shows a clubmate, whose first question — "can it show the meeting place?" — becomes the first item on the later list. Project finished, explained, and already pointing at what to learn next.</p></div>
+<div class="practice"><h3>Practice step by step</h3><ol>
+<li>List three project ideas you would personally use. Cross out any that need payments, accounts, or other people's private data.</li>
+<li>Pick one and write its three core features. Put everything else on a "later" list.</li>
+<li>Build feature one with a Module 3 request; test it with Module 4 cases before moving on.</li>
+<li>Repeat for features two and three, keeping a dated copy before each big change.</li>
+<li>Show the finished project to one person, note their first question, and write your short build note.</li>
+</ol></div>
+<div class="mistakes"><h3>Common mistakes in this module</h3><ul>
+<li>Choosing a project so large that finishing becomes unlikely, then blaming your ability.</li>
+<li>Adding features mid-build instead of parking them on the later list.</li>
+<li>Building with real passwords, keys, payments, or other people's data "to make it realistic." Keep version one local and harmless.</li>
+<li>Never showing anyone, so the project never gets the feedback that directs your next step.</li>
+</ul></div>
+<div class="takeaway"><p>Module 5 checklist</p><ul>
+<li>My project is useful, weekend-sized, and safe to experiment on.</li>
+<li>I built three core features and parked the rest for later.</li>
+<li>I showed it to one person and wrote down what I learned.</li>
+</ul></div>
+<p class="links">Useful next: <a href="https://thetoolstackreviews.com/tools/bolt-new.html">Bolt.new tool page</a> · <a href="https://thetoolstackreviews.com/tools/lovable.html">Lovable tool page</a></p>
+</article>
 </div></section>
+
 <section class="alt"><div class="wrap"><h2>How far have you got?</h2>
 <p class="lead">Tick each module only after you have done its practice step. Honest ticks are the point — this checklist is for you, not for us.</p>
 <div class="check"><div class="bar" role="progressbar" aria-label="Path progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barWrap"><i id="barFill"></i></div>
-<p id="progressText" aria-live="polite">0 of 5 modules done (0%).</p><label><input type="checkbox" class="done" value="1"><span>Module 1: What can AI coding assistants do, and where do they fail? — including the practice step</span></label><label><input type="checkbox" class="done" value="2"><span>Module 2: Which beginner-friendly tool should you try first? — including the practice step</span></label><label><input type="checkbox" class="done" value="3"><span>Module 3: How do you ask for code you can actually understand? — including the practice step</span></label><label><input type="checkbox" class="done" value="4"><span>Module 4: How do you read and test code before you trust it? — including the practice step</span></label><label><input type="checkbox" class="done" value="5"><span>Module 5: What small project should you build first? — including the practice step</span></label>
+<p id="progressText" aria-live="polite">0 of 5 modules done (0%).</p>
+<label><input type="checkbox" class="done" value="1"><span>Module 1: What can AI coding assistants do, and where do they fail? — including the practice step</span></label>
+<label><input type="checkbox" class="done" value="2"><span>Module 2: Which beginner-friendly tool should you try first? — including the practice step</span></label>
+<label><input type="checkbox" class="done" value="3"><span>Module 3: How do you ask for code you can actually understand? — including the practice step</span></label>
+<label><input type="checkbox" class="done" value="4"><span>Module 4: How do you read and test code before you trust it? — including the practice step</span></label>
+<label><input type="checkbox" class="done" value="5"><span>Module 5: What small project should you build first? — including the practice step</span></label>
 <button class="btn ghost" id="resetProgress" type="button">Reset progress</button></div>
 </div></section>
-<section><div class="wrap"><div class="note"><h2>How can students use AI coding help honestly?</h2><p>Use AI to explain concepts, review your code and suggest where a bug might be — then write the fix yourself. Submitting AI-written code as your own coursework breaks most school and university rules; follow your institution&#x27;s policy. If you cannot explain a line, you have not learned it yet.</p>
+
+<section><div class="wrap"><div class="note"><h2>How can students use AI coding help honestly?</h2>
+<p>Use AI to explain concepts, review your code and suggest where a bug might be — then write the fix yourself. Submitting AI-written code as your own coursework breaks most school and university rules; follow your institution's policy. If you cannot explain a line, you have not learned it yet.</p>
 <p><a class="btn" href="https://thetoolstackreviews.com/learn.html">Back to the Learn hub</a> <a class="btn ghost" href="https://thetoolstackreviews.com/ai-basics.html">AI Basics</a></p></div></div></section>
-<section class="alt"><div class="wrap"><h2>What path should you take next?</h2><p class="lead">Keep the momentum going with a related path, or return to the Learn hub to choose by goal. Each path is free to start, built from short modules with practice steps, and honest about what is free and what is not.</p><p><a class="btn ghost" href="prompting-well.html">Prompting Well</a> <a class="btn ghost" href="free-tools-starter.html">Free Tools Starter</a> <a class="btn" href="https://thetoolstackreviews.com/learn.html">All learning paths</a></p></div></section>
-<section class="faq"><div class="wrap"><h2>What questions do learners ask most?</h2><details><summary>Do I need to know how to code before starting?</summary><p>No. This path assumes you are a beginner. It teaches you to ask for explanations, read code before running it, and test in small steps, so the AI helps you learn instead of replacing the learning.</p></details><details><summary>Is AI-generated code safe to use?</summary><p>Not automatically. Read it first, test it on harmless data, and be careful with anything involving passwords, payments or deleting files. If you do not understand a line, ask for an explanation before you run it.</p></details><details><summary>Can students use AI for coding assignments?</summary><p>For learning — explanations, debugging hints, reviewing your own code — usually yes, but your school or university policy decides. Submitting AI-written code as your own work is not honest use.</p></details><details><summary>Is there a certificate or exam at the end?</summary><p>No. ToolStack Reviews does not issue certificates or run exams. You finish with one small project you built and can explain.</p></details></div></section>
+
+<section class="alt"><div class="wrap"><h2>What path should you take next?</h2>
+<p class="lead">Keep the momentum going with a related path, or return to the Learn hub to choose by goal. Each path is free to start, built from short modules with practice steps, and honest about what is free and what is not.</p>
+<p><a class="btn ghost" href="https://thetoolstackreviews.com/prompting-well.html">Prompting Well</a> <a class="btn ghost" href="https://thetoolstackreviews.com/free-tools-starter.html">Free Tools Starter</a> <a class="btn" href="https://thetoolstackreviews.com/learn.html">All learning paths</a></p></div></section>
+
+<section class="faq"><div class="wrap"><h2>What questions do learners ask most?</h2>
+<details><summary>Do I need to know how to code before starting?</summary><p>No. This path assumes you are a beginner. It teaches you to ask for explanations, read code before running it, and test in small steps, so the AI helps you learn instead of replacing the learning.</p></details>
+<details><summary>Is AI-generated code safe to use?</summary><p>Not automatically. Read it first, test it on harmless data, and be careful with anything involving passwords, payments or deleting files. If you do not understand a line, ask for an explanation before you run it.</p></details>
+<details><summary>Can students use AI for coding assignments?</summary><p>For learning — explanations, debugging hints, reviewing your own code — usually yes, but your school or university policy decides. Submitting AI-written code as your own work is not honest use.</p></details>
+<details><summary>Is there a certificate or exam at the end?</summary><p>No. ToolStack Reviews does not issue certificates or run exams. You finish with one small project you built and can explain.</p></details>
+</div></section>
 </main>
 <footer><div class="wrap"><p><strong>ToolStack Reviews</strong> — honest AI tool reviews, guides and free templates.</p>
 <p>By Nuwan Janaka · Founder &amp; Editor. ToolStack Reviews does not issue certificates.</p>
@@ -107,5 +352,7 @@ try{var saved=JSON.parse(localStorage.getItem(KEY)||'[]');boxes.forEach(function
 boxes.forEach(function(b){b.addEventListener('change',function(){save();render();});});
 document.getElementById('resetProgress').addEventListener('click',function(){boxes.forEach(function(b){b.checked=false;});save();render();});
 render();})();
-</script><script src="share.js" defer></script>
-</body></html>
+</script>
+<script src="share.js" defer></script>
+</body>
+</html>

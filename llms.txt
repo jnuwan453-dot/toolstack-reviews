@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 199 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 204 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -82,3 +82,8 @@
 - [Stirling-PDF](https://thetoolstackreviews.com/tools/stirling-pdf.html): 100+ PDF tools run locally or self-hosted; free manual tools, Team $1/user/month, checked 24 December 2026.
 - [Bitwarden](https://thetoolstackreviews.com/tools/bitwarden.html): Free password manager, unlimited passwords and devices; Premium $19.80/year, checked 24 December 2026.
 - [KDE Connect](https://thetoolstackreviews.com/tools/kde-connect.html): Free phone-to-PC link over home Wi-Fi, no account; non-AI everyday tool, checked 24 December 2026.
+- [OBS Studio](https://thetoolstackreviews.com/tools/obs-studio.html): Free open-source screen recording and live streaming, no watermark; non-AI everyday tool, checked 24 December 2026.
+- [HandBrake](https://thetoolstackreviews.com/tools/handbrake.html): Free open-source video compressor and converter, no watermark or paid tier; non-AI everyday tool, checked 24 December 2026.
+- [LosslessCut](https://thetoolstackreviews.com/tools/losslesscut.html): Free open-source video trimmer that cuts without re-encoding; optional paid store builds, checked 24 December 2026.
+- [scrcpy](https://thetoolstackreviews.com/tools/scrcpy.html): Free open-source Android mirroring and control from your computer, no root; non-AI everyday tool, checked 24 December 2026.
+- [Immich](https://thetoolstackreviews.com/tools/immich.html): Free open-source self-hosted photo and video library; no free cloud, you run the server, checked 24 December 2026.

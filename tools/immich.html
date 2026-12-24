@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://cdn.onesignal.com"><link rel="preconnect" href="https://groot.mailerlite.com"><link rel="preconnect" href="https://accounts.google.com">
+<link rel="preload" as="image" href="../images/immich/hero.webp" fetchpriority="high">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Immich: Free Self-Hosted Google Photos Alternative</title>
+<meta name="description" content="Immich is a free, open-source, self-hosted Google Photos alternative. No free cloud: you run and back up your own server. Facts and pricing checked 24 December 2026.">
+<meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://thetoolstackreviews.com/tools/immich.html"><link rel="stylesheet" href="../styles.css"><link rel="icon" href="../favicon.svg">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ToolStack Reviews"><meta property="og:title" content="Immich: Free Self-Hosted Google Photos Alternative"><meta property="og:description" content="Everyday free tool with honest machine-learning search inside. You run the server — no free cloud. Checked 24 December 2026."><meta property="og:url" content="https://thetoolstackreviews.com/tools/immich.html"><meta property="og:image" content="https://thetoolstackreviews.com/images/immich/hero.webp">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Immich: Your Photos, Your Server, No Free Cloud"><meta name="twitter:description" content="Free AGPL-3.0 self-hosted photo library. You run and back up the server. Checked 24 December 2026."><meta name="twitter:image" content="https://thetoolstackreviews.com/images/immich/hero.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thetoolstackreviews.com/"},{"@type":"ListItem","position":2,"name":"Categories","item":"https://thetoolstackreviews.com/categories.html"},{"@type":"ListItem","position":3,"name":"Free Everyday Tools","item":"https://thetoolstackreviews.com/categories/free-everyday-tools.html"},{"@type":"ListItem","position":4,"name":"Immich","item":"https://thetoolstackreviews.com/tools/immich.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Immich free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Immich is free and open source under the AGPL-3.0 license, checked 24 December 2026, with every feature included and nothing behind a paywall. Optional one-time supporter keys cost $25 for one user or $100 for a family/server and unlock no extra features. You still pay for your own server, storage, electricity, and backups."}}, {"@type": "Question", "name": "Is Immich an AI tool?", "acceptedAnswer": {"@type": "Answer", "text": "Immich is listed here as an everyday free tool, not an AI product, but it does honestly include machine learning inside: smart search by description, face grouping, and text recognition in images. That machine learning runs on your own server, not in a vendor cloud, and it can be switched off on small hardware, at the cost of losing smart search and face grouping."}}, {"@type": "Question", "name": "Does Immich give me free cloud storage?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no free Immich cloud and no official hosted version that runs it for you. Immich is self-hosted software: you run the server on hardware you own or rent, you keep it updated, and you are responsible for backing it up. An optional FUTO Backups cloud backup service was in beta in December 2026 and was announced to become paid in January 2027."}}, {"@type": "Question", "name": "What do I need to run Immich?", "acceptedAnswer": {"@type": "Answer", "text": "You need a Linux machine or NAS that can run Docker Compose, with at least 6 GB of RAM and 2 CPU cores as a floor and 8 GB of RAM and 4 cores recommended, plus enough disk space for your library and its previews. With only 4 GB of RAM, Immich can run with machine learning disabled. You also need a separate backup plan before you trust it with your only copies."}}, {"@type": "Question", "name": "Is Immich a good Google Photos alternative?", "acceptedAnswer": {"@type": "Answer", "text": "For people willing to run a server, Immich is the closest self-hosted Google Photos alternative: automatic phone backup, a fast timeline, albums, sharing, a map, face grouping, and search by description, all on hardware you control. It is not a drop-in replacement for people who want one-click cloud storage with no server to maintain or back up."}}, {"@type": "Question", "name": "What happens if my Immich server dies?", "acceptedAnswer": {"@type": "Answer", "text": "That depends entirely on your backups, because Immich itself is not a backup. Follow the 3-2-1 rule: keep three copies of your photos, on two different types of storage, with one copy off-site, and back up the Immich database as well as the photo files. Prove that you can restore before you delete originals from your phone or cloud account."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Immich","applicationCategory":"MultimediaApplication","operatingSystem":"Self-hosted server (Linux/Docker) with Android and iOS apps","url":"https://immich.app/","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<style>
+.section-photo{margin:30px 0 6px;border-radius:24px;overflow:hidden;box-shadow:0 20px 55px rgba(4,40,38,.28)}
+.section-photo img{width:100%;height:auto;display:block}
+.photo-caption{font-size:.88rem;color:#667085;margin:8px 2px 20px}
+.hero-v2{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(3,32,32,.45);margin-top:18px;background:#04201f}
+.hero-v2 img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,5vw,64px);max-width:66%;background:linear-gradient(90deg,rgba(3,26,26,.90),rgba(3,26,26,.50) 58%,transparent)}
+.hero-pill{display:inline-block;width:fit-content;background:linear-gradient(90deg,#f5c451,#ffd97a);color:#3a2a00;font-weight:800;letter-spacing:.08em;font-size:.78rem;padding:8px 14px;border-radius:999px;text-transform:uppercase;line-height:1.4;max-width:100%}
+.hero-overlay h1{color:#fff;font-size:clamp(2rem,5.2vw,4.2rem);line-height:1.02;margin:18px 0 14px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero-overlay p{color:#e6f5f1;font-size:clamp(1rem,1.7vw,1.3rem);line-height:1.5;margin:0;max-width:34rem}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-stats span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);color:#fff;padding:9px 14px;border-radius:999px;font-weight:700;font-size:.92rem;line-height:1.35}
+.premium-card{background:linear-gradient(145deg,#04201f,#0b4f4a);color:#eaf7f3;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 22px 55px rgba(4,60,55,.32)}
+.premium-card h2{color:#fff;margin-top:0}.premium-card p{color:#eaf7f3}.premium-card a{color:#f5c451}
+.verdict{background:linear-gradient(145deg,#ecfdf5,#fff);border:1px solid #6ee7b7;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(6,95,70,.14)}
+.warning-card{background:linear-gradient(145deg,#fff7ed,#fff);border:2px solid #f97316;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(154,52,18,.18)}
+.warning-card h2{margin-top:0}
+.nonai-banner{background:linear-gradient(90deg,#fff7d6,#fff);border:1px solid #f5c451;border-radius:16px;padding:16px 20px;margin:18px 0;font-weight:600}
+@media(max-width:700px){.hero-overlay{max-width:100%;justify-content:flex-end;padding:22px;background:linear-gradient(0deg,rgba(3,26,26,.93),rgba(3,26,26,.25) 62%,transparent)}.hero-v2 img{aspect-ratio:4/5;object-position:70% center}.hero-overlay h1{font-size:2rem}.hero-overlay p{font-size:1rem}.hero-stats{gap:8px;margin-top:16px}.hero-stats span{font-size:.84rem;padding:7px 11px}.hero-pill{font-size:.7rem}}
+</style></head>
+<body><header class="site-header"><div class="container header-inner"><a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a><nav class="main-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../categories.html">Categories</a><a href="../tools.html">Tools Directory</a><a href="../best-tools.html">Best Tools</a><a href="../comparisons.html">Comparisons</a><a href="../deals.html">Deals</a><a href="../tool-finder.html">Tool Finder</a><a href="../about.html">About</a></nav></div></header>
+<main><article>
+<div class="container"><div class="hero-v2"><img src="../images/immich/hero.webp" srcset="../images/immich/hero-480w.webp 480w, ../images/immich/hero-800w.webp 800w, ../images/immich/hero.webp 2048w" sizes="(max-width: 700px) 92vw, 1100px" alt="Smartphone with a family photo gallery beside a glowing home server on a desk at dusk, framed family photos on the wall" width="2048" height="1152" fetchpriority="high"><div class="hero-overlay"><span class="hero-pill">Everyday free tool · Self-hosted · You run the server</span><h1>Your photos. Your server. No free cloud.</h1><p>Immich is the free Google Photos alternative you host yourself — automatic phone backup, albums, and smart search on hardware you control. There is no one-click cloud, and that is the honest catch.</p><div class="hero-stats"><span>Free · AGPL-3.0 open source</span><span>About 123.7k GitHub stars</span><span>v4.0.1 · 21 December 2026</span></div></div></div><p class="photo-caption">Illustrative photo, not a screenshot of Immich.</p></div>
+<div class="container"><p style="margin:14px 0 0"><a href="../categories/free-everyday-tools.html">← Free Everyday Tools</a></p></div>
+<section style="padding-top:18px"><div class="container"><div class="prose" style="padding-top:0">
+<div class="nonai-banner">Honest label: Immich is listed here as an <strong>everyday free tool, not an AI product</strong> — but it does include machine learning inside, and we will not hide that. Its smart search by description, face grouping, and text recognition in images are machine-learning features. The difference that matters is where they run: on <strong>your own server</strong>, not in a vendor cloud. You can also switch machine learning off on small hardware, losing smart search and face grouping.</div>
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Google Photos is effortless, and that effortlessness is exactly what you rent: your family library lives on someone else's computers, under someone else's rules, for a monthly fee that grows with your memories. Immich offers the other bargain. It is a free, open-source photo and video library that recreates the Google Photos experience — automatic phone backup, a fast scrolling timeline, albums, sharing, a map, memories, face grouping, and search by description — on a server in your own home or on hardware you rent and control. For the right person, that control is priceless. For the wrong person, it is a second job. This page will help you tell which person you are before you move a single photo.</p>
+<p class="last-updated" style="margin:0 0 18px">By Nuwan Janaka · Founder &amp; Editor · Updated 24 December 2026 · Pricing checked 24 December 2026 · Research-based profile from the official Immich site, documentation, and GitHub repository · <a href="https://thetoolstackreviews.com/affiliate-disclosure.html">Affiliate disclosure</a></p>
+
+<div class="warning-card"><h2>Advanced warning: read this before you fall in love with Immich</h2>
+<p><strong>Immich is not one-click cloud storage, and it is not for beginners who want photos to simply be handled.</strong> There is no free Immich cloud and no official hosted version quietly running it for you. You must run your own server — typically Docker Compose on a Linux machine or NAS with at least 6 GB of RAM (8 GB recommended) — keep it updated, make it reachable for your phones, and fix it when something breaks. If that sentence already sounds like too much, stop here and keep paying for cloud storage; there is no shame in that, and your photos will be safer for it.</p>
+<p>Most importantly, <strong>Immich is not a backup</strong>. If your server's disk dies, is stolen, or burns, and it held your only copies, your library is gone. Before you trust Immich with anything irreplaceable, set up the <strong>3-2-1 backup rule</strong>: three copies of your photos, on two different types of storage, with one copy off-site — and back up the Immich database alongside the photo files, because albums, people, and sharing live there. A mirrored RAID array is not a backup; it only protects against one kind of disk failure. Prove that you can actually restore, and only then consider deleting originals from your phone or canceling a cloud plan.</p></div>
+
+<div class="key-takeaways" style="margin:0 0 18px"><h2>Key Takeaways</h2><ul>
+<li>Immich is a <strong>free, AGPL-3.0 open-source, self-hosted Google Photos alternative</strong> — about 123.7k GitHub stars, with v4.0.1 released 21 December 2026, checked 24 December 2026.</li>
+<li><strong>You run the server. There is no free cloud</strong> and no official hosted version; this is an advanced tool, not one-click storage.</li>
+<li>It honestly includes <strong>machine learning inside</strong> — smart search, face grouping, and text recognition — running on your server, and it can be switched off.</li>
+<li>Optional one-time <strong>supporter keys ($25 per user / $100 per family-server) unlock nothing</strong>; every feature is already free.</li>
+<li><strong>Immich is not a backup:</strong> follow the 3-2-1 rule and prove your restore works before deleting originals anywhere.</li></ul></div>
+<p><a class="btn" href="https://immich.app/" rel="noopener">Visit Immich →</a> <a class="btn" href="https://github.com/immich-app/immich" rel="noopener">View on GitHub →</a></p>
+
+<h2>What is Immich?</h2>
+<p>Immich is a self-hosted photo and video management system built to feel like Google Photos while living on your own hardware. A server component runs on your Linux machine, NAS, or rented server; native Android and iOS apps back up your camera roll automatically; and a web app gives you the timeline, albums, search, map, and sharing you would expect from a modern photo service. Each family member can have their own account and library, partners can share with each other, and albums can be shared by link, including guest uploads for events.</p>
+<p>The project is large and actively developed: about 123.7k stars on GitHub (immich-app/immich) when checked on 24 December 2026, AGPL-3.0 licensed, with a full-time core team backed by FUTO. Version 4.0.0 arrived on 18 December 2026 and the v4.0.1 bug-fix release followed on 21 December 2026, which tells you two things at once: development is fast and serious, and you should expect to keep up with updates, including occasional breaking changes that need your attention.</p>
+
+<figure class="section-photo"><img src="../images/immich/family.webp" srcset="../images/immich/family-480w.webp 480w, ../images/immich/family-800w.webp 800w, ../images/immich/family.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Family on a sofa looking at a tablet photo gallery together, home server glowing on a shelf behind them" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative photo, not a screenshot. The Immich promise: the family timeline feels like a cloud service, while the server sits in your own home.</p>
+
+<h2>What can Immich do?</h2>
+<p>The everyday experience is the Google Photos checklist, done on your hardware. Phones back up new photos and videos automatically in the background, duplicates are skipped, and the library is laid out as a fast timeline you can scroll by year and month. Albums, favorites, archives, a world map of where photos were taken, memories, and shared and partner albums cover how families actually use a photo library, and external libraries let you index folders you already have instead of copying everything into a new place.</p>
+<p>Search is where the honest machine-learning disclosure matters. Immich can find photos by description — the classic example is searching for a dog on a beach without ever tagging it — group faces into people you can name and merge, and find text inside screenshots and documents. All of that processing happens in Immich's machine-learning service on your own server, so your family's faces are not being analyzed in a vendor's cloud. It is also genuinely optional: on a small machine with only 4 GB of RAM you can disable machine learning entirely, and Immich still works as a backup and timeline tool, just without the smart features that make it feel magical.</p>
+<p>Under the hood, expect a real server stack rather than a single small app: the recommended Docker Compose setup runs the Immich server, the machine-learning service, a cache, and a PostgreSQL database. That is normal for a tool of this ambition, but it is why the warning at the top of this page exists. Plan on a 64-bit Linux host with at least 6 GB of RAM and 2 CPU cores, 8 GB and 4 cores recommended, fast storage for the database, and enough disk for your library plus its thumbnails and previews.</p>
+
+<h2>What are Immich's pros and cons?</h2>
+<h3>Pros</h3><ul>
+<li><strong>Truly free, everything included:</strong> AGPL-3.0 open source with no paywalled features, checked 24 December 2026; supporter keys are optional and unlock nothing.</li>
+<li><strong>Closest Google Photos feel:</strong> automatic phone backup, timeline, albums, sharing, map, memories, and face grouping in one library.</li>
+<li><strong>Your hardware, your rules:</strong> originals stay on storage you control, and machine learning runs on your server, not a vendor cloud.</li>
+<li><strong>Huge, active project:</strong> about 123.7k GitHub stars and a full-time team; v4.0.1 shipped 21 December 2026.</li>
+<li><strong>Family-ready:</strong> separate accounts, partner sharing, shared albums, and guest upload links.</li>
+<li><strong>No subscription creep:</strong> your costs are hardware, disks, and electricity, not a per-gigabyte rent that rises forever.</li></ul>
+<h3>Cons</h3><ul>
+<li><strong>You are the cloud company now:</strong> installation, updates, remote access, and troubleshooting are your job; it is not one-click.</li>
+<li><strong>Not a backup:</strong> one server holding the only copies is a single point of failure; 3-2-1 backups are mandatory, not optional.</li>
+<li><strong>Real hardware needs:</strong> 6 GB of RAM minimum, 8 GB recommended, plus disks that grow with your library.</li>
+<li><strong>Fast-moving software:</strong> frequent releases and occasional breaking changes reward people who read release notes.</li>
+<li><strong>Machine learning needs resources:</strong> smart search and faces are the first things you lose on underpowered hardware.</li>
+<li><strong>Remote access is on you:</strong> reaching your library safely from outside your home takes deliberate setup.</li></ul>
+
+<div class="premium-card"><h2>How much does Immich cost in 2026?</h2>
+<p>The software is <strong>free</strong>, checked 24 December 2026: AGPL-3.0 open source, every feature included, nothing behind a paywall. If you want to support development, optional one-time supporter keys cost <strong>$25 for one user or $100 for a family/server</strong> — and the project is explicit that they <strong>unlock nothing</strong> beyond supporter status. That honesty is refreshing, but do not mistake a $0 license for a $0 library: you pay for the computer or NAS, the disks, the electricity, replacement drives over the years, and whatever you use for off-site backup.</p>
+<p>One newer cost to know about: FUTO Backups, an optional cloud backup service built into Immich, was in public beta in December 2026 and was announced to become paid in mid-to-late January 2027, starting at a $3 monthly minimum with 500 GB included and $6.50 per additional terabyte. It is a backup option, not a hosted Immich, and it does not change the core bargain: the library software is free, the server is yours, and the responsibility is yours.</p>
+</div>
+
+<figure class="section-photo"><img src="../images/immich/backup.webp" srcset="../images/immich/backup-480w.webp 480w, ../images/immich/backup-800w.webp 800w, ../images/immich/backup.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Home desk at night with a NAS server, two external backup drives, and a laptop showing a photo gallery" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative photo, not a screenshot. The unglamorous half of self-hosting: a second and third copy of your library, kept somewhere else.</p>
+
+<div class="verdict"><h2>Is Immich worth it?</h2>
+<p>For a technically comfortable person or family, yes — emphatically. Immich is the rare free tool that does not feel like a compromise: the phone backup, timeline, albums, sharing, face grouping, and search-by-description experience is the closest thing to Google Photos that runs on your own hardware, the code is AGPL-3.0 open source, the project is large and actively developed, and the optional supporter keys honestly unlock nothing because nothing is locked. If control over your family's photos matters to you, this is the tool that makes that control livable day to day.</p>
+<p>But the verdict flips completely if you want storage handled for you. Immich asks you to run a server, maintain it, secure remote access, and operate a real 3-2-1 backup system, forever. People who will do those things get a superb library for the cost of hardware. People who will not should keep a cloud plan, because a neglected home server is a worse home for irreplaceable photos than a paid cloud ever was.</p>
+</div>
+
+<h2>Who is Immich best for, and who should skip it?</h2>
+<p><strong>Best for:</strong> technically comfortable users and families who already run, or genuinely want to run, a home server or NAS; people leaving Google Photos or iCloud over cost, privacy, or control; photographers and parents with large libraries who feel per-gigabyte rent most; and households happy to trade an afternoon of setup and a little monthly maintenance for a library nobody can reprice or lock them out of.</p>
+<p><strong>Skip it if:</strong> you want one-click cloud storage, you have no machine that can stay on and hold your library, you know you will not maintain updates and backups, or the photos are irreplaceable and no proven second and third copy exists yet. In those cases, a paid cloud library is not a failure of principle — it is the safer choice, and you can revisit Immich when the server and backup side of your life is ready.</p>
+
+<h2>What are the best Immich alternatives?</h2>
+<p>The obvious alternative is staying with a cloud library such as Google Photos or iCloud Photos: zero server work, polished apps, and storage that simply exists, in exchange for a subscription that grows with your library and originals that live under a vendor's terms. Honestly compared, the cloud wins on effortlessness every time, and Immich wins on control, long-term cost shape, and keeping machine learning on your own hardware. Neither answer is wrong; they are answers for different people.</p>
+<p>Among self-hosted options, PhotoPrism is the other name most people weigh: also open source and server-based, with a different balance of features and a stronger focus on organizing an existing folder library. Immich is generally the closer match to the Google Photos phone-backup experience, which is why it leads this page. Whichever self-hosted route you choose, the warning travels with you: the software may be free, but the server, the disks, and the 3-2-1 backups are yours.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is Immich free?</h3><p>Yes. Immich is free and open source under the AGPL-3.0 license, checked 24 December 2026, with every feature included and nothing behind a paywall. Optional one-time supporter keys cost $25 for one user or $100 for a family/server and unlock no extra features. You still pay for your own server, storage, electricity, and backups.</p>
+<h3>Is Immich an AI tool?</h3><p>Immich is listed here as an everyday free tool, not an AI product, but it does honestly include machine learning inside: smart search by description, face grouping, and text recognition in images. That machine learning runs on your own server, not in a vendor cloud, and it can be switched off on small hardware, at the cost of losing smart search and face grouping.</p>
+<h3>Does Immich give me free cloud storage?</h3><p>No. There is no free Immich cloud and no official hosted version that runs it for you. Immich is self-hosted software: you run the server on hardware you own or rent, you keep it updated, and you are responsible for backing it up. An optional FUTO Backups cloud backup service was in beta in December 2026 and was announced to become paid in January 2027.</p>
+<h3>What do I need to run Immich?</h3><p>You need a Linux machine or NAS that can run Docker Compose, with at least 6 GB of RAM and 2 CPU cores as a floor and 8 GB of RAM and 4 cores recommended, plus enough disk space for your library and its previews. With only 4 GB of RAM, Immich can run with machine learning disabled. You also need a separate backup plan before you trust it with your only copies.</p>
+<h3>Is Immich a good Google Photos alternative?</h3><p>For people willing to run a server, Immich is the closest self-hosted Google Photos alternative: automatic phone backup, a fast timeline, albums, sharing, a map, face grouping, and search by description, all on hardware you control. It is not a drop-in replacement for people who want one-click cloud storage with no server to maintain or back up.</p>
+<h3>What happens if my Immich server dies?</h3><p>That depends entirely on your backups, because Immich itself is not a backup. Follow the 3-2-1 rule: keep three copies of your photos, on two different types of storage, with one copy off-site, and back up the Immich database as well as the photo files. Prove that you can restore before you delete originals from your phone or cloud account.</p>
+<p style="margin-top:24px"><strong>Sources:</strong> official Immich site (immich.app), official documentation (docs.immich.app), and official GitHub repository immich-app/immich (AGPL-3.0 license, v4.0.1 release of 21 December 2026, about 123.7k stars), checked 24 December 2026.</p>
+</div></div></section></article></main>
+<!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
+<div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
+  <div style="margin-bottom:16px;background:linear-gradient(120deg,#082f49,#0891b2 60%,#2dd4bf);border-radius:12px;min-height:150px;display:flex;align-items:center;gap:18px;padding:22px;box-sizing:border-box;overflow:visible"><span style="background:#fff;border-radius:16px;padding:12px;display:inline-flex;flex:0 0 auto"><img src="../images/immich/hero.webp" alt="Immich illustrative image" width="64" height="64" loading="lazy" decoding="async" style="width:64px;height:64px;object-fit:contain;display:block"></span><span style="min-width:0"><span style="display:block;font-size:30px;font-weight:900;line-height:1.15;color:#fff">Your photos. Your server.</span><span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#a5f3fc">IMMICH ON TOOLSTACK REVIEWS</span></span></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
+    <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
+  </div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
+  <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free and unlock the prompts, tools and guides that help you choose the right AI tools — and get more freelance work done.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+  </div>
+  <!-- Google sign-in (alongside the email form below) -->
+  <div class="g-signin" style="margin:18px 0 0">
+    <div id="g-signin-button"></div>
+    <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0;color:#fff"></p>
+    <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox to unlock the free library.</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#a89fd6;font-size:12px;letter-spacing:.08em"><span style="flex:1;border-top:1px solid #3b2d7a"></span>OR JOIN WITH EMAIL<span style="flex:1;border-top:1px solid #3b2d7a"></span></div>
+  <!-- MailerLite form: Master Prompt Library Signup (created by Nuwan 2026-12-14, double opt-in, group Toolstack Reviews) -->
+<div id="mlb2-49898572" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49898572">
+  <div class="ml-form-align-center">
+    <div class="ml-form-embedWrapper embedForm" style="background:transparent;width:100%;max-width:520px">
+      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form" style="padding:0">
+        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/subscribe" data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #4c3a9e;background:#171038;color:#fff;font-size:15px">
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1">
+          <div class="ml-form-embedSubmit" style="margin-top:10px">
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free — open the library</button>
+            <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true">
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display:none">
+        <div class="ml-form-successContent">
+          <h3 style="color:#fff;margin:0 0 6px;font-size:1rem">Almost there!</h3>
+          <p style="color:#d6cdf5;margin:0">Check your inbox and click the confirmation link to open your free library.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function ml_webform_success_49898572() {
+    try {
+      window.top.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    } catch (e) {
+      window.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    }
+  }
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>
+  fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
+</script>
+<!-- /MailerLite form: Master Prompt Library Signup -->
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library — every article on this site stays free to read, no account needed.</div>
+  <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
+</div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_CONFIG = {
+    offer: "ts-library",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninOnCredential(response) {
+    gSigninShowMsg("Almost done — sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../author.html">Author: Nuwan Janaka</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<!--XMAS2026--><style id="xmas-ts">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#0f766e 0 22px,#f97316 22px 44px,#fff7ed 44px 66px,#be123c 66px 88px)}.xmas-badge{position:fixed;bottom:16px;right:16px;z-index:9998;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;padding:9px 15px;border-radius:14px;font:700 13px system-ui;box-shadow:0 10px 28px rgba(154,52,18,.22)}.xmas-dots{position:fixed;top:10px;left:0;right:0;height:14px;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,#f97316 3px,transparent 4px),radial-gradient(circle,#0f766e 3px,transparent 4px),radial-gradient(circle,#eab308 3px,transparent 4px);background-size:90px 14px,90px 14px,90px 14px;background-position:10px 0,40px 4px,70px 0;opacity:.85}@media(max-width:600px){.xmas-badge{display:none}}</style><div class="xmas-dots"></div><div class="xmas-badge">🎄 Merry Christmas from ToolStack</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
+<script src="../share.js" defer></script>
+</body></html>

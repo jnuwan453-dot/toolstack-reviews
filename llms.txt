@@ -87,3 +87,6 @@
 - [LosslessCut](https://thetoolstackreviews.com/tools/losslesscut.html): Free open-source video trimmer that cuts without re-encoding; optional paid store builds, checked 24 December 2026.
 - [scrcpy](https://thetoolstackreviews.com/tools/scrcpy.html): Free open-source Android mirroring and control from your computer, no root; non-AI everyday tool, checked 24 December 2026.
 - [Immich](https://thetoolstackreviews.com/tools/immich.html): Free open-source self-hosted photo and video library; no free cloud, you run the server, checked 24 December 2026.
+- [ChatGPT Sound Generation](https://thetoolstackreviews.com/tools/chatgpt-sound-generation.html): Stereo sound effects, ambience, instrumental music and scripted speech from text in ChatGPT Work and Codex; paid plans only, no songs or voice cloning. Checked 24 December 2026.
+- [Claude 3D Builds](https://thetoolstackreviews.com/tools/claude-3d-builds.html): Describe a physical object and Claude builds a 3D model to test and export as STL, 3MF or STEP; beta on Pro, Max and Ultra. Checked 24 December 2026.
+- [GPT-Ada Voyager](https://thetoolstackreviews.com/tools/gpt-ada-voyager.html): OpenAI's invitation-only Voyager preview model for vetted enterprises; no public price or general release date published. Checked 24 December 2026.

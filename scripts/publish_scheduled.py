@@ -222,8 +222,25 @@ def publish_entry(e, work: Path) -> None:
             else:
                 print(f"WARNING: hero variant missing from payload: "
                       f"{variant.name}")
+        # 1200x630 padded og variant travels too (2026-12-24 audit fix):
+        # og:image points at it, so it must land in the same publish.
+        og_variant = work / "images" / f"{stem}-og-1200x630.webp"
+        if og_variant.exists():
+            shutil.copy(og_variant, ROOT / "images" / og_variant.name)
     else:
         print(f"WARNING: hero image missing from payload: {e['image']}")
+    # PRE-PUBLISH GUARD (2026-12-24 audit permanent fix): fail closed
+    # before sitemap/hub changes if the article head or references carry
+    # any audited defect class (duplicate attrs/meta, missing canonical/
+    # og/twitter, broken refs, og:image not real 1200x630, UK spelling).
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import prepublish_guard
+    guard_problems = prepublish_guard.validate_html(
+        article_text, e["article"], SITE, ROOT)
+    if guard_problems:
+        raise RuntimeError(
+            "pre-publish guard failed for " + e["article"] + ": "
+            + "; ".join(guard_problems))
     # sitemap: append the URL if absent, always with an evidence-based
     # lastmod (the entry's publish date). Hub/category/homepage lastmod
     # moves to the same date because this publish changes those pages.

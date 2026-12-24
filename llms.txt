@@ -90,3 +90,6 @@
 - [ChatGPT Sound Generation](https://thetoolstackreviews.com/tools/chatgpt-sound-generation.html): Stereo sound effects, ambience, instrumental music and scripted speech from text in ChatGPT Work and Codex; paid plans only, no songs or voice cloning. Checked 24 December 2026.
 - [Claude 3D Builds](https://thetoolstackreviews.com/tools/claude-3d-builds.html): Describe a physical object and Claude builds a 3D model to test and export as STL, 3MF or STEP; beta on Pro, Max and Ultra. Checked 24 December 2026.
 - [GPT-Ada Voyager](https://thetoolstackreviews.com/tools/gpt-ada-voyager.html): OpenAI's invitation-only Voyager preview model for vetted enterprises; no public price or general release date published. Checked 24 December 2026.
+
+- [Learn AI Tools Free](https://thetoolstackreviews.com/learn.html): Beginner learning paths for AI tools plus official free courses.
+- [AI Basics for Beginners](https://thetoolstackreviews.com/ai-basics.html): Free step-by-step AI basics path.

@@ -258,12 +258,13 @@
     "article_file": "notion-alternatives.html",
     "hub": "best-tools.html",
     "image": "notion-alternatives-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Shown in chat 2026-12-06 with the rebuilt hook photo (signpost + Obsidian/Coda badges); title fixed to 64 chars first; Nuwan approved.",
-    "category_hub": "categories/reviews-comparisons.html"
+    "category_hub": "categories/reviews-comparisons.html",
+    "published_on": "2026-12-25"
   },
   {
     "date": "2026-12-28",
@@ -732,12 +733,13 @@
     "article_file": "runway-pricing-2026.html",
     "hub": "best-tools.html",
     "image": "runway-pricing-2026-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
-    "category_hub": "categories/ai-video-audio-content.html"
+    "category_hub": "categories/ai-video-audio-content.html",
+    "published_on": "2026-12-25"
   },
   {
     "date": "2026-12-26",

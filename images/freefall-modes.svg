@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07122e"/><stop offset=".55" stop-color="#0d2450"/><stop offset="1" stop-color="#062a33"/></linearGradient>
+<radialGradient id="r" cx=".82" cy=".12" r=".7"><stop offset="0" stop-color="#f5c451" stop-opacity=".38"/><stop offset="1" stop-color="#f5c451" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="900" fill="url(#g)"/><rect width="1600" height="900" fill="url(#r)"/>
+<text x="110" y="150" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="800" fill="#ffffff">Four ways to stay in control</text>
+<text x="110" y="215" font-family="Arial,Helvetica,sans-serif" font-size="32" fill="#c7d6f5">Start with Dry-run. Move up only when you trust the task.</text>
+<rect x="110" y="300" width="320" height="380" rx="34" fill="#ffffff" fill-opacity=".08" stroke="#38bdf8" stroke-width="3"/>
+<circle cx="172" cy="382" r="30" fill="#38bdf8"/>
+<text x="172" y="395" text-anchor="middle" font-family="Arial" font-size="34" font-weight="800" fill="#07122e">1</text>
+<text x="148" y="485" font-family="Arial" font-size="40" font-weight="800" fill="#ffffff">Dry-run</text>
+<text x="148" y="548" font-family="Arial" font-size="29" fill="#e8eefc">Plans only</text>
+<text x="148" y="596" font-family="Arial" font-size="29" fill="#c7d6f5">Clicks nothing</text>
+<rect x="465" y="300" width="320" height="380" rx="34" fill="#ffffff" fill-opacity=".08" stroke="#2dd4bf" stroke-width="3"/>
+<circle cx="527" cy="382" r="30" fill="#2dd4bf"/>
+<text x="527" y="395" text-anchor="middle" font-family="Arial" font-size="34" font-weight="800" fill="#07122e">2</text>
+<text x="503" y="485" font-family="Arial" font-size="40" font-weight="800" fill="#ffffff">Background</text>
+<text x="503" y="548" font-family="Arial" font-size="29" fill="#e8eefc">Acts in the app</text>
+<text x="503" y="596" font-family="Arial" font-size="29" fill="#c7d6f5">Pointer stays put</text>
+<rect x="820" y="300" width="320" height="380" rx="34" fill="#ffffff" fill-opacity=".08" stroke="#f59e0b" stroke-width="3"/>
+<circle cx="882" cy="382" r="30" fill="#f59e0b"/>
+<text x="882" y="395" text-anchor="middle" font-family="Arial" font-size="34" font-weight="800" fill="#07122e">3</text>
+<text x="858" y="485" font-family="Arial" font-size="40" font-weight="800" fill="#ffffff">Drive</text>
+<text x="858" y="548" font-family="Arial" font-size="29" fill="#e8eefc">Real mouse + keys</text>
+<text x="858" y="596" font-family="Arial" font-size="29" fill="#c7d6f5">Take over anytime</text>
+<rect x="1175" y="300" width="320" height="380" rx="34" fill="#ffffff" fill-opacity=".08" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="1237" cy="382" r="30" fill="#a78bfa"/>
+<text x="1237" y="395" text-anchor="middle" font-family="Arial" font-size="34" font-weight="800" fill="#07122e">4</text>
+<text x="1213" y="485" font-family="Arial" font-size="40" font-weight="800" fill="#ffffff">Guide</text>
+<text x="1213" y="548" font-family="Arial" font-size="29" fill="#e8eefc">Points and explains</text>
+<text x="1213" y="596" font-family="Arial" font-size="29" fill="#c7d6f5">Never acts</text>
+<rect x="110" y="745" width="1380" height="72" rx="36" fill="#f5c451"/>
+<text x="800" y="793" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#1a1400">Esc twice stops everything</text></svg>

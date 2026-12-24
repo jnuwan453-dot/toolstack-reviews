@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://cdn.onesignal.com"><link rel="preconnect" href="https://groot.mailerlite.com"><link rel="preconnect" href="https://accounts.google.com">
+<link rel="preload" as="image" href="../images/freefall-hero.webp" fetchpriority="high">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"><link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freefall: Free Voice-Controlled Computer Agent — Pricing, Pros &amp; Cons</title>
+<meta name="description" content="Freefall is a free, MIT-licensed voice and screen agent that clicks and types for you on macOS. Pricing, privacy, safety and catches checked 24 December 2026.">
+<meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://thetoolstackreviews.com/tools/freefall.html"><link rel="stylesheet" href="../styles.css">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ToolStack Reviews"><meta property="og:title" content="Freefall: Free Voice-Controlled Computer Agent — Pricing, Pros &amp; Cons"><meta property="og:description" content="Talk, it clicks. A free open-source screen agent for Mac — with early-software catches you should read first. Checked 24 December 2026."><meta property="og:url" content="https://thetoolstackreviews.com/tools/freefall.html">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Freefall: Free Voice-Controlled Computer Agent — Pricing, Pros &amp; Cons"><meta name="twitter:description" content="Freefall is a free, MIT-licensed voice and screen agent that clicks and types for you on macOS. Pricing, privacy, safety and catches checked 24 December 2026."><meta name="twitter:image" content="https://thetoolstackreviews.com/images/freefall-hero.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thetoolstackreviews.com/"},{"@type":"ListItem","position":2,"name":"Tools Directory","item":"https://thetoolstackreviews.com/tools.html"},{"@type":"ListItem","position":3,"name":"Freefall","item":"https://thetoolstackreviews.com/tools/freefall.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Freefall really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the Freefall software itself is free and MIT-licensed, checked 24 December 2026. There is no Freefall subscription in the official project. You still pay for whatever model you choose: a hosted API can bill you by usage, a ChatGPT plan route uses that plan, and a local model costs you hardware and electricity instead of API fees."}}, {"@type": "Question", "name": "What computer do I need for Freefall?", "acceptedAnswer": {"@type": "Answer", "text": "For the Mac app, you need macOS 14 or later on Apple silicon; Intel Macs are not supported, checked 24 December 2026. Version 0.3.0, released 17 December 2026, also offers Windows and Linux downloads, but the project describes both as previews that still need more real-machine use, so expect rough edges there."}}, {"@type": "Question", "name": "Is Freefall safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as early software, not as a polished consumer app. The Mac download is not signed with an Apple Developer ID yet, so macOS blocks the first open and asks you to approve it. Only use the official GitHub releases or the official installer named in the project README, check the published SHA-256 sums, and never approve a copy from a look-alike site."}}, {"@type": "Question", "name": "Does Freefall send my screen and voice to the cloud?", "acceptedAnswer": {"@type": "Answer", "text": "It can. With a hosted model, screen frames, the text of the app in use, and your voice while you hold the talk shortcut go to the provider you picked; Live mode streams voice and screen while it is on. Private mode limits capture to one app, on-device speech models can keep transcription on your Mac, and a fully local model is the option the project points to when nothing should leave the machine."}}, {"@type": "Question", "name": "Can Freefall act without asking me first?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for ordinary steps it can click, type, and scroll on its own in Background or Drive mode. The project says it asks before sending, deleting, paying, or entering credentials, and pressing Esc twice stops everything. That is a safety gate, not a guarantee, so keep confirmations on, start in Dry-run, and never leave it running unattended on important work."}}, {"@type": "Question", "name": "Do I need an API key to try Freefall?", "acceptedAnswer": {"@type": "Answer", "text": "Not to look around. The project offers a scripted Demo model that needs no key and no network, and a local model through Ollama needs no API key either. For real tasks with a hosted model, you bring your own key or plan for providers such as OpenAI, Anthropic, Google Gemini, or OpenRouter, and that usage is billed under your account."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Freefall","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 14 or later (Apple silicon); Windows and Linux in preview","url":"https://github.com/walidboulanouar/freefall","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<style>
+.section-photo{margin:30px 0 6px;border-radius:24px;overflow:hidden;box-shadow:0 20px 55px rgba(16,8,48,.28)}
+.section-photo img{width:100%;height:auto;display:block}
+.photo-caption{font-size:.88rem;color:#667085;margin:8px 2px 20px}
+.hero-v2{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(5,10,40,.45);margin-top:18px;background:#07122e}
+.hero-v2 img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,5vw,64px);max-width:60%;background:linear-gradient(90deg,rgba(4,10,32,.88),rgba(4,10,32,.48) 60%,transparent)}
+.hero-pill{display:inline-block;width:fit-content;background:linear-gradient(90deg,#f5c451,#ffdf8e);color:#1a1400;font-weight:800;letter-spacing:.08em;font-size:.78rem;padding:8px 14px;border-radius:999px;text-transform:uppercase}
+.hero-overlay h1{color:#fff;font-size:clamp(2rem,5vw,4.1rem);line-height:1.03;margin:18px 0 14px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero-overlay p{color:#e8eefc;font-size:clamp(1rem,1.7vw,1.28rem);line-height:1.5;margin:0;max-width:34rem}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-stats span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);color:#fff;padding:9px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.premium-card{background:linear-gradient(145deg,#0b1738,#14265c);color:#eef3ff;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 22px 55px rgba(10,18,60,.32)}
+.premium-card h2{color:#fff;margin-top:0}.premium-card p{color:#eef3ff}.premium-card a{color:#ffd970}
+.verdict{background:linear-gradient(145deg,#fff8e6,#fff);border:1px solid #f0d48a;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(120,85,0,.16)}
+.warning-card{background:linear-gradient(145deg,#fff1f2,#fff);border:1px solid #fda4af;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(136,19,55,.14)}
+.warning-card h2{margin-top:0}
+@media(max-width:700px){.hero-overlay{max-width:100%;justify-content:flex-end;padding:22px;background:linear-gradient(0deg,rgba(4,10,32,.93),rgba(4,10,32,.25) 62%,transparent)}.hero-v2 img{aspect-ratio:4/5;object-position:72% center}.hero-overlay h1{font-size:2.1rem}}
+</style><style>.hero-pill{line-height:1.4;max-width:100%}.hero-stats span{line-height:1.35}@media(max-width:700px){.hero-overlay h1{font-size:2rem}.hero-overlay p{font-size:1rem}.hero-stats{gap:8px;margin-top:16px}.hero-stats span{font-size:.84rem;padding:7px 11px}.hero-pill{font-size:.7rem}}</style><meta property="og:image" content="https://thetoolstackreviews.com/images/freefall-hero.webp"></head>
+<body><header class="site-header"><div class="container header-inner"><a class="logo" href="../index.html">ToolStack Reviews</a><nav class="main-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../categories.html">Categories</a><a href="../tools.html">Tools Directory</a><a href="../best-tools.html">Best Tools</a><a href="../comparisons.html">Comparisons</a><a href="../deals.html">Deals</a><a href="../tool-finder.html">Tool Finder</a><a href="../about.html">About</a></nav></div></header>
+<main><article>
+<div class="container"><div class="hero-v2"><img src="../images/freefall-hero.webp" srcset="../images/freefall-hero-480w.webp 480w, ../images/freefall-hero-800w.webp 800w, ../images/freefall-hero.webp 2048w" sizes="(max-width: 700px) 92vw, 1100px" alt="Person speaking to a laptop at night as a golden stream of sound flows toward a glowing cursor" width="2048" height="1152" fetchpriority="high"><div class="hero-overlay"><span class="hero-pill">Free · Open Source · MIT</span><h1>Talk to your computer. Watch it work.</h1><p>Freefall is a voice and screen agent that sees your screen, plans the steps, and clicks, types, and scrolls in your apps — with the model you choose.</p><div class="hero-stats"><span>$0 software</span><span>~41,912 GitHub stars</span><span>macOS 14+ · Apple silicon</span></div></div></div><p class="photo-caption">Illustrative photo, not a screenshot of Freefall.</p></div>
+<section style="padding-top:18px"><div class="container"><div class="prose" style="padding-top:0">
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Most AI assistants stop at advice. Freefall goes one step further: you hold a shortcut, say what you want done, and it works the screen for you — opening apps, pressing buttons, typing into fields, and scrolling — while a companion marker shows where it is about to act. The software is free and open source, and instead of locking you to one company's model, it lets you bring your own, from a big hosted model down to one running on your own machine.</p>
+<p class="last-updated" style="margin:0 0 18px">By Nuwan Janaka · Founder &amp; Editor · Updated 24 December 2026 · Pricing checked 24 December 2026 · Research-based profile from the official GitHub repository · <a href="https://thetoolstackreviews.com/affiliate-disclosure.html">Affiliate disclosure</a></p>
+<div class="key-takeaways" style="margin:0 0 18px"><h2>Key Takeaways</h2><ul>
+<li>Freefall is a <strong>free, MIT-licensed voice and screen agent</strong> — checked 24 December 2026 — created on 15 December 2026 and already at about <strong>41,912 GitHub stars</strong> when checked.</li>
+<li>It works with <strong>your choice of model</strong>: OpenAI, Anthropic, Google Gemini, OpenRouter, a ChatGPT plan route, or a local model through tools such as Ollama.</li>
+<li>The Mac app needs <strong>macOS 14 or later on Apple silicon</strong>. Intel Macs are not supported; Windows and Linux arrived in v0.3.0 as previews.</li>
+<li><strong>Read the catches first:</strong> this is nine-day-old, pre-1.0 software, the Mac download is <strong>not signed with an Apple Developer ID yet</strong>, and a hosted model receives your screen and voice.</li>
+<li>The app itself costs $0, but <strong>hosted model usage is billed to your own account</strong> — free software is not the same as a free service.</li></ul></div>
+
+<div class="warning-card"><h2>What are the honest catches with Freefall?</h2>
+<p><strong>It is very early.</strong> The repository was created on 15 December 2026, and version 0.3.0 shipped on 17 December 2026. That speed is exciting, and it also means features, settings, and behavior can change quickly, documentation can lag behind the code, and some routes are openly described by the project as previews still being measured. Popularity is not proof of reliability: a large star count tells you people are interested, not that the agent will handle your apps correctly.</p>
+<p><strong>The Mac app is unsigned for now.</strong> Freefall is not signed with an Apple Developer ID yet, so macOS blocks the first open and asks you to approve it in Privacy &amp; Security settings. The project roadmap includes signed and notarized downloads, but that is future work. Until then, only download from the official GitHub releases or the official installer the README names, verify the published SHA-256 sums, and be extra careful about look-alike sites trading on a fast-growing name.</p>
+<p><strong>Your screen and voice are the product input.</strong> With a hosted model, Freefall streams screen frames and sends the text of the app in use to the provider you picked, and your voice goes with it while you hold the talk shortcut — or continuously in Live mode. Private mode can limit capture to one app, on-device speech models can keep transcription on your Mac, and a local model keeps the loop at home, but the default hosted route means a third party sees what is on your screen. Close banking, password, and client work before you start, every time.</p>
+<p><strong>“Free” still has a meter.</strong> The software is $0, but every planning turn with a hosted model is usage on your API key or plan, and a screen agent makes many more model calls than a chat window does. Costs depend on the model, the length of the task, and how often frames are sent, so set spending limits with your provider before your first long session. A local model removes the meter and replaces it with hardware demands and, usually, a smaller brain.</p>
+<p><strong>Never leave it unattended.</strong> The project says Freefall asks before sending, deleting, paying, or entering credentials, and that pressing Esc twice stops everything. Those are sensible guardrails, not a guarantee that every risky step will be caught or that every click will land where you meant. Stay at the keyboard, watch the companion marker, keep confirmations turned on, and do not point it at irreplaceable files, live accounts, or payments while it is this young.</p></div>
+
+<p><a class="btn" href="https://github.com/walidboulanouar/freefall" rel="noopener">Get Freefall on GitHub →</a></p>
+
+<h2>What is Freefall?</h2>
+<p>Freefall is an open-source desktop agent published on GitHub as walidboulanouar/freefall. Its own one-line description is hard to improve on: “Talk, it clicks.” You speak or type a request, Freefall looks at your screen, a planner model writes the steps as simple commands — click, type, press, scroll, drag — and an executor carries them out in your apps, with fresh screen frames flowing back so the plan can adjust. Quick yes-or-no judgments, such as whether a step is done or an action looks risky, can be handed to a faster decision model so the main model only plans.</p>
+<p>On a Mac it lives as a menu-bar app. You hold Control and Space by default, say what you want, and let go; an on-screen companion flies to the spot where it is about to act, so you can see the intention before the click lands. Simple requests such as “scroll down,” “next tab,” or “open Safari” are handled instantly with no model call at all, through the same safety gate as everything else. For builders, there is also a command line and an MCP server, which lets other agents such as Claude Code, Codex, and Cursor observe the screen and start tasks through that same gate.</p>
+
+<figure class="section-photo"><img src="../images/freefall-modes.svg" alt="Four Freefall modes explained: Dry-run plans only, Background acts in the app, Drive uses the real mouse and keys, and Guide points and explains without acting" width="1600" height="900" loading="lazy"></figure><p class="photo-caption">Illustrative graphic based on the official mode descriptions, not a screenshot. Dry-run is the right place to start.</p>
+
+<h2>How does Freefall work?</h2>
+<p>The loop is continuous rather than turn-based. Instead of taking one screenshot, waiting, and taking another, Freefall streams screen frames as things change, checks partial transcripts while you are still speaking, and starts acting as soon as the request is complete. Commands run line by line as the planner writes them, so the first click does not wait for the whole plan. That design is why the project focuses so much on latency, publishing its own timing tables and benchmarks in the repository for anyone who wants to inspect the claims.</p>
+<figure class="section-photo"><img src="../images/freefall-voice.webp" srcset="../images/freefall-voice-480w.webp 480w, ../images/freefall-voice-800w.webp 800w, ../images/freefall-voice.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Hand over a laptop keyboard as a golden cursor trail and voice-wave light flow across a dark desk" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative photo. You speak, Freefall plans the steps, then acts on screen in the mode you chose.</p>
+
+<p>You choose how much control to hand over. <strong>Dry-run</strong> plans the steps and shows where it would act, but clicks nothing — the right first mode for any new task. <strong>Background</strong>, the app default, acts inside the target app while your pointer stays put, so you can keep working elsewhere. <strong>Drive</strong> uses your real mouse and keyboard and must be allowed in Settings first; touching the mouse or typing takes control back. <strong>Guide</strong> never acts at all: it answers “how do I…?” questions out loud, points at the right spot, and can circle or highlight what it means. In every mode, pressing Esc twice within a second stops everything.</p>
+
+<figure class="section-photo"><img src="../images/freefall-models.webp" srcset="../images/freefall-models-480w.webp 480w, ../images/freefall-models-800w.webp 800w, ../images/freefall-models.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Laptop on a dark desk connected by streams of light to colorful floating orbs, one warm orb resting on the desk" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative photo. Freefall's big idea is model choice: hosted, plan-based, or local on your own machine.</p>
+
+<h2>Which models can Freefall use?</h2>
+<p>Model choice is Freefall's clearest difference from closed screen agents. One provider string picks the planner: OpenAI, Anthropic, Google Gemini, OpenRouter, DeepSeek, or a local or self-hosted server through Ollama, LM Studio, vLLM, or any OpenAI-compatible endpoint. Mac users can also sign in with a ChatGPT plan through the Codex command-line tool instead of pasting an API key. Realtime routes such as Gemini Live and OpenAI Realtime power the optional Live mode, an always-on voice and screen session you can interrupt by talking over it — useful, and also the mode with the largest privacy footprint, since voice and screen stream while it is on.</p>
+<p>Speech input is flexible too. Push-to-talk transcription can run through a hosted service, or stay on your Mac with downloadable on-device models such as Parakeet, Canary, or Whisper, in which case Live mode stays off and your voice is transcribed locally — though the text of your request still goes to whichever planner model you chose. A scripted Demo model needs no key and no network, which is the safest way to see the interface and the dry-run flow before you connect anything real.</p>
+
+<figure class="section-photo"><img src="../images/freefall-privacy.svg" alt="Comparison graphic: a hosted model receives screen frames from the provider you pick, while a local model can keep screen and voice on your Mac" width="1600" height="900" loading="lazy"></figure><p class="photo-caption">Illustrative graphic based on the project's own privacy disclosure. The model you choose decides what leaves the machine.</p>
+
+<h2>What are Freefall's pros and cons?</h2>
+<h3>Pros</h3><ul>
+<li><strong>Free and open source:</strong> MIT-licensed software with no Freefall subscription, checked 24 December 2026, and code anyone can inspect.</li>
+<li><strong>Any model, not one vendor:</strong> hosted, plan-based, or fully local — you can change the brain without changing the agent.</li>
+<li><strong>Voice-first and fast by design:</strong> push-to-talk, partial transcripts, streaming frames, and instant commands that skip the model entirely.</li>
+<li><strong>Sensible control modes:</strong> Dry-run, Background, Drive, and Guide, plus confirmations before sends, deletes, payments, and credentials.</li>
+<li><strong>Privacy options exist:</strong> one-app Private mode, on-device transcription, local models, and no telemetry, according to the project.</li>
+<li><strong>Builder-friendly:</strong> a command line, an MCP server for other agents, published benchmarks, and a local brain server.</li></ul>
+<h3>Cons</h3><ul>
+<li><strong>Nine days old at check time:</strong> pre-1.0 software moving very fast, with preview routes and behavior that can change between releases.</li>
+<li><strong>Unsigned Mac download:</strong> no Apple Developer ID signature or notarization yet, so macOS blocks the first open.</li>
+<li><strong>Screen and voice exposure:</strong> a hosted model sees your screen and hears your requests; the safe setup takes deliberate choices.</li>
+<li><strong>Model costs are yours:</strong> hosted usage is billed to your key or plan, and screen agents make many calls per task.</li>
+<li><strong>Narrow Mac support:</strong> macOS 14 or later on Apple silicon only; Intel Macs are not supported, and Windows and Linux are previews.</li>
+<li><strong>Powerful permissions:</strong> Screen Recording, Accessibility, and Microphone access is a lot to grant any young app — grant it knowingly.</li></ul>
+
+<div class="premium-card"><h2>How much does Freefall cost in 2026?</h2>
+<p>Freefall itself costs <strong>$0</strong>, checked 24 December 2026. It is MIT-licensed open-source software with no paid tier in the official project, and the Demo model and a local model through Ollama need no API key at all. What you pay for is the brain: hosted models from OpenAI, Anthropic, Google, OpenRouter, or others bill your own account by usage, the ChatGPT route uses your existing plan, and a local model shifts the cost to your hardware, disk space for model downloads, and electricity.</p>
+<p>Budget honestly for that meter. A screen agent sends frames and plans in steps, so a long task can cost far more than a single chat message with the same model. Start with short tasks in Dry-run, watch your provider's usage dashboard after each session, and set a hard spending cap on the key you give it. If predictable cost matters more than model quality, run it locally and accept a smaller, slower planner.</p></div>
+
+<h2>What do you need to run Freefall?</h2>
+<p>For the main experience, an Apple silicon Mac running macOS 14 or later. The official Mac download bundles the app and its brain, so no Python or command-line tools are needed for that route; building from source is the alternative for developers. On first launch, onboarding asks you to pick a model, shows a disclosure naming what will be sent and to whom, and walks through three permissions: Screen Recording so the model can see, Accessibility so it can press buttons and insert text, and Microphone for push-to-talk. Keys you paste are stored in your login Keychain, according to the project.</p>
+<p>Windows and Linux users are not left out, but they are second in line: version 0.3.0 added a Windows installer and a Linux AppImage, both described as previews, and the Windows installer is not signed yet either. Intel Mac owners are simply out of luck for now — the project says so plainly rather than failing silently, which is honest, if disappointing. Whatever your platform, download only from the official GitHub releases or the official installer named in the README, and check the SHA-256 sums before you approve anything.</p>
+
+<div class="verdict"><h2>Is Freefall worth it?</h2>
+<p>For the right person, yes — as an experiment you supervise, not as staff you delegate to. If you have an Apple silicon Mac, enjoy early open-source tools, and want to feel what voice-controlled computing is like without a new subscription, Freefall is one of the most interesting free downloads of December 2026. Model choice is a genuine advantage: you can start with the key or plan you already have, compare planners, or keep everything local, and the Dry-run and Guide modes let you learn its habits before it touches anything real.</p>
+<p>It is not worth it yet as a dependable workhorse. Nine-day-old, unsigned, pre-1.0 software that needs screen, accessibility, and microphone permissions deserves caution, not trust, and anyone handling client data, finances, or irreplaceable files should wait for signed releases and a longer track record. Try it on low-stakes tasks, keep confirmations on, cap your API spending, and stay in the chair. Judged that way — a promising, free, fast-moving preview — Freefall earns its download. Judged as a finished product, it does not, and the project itself does not claim otherwise.</p></div>
+
+<h2>Who is Freefall best for, and who should skip it?</h2>
+<p><strong>Best for:</strong> Mac users who are comfortable with early software and want hands-free help with repetitive screen work; developers and agent builders who want an MCP-controllable screen agent with model choice; accessibility-minded users exploring voice control beyond dictation; and anyone comparing screen agents who prefers open code and their own API key over another subscription.</p>
+<p><strong>Skip it if:</strong> you are on an Intel Mac, you need a signed, supported, set-and-forget product, your screen routinely holds sensitive client or financial data you cannot close, or you were hoping to leave an agent running alone while you do something else. That last expectation is the one this category cannot meet safely yet, and Freefall is no exception.</p>
+
+<h2>What are the best Freefall alternatives?</h2>
+<p>The project positions itself against OpenAI's Skydive, a closed macOS screen agent tied to OpenAI's models and, per Freefall's own comparison table checked 24 December 2026, a ChatGPT Pro plan from $100 a month. The trade is the classic one: a vendor product brings signing, support, and polish, while Freefall brings MIT code, model choice, local options, and a $0 download with the risks described above. If what you really want is voice input rather than a screen agent, a dictation tool is the safer, narrower buy; if you want an agent that acts, decide first whether you value polish or openness more, because today you cannot have both in one download.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is Freefall really free?</h3><p>Yes, the Freefall software itself is free and MIT-licensed, checked 24 December 2026. There is no Freefall subscription in the official project. You still pay for whatever model you choose: a hosted API can bill you by usage, a ChatGPT plan route uses that plan, and a local model costs you hardware and electricity instead of API fees.</p>
+<h3>What computer do I need for Freefall?</h3><p>For the Mac app, you need macOS 14 or later on Apple silicon; Intel Macs are not supported, checked 24 December 2026. Version 0.3.0, released 17 December 2026, also offers Windows and Linux downloads, but the project describes both as previews that still need more real-machine use, so expect rough edges there.</p>
+<h3>Is Freefall safe to install?</h3><p>Treat it as early software, not as a polished consumer app. The Mac download is not signed with an Apple Developer ID yet, so macOS blocks the first open and asks you to approve it. Only use the official GitHub releases or the official installer named in the project README, check the published SHA-256 sums, and never approve a copy from a look-alike site.</p>
+<h3>Does Freefall send my screen and voice to the cloud?</h3><p>It can. With a hosted model, screen frames, the text of the app in use, and your voice while you hold the talk shortcut go to the provider you picked; Live mode streams voice and screen while it is on. Private mode limits capture to one app, on-device speech models can keep transcription on your Mac, and a fully local model is the option the project points to when nothing should leave the machine.</p>
+<h3>Can Freefall act without asking me first?</h3><p>Yes, for ordinary steps it can click, type, and scroll on its own in Background or Drive mode. The project says it asks before sending, deleting, paying, or entering credentials, and pressing Esc twice stops everything. That is a safety gate, not a guarantee, so keep confirmations on, start in Dry-run, and never leave it running unattended on important work.</p>
+<h3>Do I need an API key to try Freefall?</h3><p>Not to look around. The project offers a scripted Demo model that needs no key and no network, and a local model through Ollama needs no API key either. For real tasks with a hosted model, you bring your own key or plan for providers such as OpenAI, Anthropic, Google Gemini, or OpenRouter, and that usage is billed under your account.</p>
+<p style="margin-top:24px"><strong>Sources:</strong> official GitHub repository walidboulanouar/freefall (README, releases, privacy and safety sections, comparison table), checked 24 December 2026. Star count and version details are as shown on that date and will change.</p>
+</div></div></section></article></main>
+<!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
+<div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
+  <div style="margin-bottom:16px;background:linear-gradient(120deg,#082f49,#0891b2 60%,#2dd4bf);border-radius:12px;min-height:150px;display:flex;align-items:center;gap:18px;padding:22px;box-sizing:border-box;overflow:visible"><span style="background:#fff;border-radius:16px;padding:12px;display:inline-flex;flex:0 0 auto"><img src="../images/freefall-hero.webp" alt="Person speaking to a laptop at night as a golden stream of sound flows toward a glowing cursor" width="64" height="64" loading="lazy" decoding="async" style="width:64px;height:64px;object-fit:contain;display:block"></span><span style="min-width:0"><span style="display:block;font-size:30px;font-weight:900;line-height:1.15;color:#fff">Talk to your computer. Watch it work.</span><span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#a5f3fc">FREEFALL ON TOOLSTACK REVIEWS</span></span></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
+    <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
+  </div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
+  <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free and unlock the prompts, tools and guides that help you choose the right AI tools — and get more freelance work done.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+  </div>
+  <!-- Google sign-in (alongside the email form below) -->
+  <div class="g-signin" style="margin:18px 0 0">
+    <div id="g-signin-button"></div>
+    <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0;color:#fff"></p>
+    <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox to unlock the free library.</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#a89fd6;font-size:12px;letter-spacing:.08em"><span style="flex:1;border-top:1px solid #3b2d7a"></span>OR JOIN WITH EMAIL<span style="flex:1;border-top:1px solid #3b2d7a"></span></div>
+  <!-- MailerLite form: Master Prompt Library Signup (created by Nuwan 2026-12-14, double opt-in, group Toolstack Reviews) -->
+<div id="mlb2-49898572" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49898572">
+  <div class="ml-form-align-center">
+    <div class="ml-form-embedWrapper embedForm" style="background:transparent;width:100%;max-width:520px">
+      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form" style="padding:0">
+        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/subscribe" data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #4c3a9e;background:#171038;color:#fff;font-size:15px">
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1">
+          <div class="ml-form-embedSubmit" style="margin-top:10px">
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free — open the library</button>
+            <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true">
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display:none">
+        <div class="ml-form-successContent">
+          <h3 style="color:#fff;margin:0 0 6px;font-size:1rem">Almost there!</h3>
+          <p style="color:#d6cdf5;margin:0">Check your inbox and click the confirmation link to open your free library.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function ml_webform_success_49898572() {
+    try {
+      window.top.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    } catch (e) {
+      window.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    }
+  }
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>
+  fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
+</script>
+<!-- /MailerLite form: Master Prompt Library Signup -->
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library — every article on this site stays free to read, no account needed.</div>
+  <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
+</div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_CONFIG = {
+    offer: "ts-library",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninOnCredential(response) {
+    gSigninShowMsg("Almost done — sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../author.html">Author: Nuwan Janaka</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<!--XMAS2026--><style id="xmas-ts">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#0f766e 0 22px,#f97316 22px 44px,#fff7ed 44px 66px,#be123c 66px 88px)}.xmas-badge{position:fixed;bottom:16px;right:16px;z-index:9998;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;padding:9px 15px;border-radius:14px;font:700 13px system-ui;box-shadow:0 10px 28px rgba(154,52,18,.22)}.xmas-dots{position:fixed;top:10px;left:0;right:0;height:14px;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,#f97316 3px,transparent 4px),radial-gradient(circle,#0f766e 3px,transparent 4px),radial-gradient(circle,#eab308 3px,transparent 4px);background-size:90px 14px,90px 14px,90px 14px;background-position:10px 0,40px 4px,70px 0;opacity:.85}@media(max-width:600px){.xmas-badge{display:none}}</style><div class="xmas-dots"></div><div class="xmas-badge">🎄 Merry Christmas from ToolStack</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
+<script src="../share.js" defer></script>
+</body></html>

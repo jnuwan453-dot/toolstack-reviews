@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 184 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 194 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -66,3 +66,13 @@
 - [Upscayl](https://thetoolstackreviews.com/tools/upscayl.html): Free open-source AI image upscaler that runs locally — needs a Vulkan-compatible GPU.
 - [Skydive](https://thetoolstackreviews.com/tools/skydive.html): OpenAI real-time computer use in the ChatGPT desktop app for Mac and Windows; not free, from $100/month, checked 24 December 2026.
 - [Stitch Loop](https://thetoolstackreviews.com/tools/stitch-loop.html): Google Labs long-running product agent for GitHub code and live metrics; global waitlist only, no published price, checked 24 December 2026.
+- [Freefall](https://thetoolstackreviews.com/tools/freefall.html): Free MIT voice-controlled computer agent for macOS; bring your own model/API, early software, checked 24 December 2026.
+- [Orca](https://thetoolstackreviews.com/tools/orca.html): Free MIT parallel coding-agent workspace; app $0, agent subscriptions extra, checked 24 December 2026.
+- [Playyy](https://thetoolstackreviews.com/tools/playyy.html): AI design canvas; free credits personal use only, Basic $18/month for commercial work, checked 24 December 2026.
+- [ChatGPT for Marketing](https://thetoolstackreviews.com/tools/chatgpt-for-marketing.html): OpenAI marketing plugin; $0 extra but Plus $20/month+ required, checked 24 December 2026.
+- [Anarlog](https://thetoolstackreviews.com/tools/anarlog.html): Bot-free local meeting notes; free local plan, Pro $14/person/month, checked 24 December 2026.
+- [Shop Honestly](https://thetoolstackreviews.com/tools/shop-honestly.html): Free Chrome extension with real-owner shopping opinions; desktop only, checked 24 December 2026.
+- [Google Antigravity](https://thetoolstackreviews.com/tools/google-antigravity.html): Google agentic coding; $0 Individual, Pro $19.99/month, checked 24 December 2026.
+- [Cinetic](https://thetoolstackreviews.com/tools/cinetic.html): Free MIT launch-film skill for coding agents; agent costs separate, checked 24 December 2026.
+- [LayerPx](https://thetoolstackreviews.com/tools/layerpx.html): Notes-to-plan workspace; solo free, Office $29/month flat, checked 24 December 2026.
+- [Snap by Brila](https://thetoolstackreviews.com/tools/snap-by-brila.html): Free video-to-website builder on a subdomain; 2 free sites, checked 24 December 2026.

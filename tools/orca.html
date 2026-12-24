@@ -1,0 +1,275 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://cdn.onesignal.com"><link rel="preconnect" href="https://groot.mailerlite.com"><link rel="preconnect" href="https://accounts.google.com">
+<link rel="preload" as="image" href="../images/orca-hero.webp" fetchpriority="high">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"><link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orca: Free Parallel Coding-Agent Workspace — Pricing, Pros &amp; Cons</title>
+<meta name="description" content="Orca is a free, MIT-licensed workspace for running Claude Code, Codex and other CLI coding agents in parallel, each in its own git worktree. Pricing checked 24 December 2026.">
+<meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://thetoolstackreviews.com/tools/orca.html"><link rel="stylesheet" href="../styles.css">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ToolStack Reviews"><meta property="og:title" content="Orca: Free Parallel Coding-Agent Workspace — Pricing, Pros &amp; Cons"><meta property="og:description" content="Run a fleet of coding agents side by side, each in its own worktree, and merge the winner. The app is free; your agent subscriptions are not. Checked 24 December 2026."><meta property="og:url" content="https://thetoolstackreviews.com/tools/orca.html">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Orca: Free Parallel Coding-Agent Workspace — Pricing, Pros &amp; Cons"><meta name="twitter:description" content="Orca is a free, MIT-licensed workspace for running Claude Code, Codex and other CLI coding agents in parallel, each in its own git worktree. Pricing checked 24 December 2026."><meta name="twitter:image" content="https://thetoolstackreviews.com/images/orca-hero.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thetoolstackreviews.com/"},{"@type":"ListItem","position":2,"name":"Tools Directory","item":"https://thetoolstackreviews.com/tools.html"},{"@type":"ListItem","position":3,"name":"Orca","item":"https://thetoolstackreviews.com/tools/orca.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Orca really free?", "acceptedAnswer": {"@type": "Answer", "text": "The Orca app itself is free and open source under the MIT license, checked 24 December 2026. That does not make the coding free: Orca runs agents you bring yourself, such as Claude Code or Codex, and those agents use your own subscriptions or API billing. Five parallel agents can also burn through a plan's usage limits much faster than one agent."}}, {"@type": "Question", "name": "Does Orca include Claude Code or Codex?", "acceptedAnswer": {"@type": "Answer", "text": "No. Orca is the workspace, not the brain. You sign in with your own Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, or other CLI agent accounts, and each agent keeps its own pricing, limits, and terms. If you have no agent subscription or API access, Orca has nothing to run."}}, {"@type": "Question", "name": "What is a worktree, in plain words?", "acceptedAnswer": {"@type": "Answer", "text": "A git worktree is a separate working copy of the same repository, on its own branch, sharing the same history. In Orca, each task gets its own worktree, so several agents can edit files at the same time without stepping on each other's changes. You review each result and merge only the one you want."}}, {"@type": "Question", "name": "Which computers does Orca run on?", "acceptedAnswer": {"@type": "Answer", "text": "Orca has desktop builds for macOS (Apple silicon and Intel), Windows, and Linux, plus iOS and Android companion apps for monitoring and steering agents from your phone, checked 24 December 2026. Agents can also run on an SSH host, a remote Orca server, or a cloud virtual machine, though that remote machine is yours to provide and pay for."}}, {"@type": "Question", "name": "Can Orca replace my editor and git workflow?", "acceptedAnswer": {"@type": "Answer", "text": "It is designed to sit at the center of an agent-first workflow, with agent chat or terminal, split panes, diff review with line notes, commit and pull request drafting, and native GitHub, Linear, and Jira views. It does not replace git itself: branches, merges, conflicts, and final responsibility for what ships still belong to you."}}, {"@type": "Question", "name": "Is running many agents at once a good idea for beginners?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not at first. Parallel agents multiply both output and review work, and they multiply subscription usage too. A sensible start is one or two agents on small, well-defined tasks, reading every diff carefully. Add more agents only when your review process, tests, and budget can keep up with them."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Orca","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Windows, Linux, iOS, Android","url":"https://github.com/stablyai/orca","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<style>.section-photo{margin:30px 0 6px;border-radius:24px;overflow:hidden;box-shadow:0 20px 55px rgba(16,8,48,.28)}
+.section-photo img{width:100%;height:auto;display:block}
+.photo-caption{font-size:.88rem;color:#667085;margin:8px 2px 20px}
+.hero-v2{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(5,10,40,.45);margin-top:18px;background:#07122e}
+.hero-v2 img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,5vw,64px);max-width:64%;background:linear-gradient(90deg,rgba(4,10,32,.86),rgba(4,10,32,.45) 58%,transparent)}
+.hero-pill{display:inline-block;width:fit-content;background:linear-gradient(90deg,#f5c451,#ffdf8e);color:#1a1400;font-weight:800;letter-spacing:.08em;font-size:.78rem;padding:8px 14px;border-radius:999px;text-transform:uppercase}
+.hero-overlay h1{color:#fff;font-size:clamp(2rem,5.2vw,4.3rem);line-height:1.02;margin:18px 0 14px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero-overlay p{color:#e8eefc;font-size:clamp(1rem,1.7vw,1.3rem);line-height:1.5;margin:0;max-width:34rem}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-stats span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);color:#fff;padding:9px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.premium-card{background:linear-gradient(145deg,#0b1738,#14265c);color:#eef3ff;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 22px 55px rgba(10,18,60,.32)}
+.premium-card h2{color:#fff;margin-top:0}.premium-card p{color:#eef3ff}.premium-card a{color:#ffd970}
+.verdict{background:linear-gradient(145deg,#fff8e6,#fff);border:1px solid #f0d48a;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(120,85,0,.16)}
+.warning-card{background:linear-gradient(145deg,#fff1f2,#fff);border:1px solid #fda4af;border-radius:24px;padding:28px 30px;margin:28px 0;box-shadow:0 18px 45px rgba(136,19,55,.14)}
+.warning-card h2{margin-top:0}
+@media(max-width:700px){.hero-overlay{max-width:100%;justify-content:flex-end;padding:22px;background:linear-gradient(0deg,rgba(4,10,32,.92),rgba(4,10,32,.25) 62%,transparent)}.hero-v2 img{aspect-ratio:4/5;object-position:72% center}.hero-overlay h1{font-size:2.15rem}}</style><style>.hero-pill{line-height:1.4;max-width:100%}.hero-stats span{line-height:1.35}@media(max-width:700px){.hero-overlay h1{font-size:2rem}.hero-overlay p{font-size:1rem}.hero-stats{gap:8px;margin-top:16px}.hero-stats span{font-size:.84rem;padding:7px 11px}.hero-pill{font-size:.7rem}}</style><meta property="og:image" content="https://thetoolstackreviews.com/images/orca-hero.webp"></head>
+<body><header class="site-header"><div class="container header-inner"><a class="logo" href="../index.html">ToolStack Reviews</a><nav class="main-nav" aria-label="Main"><a href="../index.html">Home</a><a href="../categories.html">Categories</a><a href="../tools.html">Tools Directory</a><a href="../best-tools.html">Best Tools</a><a href="../comparisons.html">Comparisons</a><a href="../deals.html">Deals</a><a href="../tool-finder.html">Tool Finder</a><a href="../about.html">About</a></nav></div></header>
+<main><article>
+<div class="container"><div class="hero-v2"><img src="../images/orca-hero.webp" srcset="../images/orca-hero-480w.webp 480w, ../images/orca-hero-800w.webp 800w, ../images/orca-hero.webp 2048w" sizes="(max-width: 700px) 92vw, 1100px" alt="Pod of orca whales swimming in parallel lanes through dark ocean, each leaving a glowing light trail" width="2048" height="1152" fetchpriority="high"><div class="hero-overlay"><span class="hero-pill">Free · Open Source · MIT</span><h1>Run agents in parallel. Merge the best result.</h1><p>Orca is a free workspace where Claude Code, Codex, and other CLI agents work side by side — each task in its own git worktree, so parallel work never collides.</p><div class="hero-stats"><span>$0 app</span><span>208,686 GitHub stars</span><span>macOS · Windows · Linux</span></div></div></div><p class="photo-caption">Illustrative image, not a screenshot of Orca. Star count checked 24 December 2026.</p></div>
+<section style="padding-top:18px"><div class="container"><div class="prose" style="padding-top:0">
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">One coding agent in one terminal is easy to manage. Five agents editing the same checkout is chaos. Orca exists for that second situation: it gives every task its own isolated git worktree, its own agent, and its own place in one window, so you can hand different jobs to different agents — or the same job to several agents — then compare the diffs and merge the result you trust. The app is free and open source; the agents inside it run on your own subscriptions.</p>
+<p class="last-updated" style="margin:0 0 18px">By Nuwan Janaka · Founder &amp; Editor · Updated 24 December 2026 · Pricing checked 24 December 2026 · Research-based profile from the official GitHub repository · <a href="https://thetoolstackreviews.com/affiliate-disclosure.html">Affiliate disclosure</a></p>
+<div class="key-takeaways" style="margin:0 0 18px"><h2>Key Takeaways</h2><ul>
+<li>Orca is a <strong>free, MIT-licensed agent workspace</strong> from Stably AI (github.com/stablyai/orca), with <strong>208,686 GitHub stars</strong> when checked on 24 December 2026.</li>
+<li>Its core idea is <strong>parallel worktrees</strong>: each task gets an isolated checkout on its own branch, so multiple CLI agents can work at once without interfering.</li>
+<li>It works with <strong>any CLI agent</strong> — Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Pi, and many more are listed by the project.</li>
+<li><strong>The honest catch:</strong> Orca provides no model and no subscription. The brains are yours, so your agent plans, usage limits, and bills still apply — and parallel agents consume quota faster.</li>
+<li>Desktop apps cover <strong>macOS, Windows, and Linux</strong>, with iOS and Android companion apps and options to run agents on SSH hosts, a remote server, or a cloud VM.</li></ul></div>
+<p><a class="btn" href="https://github.com/stablyai/orca" rel="noopener">Get Orca on GitHub →</a></p>
+
+<h2>What is Orca?</h2>
+<p>Orca calls itself an agent development environment: a desktop workspace built around running several AI coding agents at the same time, rather than chatting with one assistant inside a traditional editor. The official repository describes it as a way to run a fleet of bots with your own subscription — Claude Code, Grok, Codex, and others — across desktop, mobile, and remote runtimes. Adoption has been very fast for a young project: the repository was created in March 2026 and had reached 208,686 stars and more than 13,500 forks when checked on 24 December 2026, with frequent releases.</p>
+<p>The important distinction is what Orca is not. It is not a model, not a coding subscription, and not a hosted service that writes code for you. It is the control room. You bring the agents you already pay for, connect your repositories, and Orca organizes the work: separate worktrees, agent chat or raw terminal views, split panes, diff review, and git actions in one place. If you only ever run one agent on one small task, that control room may be more than you need. If you regularly queue several tasks and wait on them one by one, it is aimed squarely at your bottleneck.</p>
+
+<figure class="section-photo"><img src="../images/orca-worktrees.webp" srcset="../images/orca-worktrees-480w.webp 480w, ../images/orca-worktrees-800w.webp 800w, ../images/orca-worktrees.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Developer facing five tall glowing glass panels in different colors, like parallel agent workspaces" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative image. Each Orca task sits in its own worktree, like separate lanes that never merge until you say so.</p>
+
+<h2>How do parallel worktrees actually help?</h2>
+<p>When two agents edit the same folder, they overwrite each other's files, fight over the same branch, and leave you untangling whose change is whose. A git worktree solves that at the filesystem level: it is a second working copy of the same repository, checked out on a different branch, sharing the same history. Orca makes creating one a normal part of starting a task, so five tasks means five isolated checkouts, each with its own agent terminal or chat and its own browser tab for previews.</p>
+<p>That isolation enables the workflow Orca is known for: fan one prompt out to several agents, let each attempt the job in its own worktree, then compare the diffs side by side and merge the winner. It also makes everyday parallelism safer — one agent fixing a bug, another writing tests, a third updating docs — because none of them can clobber the others mid-edit. The trade-off is real, though: every worktree is a full checkout on disk, so large repositories with heavy dependencies take space and setup time, and you still own the merges, conflicts, and final review.</p>
+
+<h2>What else can Orca do?</h2>
+<p>Beyond worktrees, the feature list is broad. Agents can run in a chat interface or as the raw CLI, and a conversation can move between the two. An orchestration mode lets one lead agent split a big task and start worker agents in their own workspaces, bringing results back to you. The Orca CLI exposes the same powers to scripts and to agents themselves, so an agent can create a worktree, start another agent, drive the built-in browser, and schedule automations from the command line.</p>
+<p>For review and shipping, Orca includes diff review with notes on exact changed lines that can be sent back to an agent as focused feedback, drafting of commit messages and pull requests from the diff, and sending failing checks or PR review comments back to an agent to fix. GitHub, Linear, and Jira tasks can be browsed natively and turned into workspaces. A design mode lets you click an element in Orca's browser to copy its HTML, styles, and selector into an agent prompt. There are also plugins, bot schedules and triggers, usage and account views for watching your agent limits, and rich previews for images, PDFs, and Markdown next to the agent that produced them.</p>
+
+<figure class="section-photo"><img src="../images/orca-diff-review.webp" srcset="../images/orca-diff-review-480w.webp 480w, ../images/orca-diff-review-800w.webp 800w, ../images/orca-diff-review.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Developer reviewing side-by-side red and green abstract panels on a large monitor in a dark office" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative image. Parallel agents only help if diff review stays careful — Orca puts line-level notes and feedback in the same window.</p>
+
+<h2>What are Orca's pros and cons?</h2>
+<h3>Pros</h3><ul>
+<li><strong>Free and open source:</strong> $0 under the MIT license, checked 24 December 2026, with desktop builds for macOS, Windows, and Linux.</li>
+<li><strong>Agent-agnostic:</strong> any CLI agent works, with a long supported list including Claude Code, Codex, Grok, Cursor, GitHub Copilot, and OpenCode — no lock-in to one vendor's brain.</li>
+<li><strong>Real isolation:</strong> a worktree per task means parallel agents cannot overwrite each other's files.</li>
+<li><strong>Review built in:</strong> diffs, line notes, feedback to agents, and commit/PR drafting sit next to the work.</li>
+<li><strong>Runs beyond your laptop:</strong> SSH hosts, a remote Orca server, cloud VMs, and iOS/Android companion apps for steering agents away from your desk.</li>
+<li><strong>Very active project:</strong> 208,686 GitHub stars and frequent releases when checked on 24 December 2026.</li></ul>
+<h3>Cons</h3><ul>
+<li><strong>No brain included:</strong> without your own agent subscriptions or API access, Orca does nothing on its own.</li>
+<li><strong>Quota burns faster:</strong> parallel agents consume your plan limits in parallel too; the free app can make paid usage arrive sooner.</li>
+<li><strong>Review becomes the bottleneck:</strong> five agents produce five diffs, and merging carelessly just ships five agents' mistakes faster.</li>
+<li><strong>Disk and setup cost:</strong> each worktree is a full checkout, which adds up on large repositories.</li>
+<li><strong>Young and fast-moving:</strong> a project created in 2026 that ships daily will change features and workflows under you.</li>
+<li><strong>Not a sandbox:</strong> a worktree isolates files, not permissions — agents still run with the access you give them, so keep your usual guardrails.</li></ul>
+
+<div class="warning-card"><h2>What will Orca really cost you?</h2>
+<p>The app costs <strong>$0</strong>. Your total cost of working this way is the sum of everything Orca orchestrates: your <strong>Claude Code, Codex, or other agent subscriptions</strong> (or API billing), any <strong>remote server or cloud VM</strong> you choose to run agents on, and the disk space for multiple worktrees. None of that is billed by Orca, which is exactly why the headline price can mislead.</p>
+<p>The subtler cost is <strong>quota speed</strong>. A plan that comfortably lasts a month with one agent may hit its limits in days when five agents run at once, and usage windows reset on the agent provider's schedule, not Orca's. Orca does include usage and account views to help you watch limits, but watching is not saving. Budget for the agents first; treat the free workspace as a multiplier on spend you already control.</p></div>
+
+<div class="premium-card"><h2>How much does Orca cost in 2026?</h2>
+<p>Orca costs <strong>$0</strong>, checked 24 December 2026. It is free and open source under the MIT license, downloadable for macOS, Windows, and Linux, with mobile companion apps for iOS and Android. On macOS it can also be installed with Homebrew using the full cask name, <strong>brew install --cask stablyai/orca/orca</strong> — the project warns that bare “orca” is an unrelated package.</p>
+<p>What you pay for is everything around it: the agent subscriptions or API usage for Claude Code, Codex, or whichever CLI agents you run, plus any SSH host, remote server, or cloud VM you provide. Price the agents before you celebrate the free app.</p></div>
+
+<figure class="section-photo"><img src="../images/orca-mobile.webp" srcset="../images/orca-mobile-480w.webp 480w, ../images/orca-mobile-800w.webp 800w, ../images/orca-mobile.webp 2048w" sizes="(max-width: 700px) 92vw, 1100px" alt="Hand holding a smartphone with glowing agent status rings beside a laptop showing parallel light streams, city lights at dusk" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative image. Orca companion apps let you check on agents and reply from your phone.</p>
+
+<h2>Who is Orca best for, and who should skip it?</h2>
+<p><strong>Best for:</strong> developers who already pay for one or more CLI coding agents and feel the one-task-at-a-time bottleneck; teams or solo builders who want to compare how different agents tackle the same prompt before merging; and anyone running long agent tasks who would rather supervise from a phone or a remote machine than babysit a terminal. Pairing it with a disciplined workflow pack such as <a href="https://thetoolstackreviews.com/tools/agent-skills.html">Agent Skills</a> can help keep parallel output reviewable.</p>
+<p><strong>Skip it if:</strong> you have no agent subscription and were hoping the free app includes one; you work on one small task at a time and a single terminal already feels like plenty; your repository is huge and disk space is tight; or you know you will not read the diffs. Parallel agents without parallel review discipline is just faster ways to break things. Beginners are usually better served by learning one agent well — for example <a href="https://thetoolstackreviews.com/tools/claude.html">Claude</a> or <a href="https://thetoolstackreviews.com/tools/cursor.html">Cursor</a> — before adding a fleet manager.</p>
+
+<div class="verdict"><h2>Is Orca worth it?</h2>
+<p>Yes, if you already pay for coding agents and your limit is supervision, not ideas. Orca's worktree-per-task model is the right shape for parallel agent work: isolation by default, diffs you can compare, feedback you can send back line by line, and the freedom to mix Claude Code, Codex, and other CLI agents instead of marrying one vendor. That it is free, MIT-licensed, and this widely adopted — 208,686 stars checked 24 December 2026 — makes trying it an easy decision.</p>
+<p>Just go in with honest expectations. Orca multiplies whatever you bring: good prompts, tests, and review habits become throughput; weak ones become a bigger pile of diffs and a faster trip to your subscription limits. Start with two agents on well-scoped tasks, read every line they change, watch your usage, and scale the fleet only as fast as your review process earns it.</p></div>
+
+<h2>What are the best Orca alternatives?</h2>
+<p>The alternatives mostly differ in philosophy. A single-agent editor workflow, such as <a href="https://thetoolstackreviews.com/tools/cursor.html">Cursor</a> or <a href="https://thetoolstackreviews.com/tools/github-copilot.html">GitHub Copilot</a>, keeps one assistant close to your code and is simpler to learn, but parallelism is limited. Running raw CLI agents in separate terminals with manually created worktrees gives you the same isolation Orca automates, at the cost of doing all the bookkeeping yourself. Orca's bet is that the bookkeeping — worktrees, diffs, feedback, usage, remote and mobile supervision — is exactly the part worth productizing, while the brains stay interchangeable. If that bookkeeping is your pain, Orca fits; if it is not, a simpler setup will serve you just as well for free.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is Orca really free?</h3><p>The Orca app itself is free and open source under the MIT license, checked 24 December 2026. That does not make the coding free: Orca runs agents you bring yourself, such as Claude Code or Codex, and those agents use your own subscriptions or API billing. Five parallel agents can also burn through a plan&#x27;s usage limits much faster than one agent.</p>
+<h3>Does Orca include Claude Code or Codex?</h3><p>No. Orca is the workspace, not the brain. You sign in with your own Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, or other CLI agent accounts, and each agent keeps its own pricing, limits, and terms. If you have no agent subscription or API access, Orca has nothing to run.</p>
+<h3>What is a worktree, in plain words?</h3><p>A git worktree is a separate working copy of the same repository, on its own branch, sharing the same history. In Orca, each task gets its own worktree, so several agents can edit files at the same time without stepping on each other&#x27;s changes. You review each result and merge only the one you want.</p>
+<h3>Which computers does Orca run on?</h3><p>Orca has desktop builds for macOS (Apple silicon and Intel), Windows, and Linux, plus iOS and Android companion apps for monitoring and steering agents from your phone, checked 24 December 2026. Agents can also run on an SSH host, a remote Orca server, or a cloud virtual machine, though that remote machine is yours to provide and pay for.</p>
+<h3>Can Orca replace my editor and git workflow?</h3><p>It is designed to sit at the center of an agent-first workflow, with agent chat or terminal, split panes, diff review with line notes, commit and pull request drafting, and native GitHub, Linear, and Jira views. It does not replace git itself: branches, merges, conflicts, and final responsibility for what ships still belong to you.</p>
+<h3>Is running many agents at once a good idea for beginners?</h3><p>Usually not at first. Parallel agents multiply both output and review work, and they multiply subscription usage too. A sensible start is one or two agents on small, well-defined tasks, reading every diff carefully. Add more agents only when your review process, tests, and budget can keep up with them.</p>
+<p style="margin-top:24px"><strong>Sources:</strong> official GitHub repository stablyai/orca (README, license, supported agents, install options, star count), checked 24 December 2026.</p>
+</div></div></section></article></main>
+<!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
+<div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
+  <div style="margin-bottom:16px;background:linear-gradient(120deg,#082f49,#0891b2 60%,#2dd4bf);border-radius:12px;min-height:150px;display:flex;align-items:center;gap:18px;padding:22px;box-sizing:border-box;overflow:visible"><span style="background:#fff;border-radius:16px;padding:12px;display:inline-flex;flex:0 0 auto"><img src="../images/orca-hero.webp" alt="Pod of orca whales swimming in parallel lanes through dark ocean, each leaving a glowing light trail" width="64" height="64" loading="lazy" decoding="async" style="width:64px;height:64px;object-fit:contain;display:block"></span><span style="min-width:0"><span style="display:block;font-size:30px;font-weight:900;line-height:1.15;color:#fff">Run agents in parallel. Merge the best result.</span><span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#a5f3fc">ORCA ON TOOLSTACK REVIEWS</span></span></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
+    <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
+  </div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
+  <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free and unlock the prompts, tools and guides that help you choose the right AI tools — and get more freelance work done.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+  </div>
+  <!-- Google sign-in (alongside the email form below) -->
+  <div class="g-signin" style="margin:18px 0 0">
+    <div id="g-signin-button"></div>
+    <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0;color:#fff"></p>
+    <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox to unlock the free library.</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#a89fd6;font-size:12px;letter-spacing:.08em"><span style="flex:1;border-top:1px solid #3b2d7a"></span>OR JOIN WITH EMAIL<span style="flex:1;border-top:1px solid #3b2d7a"></span></div>
+  <!-- MailerLite form: Master Prompt Library Signup (created by Nuwan 2026-12-14, double opt-in, group Toolstack Reviews) -->
+<div id="mlb2-49898572" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49898572">
+  <div class="ml-form-align-center">
+    <div class="ml-form-embedWrapper embedForm" style="background:transparent;width:100%;max-width:520px">
+      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form" style="padding:0">
+        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/subscribe" data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #4c3a9e;background:#171038;color:#fff;font-size:15px">
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1">
+          <div class="ml-form-embedSubmit" style="margin-top:10px">
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free — open the library</button>
+            <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true">
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display:none">
+        <div class="ml-form-successContent">
+          <h3 style="color:#fff;margin:0 0 6px;font-size:1rem">Almost there!</h3>
+          <p style="color:#d6cdf5;margin:0">Check your inbox and click the confirmation link to open your free library.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function ml_webform_success_49898572() {
+    try {
+      window.top.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    } catch (e) {
+      window.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    }
+  }
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>
+  fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
+</script>
+<!-- /MailerLite form: Master Prompt Library Signup -->
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library — every article on this site stays free to read, no account needed.</div>
+  <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
+</div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_CONFIG = {
+    offer: "ts-library",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninOnCredential(response) {
+    gSigninShowMsg("Almost done — sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../author.html">Author: Nuwan Janaka</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<!--XMAS2026--><style id="xmas-ts">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#0f766e 0 22px,#f97316 22px 44px,#fff7ed 44px 66px,#be123c 66px 88px)}.xmas-badge{position:fixed;bottom:16px;right:16px;z-index:9998;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;padding:9px 15px;border-radius:14px;font:700 13px system-ui;box-shadow:0 10px 28px rgba(154,52,18,.22)}.xmas-dots{position:fixed;top:10px;left:0;right:0;height:14px;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,#f97316 3px,transparent 4px),radial-gradient(circle,#0f766e 3px,transparent 4px),radial-gradient(circle,#eab308 3px,transparent 4px);background-size:90px 14px,90px 14px,90px 14px;background-position:10px 0,40px 4px,70px 0;opacity:.85}@media(max-width:600px){.xmas-badge{display:none}}</style><div class="xmas-dots"></div><div class="xmas-badge">🎄 Merry Christmas from ToolStack</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
+<script src="../share.js" defer></script>
+</body></html>
+

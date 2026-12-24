@@ -136,8 +136,26 @@
     });
   }
 
+  // GA4: every external link click (outbound_click), in addition to
+  // visit_tool above. Never blocks navigation.
+  function trackOutbound(e) {
+    if (!e.target.closest || typeof window.gtag !== "function") return;
+    var link = e.target.closest('a[href^="http"]');
+    if (!link || link.hostname === window.location.hostname) return;
+    var params = {
+      link_url: link.href,
+      link_domain: link.hostname,
+      link_text: (link.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      page_location: window.location.href
+    };
+    var name = link.getAttribute("data-tool") || link.getAttribute("data-name");
+    if (name) params.tool_name = name;
+    window.gtag("event", "outbound_click", params);
+  }
+
   document.addEventListener("click", function (e) {
     trackVisitTool(e);
+    trackOutbound(e);
     var copyBtn = e.target.closest("[data-copy]");
     if (copyBtn) {
       closeMenu();

@@ -15,3 +15,19 @@ Every new tool/path/quiz/calculator/guide/article page, before pushing:
    ToolStack: python3 scripts/page_guard.py --root . --base https://thetoolstackreviews.com <page>
    GSH:       python3 _scripts/page_guard.py --root . --base https://theglobalsocialhub.com <page>
    CI (Page Guard workflow) re-checks changed pages on every push and fails red.
+
+## Scheduling an article (schedule-time gate, 2026-12-25)
+
+A defective article must NOT be possible to schedule. Schedule ONLY via:
+
+    python3 scripts/schedule_article.py --article <file.html> --dest guides/x.html \
+      --folder dayXX --date YYYY-MM-DD --category-hub categories/<hub>.html \
+      --card card.html --card2 card2.html --anchor <href> --image <hero.webp> \
+      [--approved]
+
+It runs the full guard first (title 15-65, full meta, canonical/og/twitter,
+og:image real 1200x630, duplicate attrs, broken refs, internal links >=3,
+schema=H1, US spelling) and REFUSES with the defect list, touching nothing
+(no zip entry, no queue entry). --approved only after Nuwan saw it and said OK.
+`.github/workflows/queue-guard.yml` re-checks every scheduled article on any
+queue change and fails red naming defects. Publish-time guard is last line only.

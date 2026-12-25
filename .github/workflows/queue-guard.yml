@@ -1,0 +1,24 @@
+name: Queue Guard (schedule-time)
+on:
+  push:
+    paths:
+      - "queue/**"
+      - "scripts/queue_guard.py"
+      - "scripts/prepublish_guard.py"
+      - "scripts/schedule_article.py"
+      - ".github/workflows/queue-guard.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  queue-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: No defective article may stay scheduled
+        run: python scripts/queue_guard.py

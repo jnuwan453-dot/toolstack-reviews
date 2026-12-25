@@ -14,6 +14,14 @@ OK'd for scheduling publishes automatically on its date
 with no further asking. KILL SWITCH: if a file named HOLD exists in
 queue/, nothing publishes at all and the run exits 0.
 
+Per-article isolation (2026-12-25): one due article failing the
+pre-publish guard (or any per-entry error) is HELD — left queued,
+fully rolled back (article/images/sitemap/hub/category), reported —
+and the day's other article still publishes. Exit 2 means "state
+saved, but article(s) held" (workflow commits the good publish, then
+fails the run so 04:35 verification sees it); exit 1 remains
+catastrophic (nothing committed, next run retries).
+
 For every approved entry whose date is today or earlier
 (Asia/Colombo) and whose status is queued:
   - article copied to its guides/ or comparisons/ path
@@ -562,11 +570,41 @@ def main() -> int:
     WORK.mkdir(parents=True)
     with zipfile.ZipFile(QUEUE_ZIP) as z:
         z.extractall(WORK)
+    held = []  # (article, error) per-article isolation 2026-12-25
+    published = []
     try:
         for e in due:
-            publish_entry(e, WORK)
+            # Snapshot everything publish_entry may touch, so a held
+            # article rolls back completely and cannot block or
+            # corrupt the day's other article.
+            snap = {}
+            for rel in ["sitemap.xml", e["hub"], e.get("category_hub")]:
+                if rel and (ROOT / rel).exists():
+                    snap[rel] = (ROOT / rel).read_bytes()
+            dst = ROOT / e["article"]
+            dst_before = dst.read_bytes() if dst.exists() else None
+            images_before = ({p.name for p in (ROOT / "images").iterdir()}
+                             if (ROOT / "images").is_dir() else set())
+            try:
+                publish_entry(e, WORK)
+            except Exception as exc:
+                for rel, data in snap.items():
+                    (ROOT / rel).write_bytes(data)
+                if dst_before is None:
+                    if dst.exists():
+                        dst.unlink()
+                else:
+                    dst.write_bytes(dst_before)
+                if (ROOT / "images").is_dir():
+                    for img in (ROOT / "images").iterdir():
+                        if img.name not in images_before and img.is_file():
+                            img.unlink()
+                held.append((e["article"], str(exc)))
+                print(f"HELD (not published): {e['article']} - {exc}")
+                continue
             e["status"] = "published"
             e["published_on"] = today.isoformat()
+            published.append(e)
             print(f"Published: {e['article']} (due {e['date']})")
     finally:
         shutil.rmtree(WORK, ignore_errors=True)
@@ -575,11 +613,16 @@ def main() -> int:
         encoding="utf-8")
     refresh_homepage_latest(entries)
     rc = finish_run()
-    if rc != 0:
-        return rc
-    ping_indexnow([f"{SITE}/{e['article']}" for e in due]
-                  + [f"{SITE}/", f"{SITE}/sitemap.xml"])
-    return 0
+    if published:
+        ping_indexnow([f"{SITE}/{e['article']}" for e in published]
+                      + [f"{SITE}/", f"{SITE}/sitemap.xml"])
+    if held:
+        print(f"HELD {len(held)} article(s) this run: "
+              + ", ".join(a for a, _ in held))
+    # Exit 2 = state saved but article(s) held / future-link problem:
+    # workflow commits the good publish, then fails the run so the
+    # 04:35 verification sees it. Exit 1 stays catastrophic.
+    return 2 if (held or rc != 0) else 0
 
 if __name__ == "__main__":
     sys.exit(main())

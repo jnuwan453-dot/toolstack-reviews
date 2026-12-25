@@ -77,6 +77,12 @@
     .node.center .pill{font-size:17px;padding:14px 16px;max-width:170px}
     .node.center{z-index:2}
   }
+
+  button{min-height:48px;touch-action:manipulation}
+  .node{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  @media(prefers-reduced-motion:reduce){
+    .world,.node,.branch,.progress i{transition:none!important;animation:none!important}
+  }
 </style>
 </head>
 <body>
@@ -155,12 +161,17 @@ const DATA = {
   outro: '<b>That is the whole path.</b> Pick one tool, learn the basics, use it daily, and check the limits before you pay. Simple, honest, and it works.'
 };
 
-/* ---------- renderer (do not edit per path) ---------- */
+/* ---------- renderer (do not edit per path) ----------
+   Robust timed sequence: a single setTimeout chain drives every
+   stage. It never waits on audio, narration, animation-end or
+   transition-end events, so Play can never stall mid-path. */
 const $=s=>document.querySelector(s);
 $('#title').innerHTML=DATA.titleHTML;
 $('#subtitle').textContent=DATA.subtitle;
 const nodesEl=$('#nodes'), svg=$('#branches'), world=$('#world');
+const playBtn=$('#playBtn'), bar=$('#bar'), captionEl=$('#caption');
 const NS='http://www.w3.org/2000/svg';
+const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function node(label,sub,x,y,cls,color){
   const d=document.createElement('div');
   d.className='node '+cls; d.style.left=x+'%'; d.style.top=y+'%';
@@ -175,63 +186,150 @@ function branch(x1,y1,x2,y2,color){
   svg.appendChild(p); return p;
 }
 /* pull edge nodes inward on narrow screens so no word is ever cropped (rule 99) */
-const FX = innerWidth<620 ? (x=>50+(x-50)*0.70) : (x=>x);
+const FX = innerWidth<620 ? (x=>50+(x-50)*0.62) : (x=>50+(x-50)*0.90);
+const FXK = innerWidth<620 ? (x=>50+(x-50)*0.62) : (x=>50+(x-50)*0.80);
 const centerEl=node(DATA.center.label,DATA.center.sub,50,50,'center');
 const stepEls=DATA.steps.map(s=>{
   const sx=FX(s.x);
   const el=node(s.label,'',sx,s.y,'step',s.color);
   const br=branch(50,50,sx,s.y,s.color);
-  const kids=s.children.map(c=>({el:node(c.label,'',FX(c.x),c.y,'',s.color),br:branch(sx,s.y,FX(c.x),c.y,s.color)}));
+  const kids=s.children.map(c=>({el:node(c.label,'',FXK(c.x),c.y,'',s.color),br:branch(sx,s.y,FXK(c.x),c.y,s.color)}));
   el.addEventListener('click',()=>showCaption(s.caption,el));
   return {s,el,br,kids};
 });
 $('#cards').innerHTML=DATA.steps.map((s,i)=>
   '<article class="card"><div class="num" style="background:'+s.color+'">'+(i+1)+'</div><h2>'+s.label.split('· ')[1]+'</h2><p>'+s.card+'</p></article>').join('');
 
-let timers=[];
-function clearTimers(){timers.forEach(clearTimeout);timers=[]}
-function later(fn,ms){timers.push(setTimeout(fn,ms))}
 function showCaption(html,activeEl){
-  $('#caption').innerHTML=html;
+  captionEl.innerHTML=html;
   document.querySelectorAll('.node.active').forEach(n=>n.classList.remove('active'));
   if(activeEl)activeEl.classList.add('active');
 }
 function camera(x,y,scale){
-  world.style.transform='translate('+(50-x)*0.55+'%,'+(50-y)*0.55+'%) scale('+scale+')';
+  world.style.transform=reducedMotion?'scale(1)':
+    'translate('+(50-x)*0.30+'%,'+(50-y)*0.30+'%) scale('+scale+')';
 }
-function reset(){
-  clearTimers();
-  document.querySelectorAll('.node,.branch').forEach(n=>n.classList.remove('on','active'));
-  world.style.transform='scale(1)';
-  $('#bar').style.width='0%';
-  showCaption('Press <b>Play the path</b> and watch the map grow, step by step.');
+
+/* Stage list: centre first, one stage per step, outro last.
+   Each stage knows how long it stays on screen. */
+const STEP_MS=2500, CENTER_MS=1600;
+const stages=[{ms:CENTER_MS,run(){
+    centerEl.classList.add('on');camera(50,50,1.05);
+    showCaption('<b>'+DATA.center.label+'</b> — four steps, in order. No overwhelm, no hype.',centerEl);
+  }}];
+stepEls.forEach((st,i)=>{
+  stages.push({ms:STEP_MS,run(){
+    st.br.classList.add('on');st.el.classList.add('on');
+    st.kids.forEach((k,j)=>{
+      k.el.style.transitionDelay=(0.55+j*0.5)+'s';
+      k.br.style.transitionDelay=(0.45+j*0.5)+'s';
+      k.br.classList.add('on');k.el.classList.add('on');
+    });
+    camera(st.s.x,st.s.y,1.08);
+    showCaption(st.s.caption,st.el);
+  }});
+});
+stages.push({ms:0,run(){
+  camera(50,50,1);showCaption(DATA.outro,centerEl);
+}});
+const TOTAL_MS=stages.reduce((a,s)=>a+s.ms,0);
+
+let state='idle';           /* idle | playing | paused | done */
+let stageIndex=0, timer=null, stageStartedAt=0, remainingMs=0, elapsedBeforeStage=0;
+
+function setProgress(pct,animateMs){
+  bar.style.transition=animateMs>0&&!reducedMotion?('width '+animateMs+'ms linear'):'none';
+  bar.style.width=Math.max(0,Math.min(100,pct))+'%';
 }
-function play(){
-  reset();
-  const total=DATA.steps.length;
-  later(()=>{centerEl.classList.add('on');camera(50,50,1.12);
-    showCaption('<b>'+DATA.center.label+'</b> — four steps, in order. No overwhelm, no hype.',centerEl);},350);
-  DATA.steps.forEach((st,i)=>{
-    const t=1700+i*2600;
-    later(()=>{st.br.classList.add('on');st.el.classList.add('on');
-      camera(st.s.x,st.s.y,1.18);showCaption(st.s.caption,st.el);
-      $('#bar').style.width=((i+1)/total*100)+'%';},t);
-    st.kids.forEach((k,j)=>later(()=>{k.br.classList.add('on');k.el.classList.add('on');},t+650+j*550));
+function freezeProgress(){
+  const wrap=bar.parentElement.getBoundingClientRect().width||1;
+  const pct=bar.getBoundingClientRect().width/wrap*100;
+  setProgress(pct,0);
+}
+function setButton(){
+  playBtn.textContent = state==='playing' ? '❚❚ Pause'
+    : state==='paused' ? '▶ Resume'
+    : state==='done'   ? '↻ Play again'
+    : '▶ Play the path';
+  playBtn.setAttribute('aria-label',playBtn.textContent.replace(/^[▶❚❚↻ ]+/,''));
+}
+function clearStage(){
+  document.querySelectorAll('.node,.branch').forEach(n=>{
+    n.classList.remove('on','active');n.style.transitionDelay='0s';
   });
-  later(()=>{camera(50,50,1);showCaption(DATA.outro,centerEl);},1700+total*2600+400);
+  world.style.transform='scale(1)';
+}
+function schedule(ms){
+  clearTimeout(timer);
+  remainingMs=ms;stageStartedAt=Date.now();
+  timer=setTimeout(advance,ms);
+}
+function runStage(i){
+  stageIndex=i;
+  stages[i].run();
+  if(i>=stages.length-1){           /* outro: finished */
+    state='done';setProgress(100,0);setButton();return;
+  }
+  const doneMs=stages.slice(0,i).reduce((a,s)=>a+s.ms,0);
+  elapsedBeforeStage=doneMs;
+  setProgress(doneMs/TOTAL_MS*100,0);
+  /* force reflow so the linear fill animates from the start value */
+  void bar.offsetWidth;
+  setProgress((doneMs+stages[i].ms)/TOTAL_MS*100,stages[i].ms);
+  schedule(stages[i].ms);
+}
+function advance(){runStage(stageIndex+1);}
+function startPlay(){
+  clearTimeout(timer);clearStage();setProgress(0,0);
+  state='playing';setButton();
+  runStage(0);
+}
+function pausePlay(){
+  clearTimeout(timer);
+  remainingMs=Math.max(0,remainingMs-(Date.now()-stageStartedAt));
+  freezeProgress();
+  state='paused';setButton();
+}
+function resumePlay(){
+  state='playing';setButton();
+  const doneMs=elapsedBeforeStage+(stages[stageIndex].ms-remainingMs);
+  setProgress(doneMs/TOTAL_MS*100,0);
+  void bar.offsetWidth;
+  setProgress((elapsedBeforeStage+stages[stageIndex].ms)/TOTAL_MS*100,remainingMs);
+  schedule(remainingMs);
 }
 function showAll(){
-  clearTimers();
+  clearTimeout(timer);clearStage();
   document.querySelectorAll('.node,.branch').forEach(n=>n.classList.add('on'));
-  world.style.transform='scale(1)';$('#bar').style.width='100%';
+  world.style.transform='scale(1)';
+  state='done';setProgress(100,0);setButton();
   showCaption(DATA.outro,centerEl);
 }
-$('#playBtn').addEventListener('click',play);
-$('#replayBtn').addEventListener('click',play);
+playBtn.addEventListener('click',()=>{
+  if(state==='playing')pausePlay();
+  else if(state==='paused')resumePlay();
+  else startPlay();
+});
+$('#replayBtn').addEventListener('click',startPlay);
 $('#allBtn').addEventListener('click',showAll);
-reset();
-if(new URLSearchParams(location.search).has('all'))showAll();
-if(new URLSearchParams(location.search).has('play'))play();
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden&&state==='playing')pausePlay();
+});
+
+/* Auto-play on load so the map is never blank. With reduced
+   motion, show the finished map statically instead. */
+const params=new URLSearchParams(location.search);
+if(params.has('all')||reducedMotion&&!params.has('play')){
+  showAll();
+}else{
+  centerEl.classList.add('on');
+  showCaption('<b>'+DATA.center.label+'</b> — four steps, in order. No overwhelm, no hype.',centerEl);
+  state='playing';setButton();
+  schedule(400);
+  /* first timer just kicks off stage 0 properly */
+  clearTimeout(timer);
+  timer=setTimeout(startPlay,400);
+}
 </script>
 </body>
 </html>

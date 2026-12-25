@@ -258,16 +258,15 @@
     "article_file": "notion-alternatives.html",
     "hub": "best-tools.html",
     "image": "notion-alternatives-hook.webp",
-    "status": "published",
+    "status": "queued",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Shown in chat 2026-12-06 with the rebuilt hook photo (signpost + Obsidian/Coda badges); title fixed to 64 chars first; Nuwan approved.",
-    "category_hub": "categories/reviews-comparisons.html",
-    "published_on": "2026-12-25"
+    "category_hub": "categories/reviews-comparisons.html"
   },
   {
-    "date": "2026-12-28",
+    "date": "2027-01-04",
     "folder": "day16",
     "article": "guides/automate-invoice-processing-with-ai.html",
     "article_file": "automate-invoice-processing-with-ai.html",
@@ -733,16 +732,15 @@
     "article_file": "runway-pricing-2026.html",
     "hub": "best-tools.html",
     "image": "runway-pricing-2026-hook.webp",
-    "status": "published",
+    "status": "queued",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo.",
-    "category_hub": "categories/ai-video-audio-content.html",
-    "published_on": "2026-12-25"
+    "category_hub": "categories/ai-video-audio-content.html"
   },
   {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "folder": "day48",
     "article": "guides/is-canva-pro-worth-it.html",
     "article_file": "is-canva-pro-worth-it.html",
@@ -756,7 +754,7 @@
     "category_hub": "categories/ai-video-audio-content.html"
   },
   {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "folder": "day49",
     "article": "guides/best-free-ai-tools-for-students.html",
     "article_file": "best-free-ai-tools-for-students.html",
@@ -785,7 +783,7 @@
     "published_on": "2026-12-19"
   },
   {
-    "date": "2026-12-27",
+    "date": "2027-01-03",
     "folder": "day51",
     "article": "guides/best-ai-tools-2027.html",
     "article_file": "best-ai-tools-2027.html",
@@ -799,7 +797,7 @@
     "category_hub": "categories/reviews-comparisons.html"
   },
   {
-    "date": "2026-12-27",
+    "date": "2027-01-03",
     "folder": "day52",
     "article": "guides/calendly-alternatives.html",
     "article_file": "calendly-alternatives.html",
@@ -828,7 +826,7 @@
     "published_on": "2026-12-23"
   },
   {
-    "date": "2026-12-28",
+    "date": "2027-01-04",
     "folder": "day54",
     "article": "guides/buffer-vs-hootsuite.html",
     "article_file": "buffer-vs-hootsuite.html",
@@ -896,5 +894,71 @@
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan approved all 8 queue-gap drafts in chat 2026-12-19 after premium v2 heroes. Jan 1 SECOND article; Jan 1 first article (best AI tools for YouTubers, day20) untouched. Adapted to premium site template (navy/violet pink-orange gradient, photo-first); prices checked December 19, 2026.",
     "category_hub": "categories/reviews-comparisons.html"
+  },
+  {
+    "date": "2026-12-26",
+    "folder": "day59",
+    "article": "guides/github-copilot-alternatives.html",
+    "article_file": "github-copilot-alternatives.html",
+    "hub": "best-tools.html",
+    "image": "github-copilot-alternatives-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/ai-coding-web-app-builders.html"
+  },
+  {
+    "date": "2026-12-26",
+    "folder": "day60",
+    "article": "guides/creatify-alternatives.html",
+    "article_file": "creatify-alternatives.html",
+    "hub": "best-tools.html",
+    "image": "creatify-alternatives-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-27",
+    "folder": "day61",
+    "article": "guides/how-much-does-chatgpt-cost.html",
+    "article_file": "how-much-does-chatgpt-cost.html",
+    "hub": "best-tools.html",
+    "image": "how-much-does-chatgpt-cost-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/reviews-comparisons.html"
+  },
+  {
+    "date": "2026-12-27",
+    "folder": "day62",
+    "article": "guides/best-free-ai-video-generators-no-watermark.html",
+    "article_file": "best-free-ai-video-generators-no-watermark.html",
+    "hub": "best-tools.html",
+    "image": "best-free-ai-video-generators-no-watermark-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/ai-video-audio-content.html"
+  },
+  {
+    "date": "2026-12-28",
+    "folder": "day63",
+    "article": "guides/cal-com-alternatives.html",
+    "article_file": "cal-com-alternatives.html",
+    "hub": "best-tools.html",
+    "image": "cal-com-alternatives-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/productivity-workspace.html"
+  },
+  {
+    "date": "2026-12-28",
+    "folder": "day64",
+    "article": "guides/best-free-ai-image-generators.html",
+    "article_file": "best-free-ai-image-generators.html",
+    "hub": "best-tools.html",
+    "image": "best-free-ai-image-generators-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/ai-video-audio-content.html"
   }
 ]

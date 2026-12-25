@@ -198,9 +198,7 @@ footer{background:#0f2a43;color:#cfe0ea;padding:36px 0}footer a{color:#fff}
 <div class="k">Topic request box</div>
 <h3>What do you want to learn next?</h3>
 <p>Tell us the skill, tool, or workflow you wish we would teach — prompting for a specific job, a free video workflow, AI for your small business, anything. Requests are read by our team and help choose future lessons and guides. We cannot promise every topic, but every request is seen.</p>
-<form action="https://formsubmit.co/contact@thetoolstackreviews.com" method="POST">
-<input type="hidden" name="_subject" value="New learning topic request — ToolStack Reviews Learn">
-<input type="hidden" name="_template" value="table">
+<form data-form-mail="learn-toolstack" method="POST">
 <input type="hidden" name="source_page" value="learn.html">
 <label for="ts-req-who">Who is asking?</label>
 <select id="ts-req-who" name="who_is_asking" required>
@@ -237,4 +235,4 @@ document.querySelectorAll('.pick').forEach(b=>b.addEventListener('click',()=>{do
 show('beginner');
 </script>
 <script src="share.js" defer></script>
-</body></html>
+<script src="/form-mail.js" defer></script></body></html>

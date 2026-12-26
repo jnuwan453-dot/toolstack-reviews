@@ -12,7 +12,8 @@ actual = len(tools)
 finder = root / "free-plan-finder.html"
 rows = re.findall(r'data-status="(yes|no|nc)"', finder.read_text(errors="ignore"))
 free = rows.count("yes")
-print(f"tools={actual} free={free} finder_rows={len(rows)}")
+guides = len(list((root / "guides").glob("*.html")))
+print(f"tools={actual} free={free} guides={guides} finder_rows={len(rows)}")
 if len(rows) != actual:
     print("WARNING: finder rows != tool pages - add the missing row(s) by hand, "
           "then re-run. Counts below still synced to actual tool pages.")
@@ -33,6 +34,7 @@ for name in ["index.html", "best-tools.html", "compare-tools.html",
     s = re.sub(r"<b>\d+</b> tools checked", f"<b>{actual}</b> tools checked", s)
     s = re.sub(r"\d+ state a free plan", f"{free} state a free plan", s)
     s = re.sub(r"\d+ have a free plan", f"{free} have a free plan", s)
+    s = re.sub(r"\d+ guides &amp; reviews live", f"{guides} guides &amp; reviews live", s)
     if s != o:
         p.write_text(s); print("synced", name)
 sm = root / "sitemap.xml"

@@ -28,7 +28,7 @@ def clean(t): return html.unescape(re.sub(r'\s+',' ',t)).strip()
 def page_info(path,text):
     slug=os.path.basename(path)[:-5]
     title=clean(re.search(r'<title>(.*?)</title>',text,re.S).group(1)) if re.search(r'<title>(.*?)</title>',text,re.S) else slug
-    name=re.split(r'[:—|]',title)[0].strip()
+    name=re.split(r'[:-|]',title)[0].strip()
     name=re.sub(r'\s+(Review|Pricing).*$','',name).strip() or slug.replace('-',' ').title()
     cats=re.findall(r'categories/([a-z0-9-]+)\.html',text)
     cat=cats[0] if cats else 'reviews-comparisons'

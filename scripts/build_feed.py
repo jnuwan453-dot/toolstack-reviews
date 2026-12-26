@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_feed.py — Generate the ToolStack Reviews RSS 2.0 feed (feed.xml).
+build_feed.py, Generate the ToolStack Reviews RSS 2.0 feed (feed.xml).
 
 Source of truth: the sitemap. Default mode fetches the LIVE sitemap
 (https://thetoolstackreviews.com/sitemap.xml) and each article page;
@@ -9,12 +9,12 @@ instead (used by publish_scheduled.py, so a just-published article is in
 the feed in the same commit, before it is live). Every URL under
 /guides/ and /comparisons/ is included; headline and publish date come from
 the page's own Article JSON-LD, description from its meta description and the
-hero image from og:image — so the feed can never drift from the live site.
+hero image from og:image, so the feed can never drift from the live site.
 
 Output: valid RSS 2.0, newest first, all published guides+comparisons
 (--max N caps it), channel link = homepage, with media:content image.
 Articles publish in the ~04:30 Asia/Colombo slot; that time is used with the
-page's datePublished date. Stdlib only — runs in GitHub Actions.
+page's datePublished date. Stdlib only, runs in GitHub Actions.
 
 Usage:
     python3 build_feed.py [--out feed.xml] [--sitemap URL] [--max N] [--local]
@@ -33,7 +33,7 @@ from xml.dom import minidom
 SITE = "https://thetoolstackreviews.com"
 FEED_URL = SITE + "/feed.xml"
 CHANNEL_TITLE = "ToolStack Reviews"
-CHANNEL_DESC = "Honest AI tool reviews, comparisons and practical guides — real pricing, no hype."
+CHANNEL_DESC = "Honest AI tool reviews, comparisons and practical guides, real pricing, no hype."
 COLOMBO = timezone(timedelta(hours=5, minutes=30))
 PUBLISH_TIME = time(4, 30)  # ToolStack daily publish slot, Asia/Colombo
 UA = {"User-Agent": "ToolStack-FeedBuilder/1.0 (+https://thetoolstackreviews.com/)"}

@@ -4,7 +4,7 @@
   python3 onesignal_install.py <site_root> <app_id>
 
 The snippet carries the approved prompt delay (2026-12-19): official
-OneSignal Web SDK v16 promptOptions slidedown delay — auto-prompt from
+OneSignal Web SDK v16 promptOptions slidedown delay, auto-prompt from
 the 2nd pageview after a 20s wait. Init options apply to Custom Code
 Setup; a dashboard-configured (Typical Site) prompt keeps its
 dashboard delay instead. Pages that already have the SDK script but

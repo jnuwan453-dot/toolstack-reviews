@@ -2,7 +2,7 @@
 """Guardian check: reads the live sitemap.xml, verifies every URL
 returns HTTP 200, each page's og:image / first images load, and no
 live page links a guides//comparisons/ article that is not in the
-sitemap (a future article — the link would 404; Batch B, 2026-12-21).
+sitemap (a future article, the link would 404; Batch B, 2026-12-21).
 Prints a Markdown report of failures; exits 1 when problems found.
 Set SITE to the site origin."""
 import os, posixpath, re, sys, time, urllib.request, urllib.error
@@ -123,7 +123,7 @@ def main():
         print(f"\n## Guardian check FAILED for {SITE}\n")
         for url, problems in failures.items():
             for p in problems:
-                print(f"- {url} — {p}")
+                print(f"- {url}, {p}")
         return 1
     print(f"All {len(urls)} pages and their images are healthy.")
     return 0

@@ -1,4 +1,4 @@
-/* ToolStack Reviews — share & copy-link buttons on tool cards.
+/* ToolStack Reviews, share & copy-link buttons on tool cards.
    Buttons carry data-url (the tool's page on this site) and data-name.
    Copy: clipboard with a "Copied" confirmation. Share: native share sheet
    where available, otherwise a small menu of share links. */
@@ -23,7 +23,7 @@
 
   function shareLinks(url, name) {
     var u = encodeURIComponent(url);
-    var title = name + " — ToolStack Reviews";
+    var title = name + " - ToolStack Reviews";
     var text = encodeURIComponent(title);
     return [
       { label: "X", href: "https://twitter.com/intent/tweet?url=" + u + "&text=" + text },
@@ -169,7 +169,7 @@
       if (openBtn === shareBtn) { closeMenu(); return; }
       if (navigator.share) {
         closeMenu();
-        navigator.share({ title: name + " — ToolStack Reviews", url: url }).catch(function (err) {
+        navigator.share({ title: name + " - ToolStack Reviews", url: url }).catch(function (err) {
           if (!err || err.name !== "AbortError") showMenu(shareBtn, url, name);
         });
       } else {

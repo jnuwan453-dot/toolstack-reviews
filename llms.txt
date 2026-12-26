@@ -54,17 +54,17 @@
 - [Sitemap](https://thetoolstackreviews.com/sitemap.xml)
 - [RSS feed](https://thetoolstackreviews.com/feed.xml)
 - [LocalSend](https://thetoolstackreviews.com/tools/localsend.html): Free, open-source AirDrop alternative for every device on the same Wi-Fi.
-- [AppFlowy](https://thetoolstackreviews.com/tools/appflowy.html): Open-source Notion alternative for notes, docs and projects — local, offline or self-hosted, with a small free cloud.
-- [MoneyPrinterTurbo](https://thetoolstackreviews.com/tools/moneyprinterturbo.html): Free open-source short-video automation — with honest warnings on API costs, reused-content and music copyright risks.
+- [AppFlowy](https://thetoolstackreviews.com/tools/appflowy.html): Open-source Notion alternative for notes, docs and projects, local, offline or self-hosted, with a small free cloud.
+- [MoneyPrinterTurbo](https://thetoolstackreviews.com/tools/moneyprinterturbo.html): Free open-source short-video automation, with honest warnings on API costs, reused-content and music copyright risks.
 - [Agent Skills](https://thetoolstackreviews.com/tools/agent-skills.html): Free MIT skill pack giving coding agents a spec-plan-build-test-review-ship workflow.
 - [AutoClip](https://thetoolstackreviews.com/tools/autoclip.html): Free MIT local-first OpusClip alternative for clipping your own long videos into captioned vertical shorts.
 - [Voicebox](https://thetoolstackreviews.com/tools/voicebox.html): Free MIT local voice studio for own-voice cloning, text-to-speech and dictation.
 - [Social Media Skills](https://thetoolstackreviews.com/tools/social-media-skills.html): 17 free MIT social media content skills for Claude Code and Codex; draft-only workflow.
 - [Matt Pocock Skills](https://thetoolstackreviews.com/tools/matt-pocock-skills.html): Free MIT engineering skill pack by Matt Pocock for interview-first coding-agent workflows.
 - [Agency Agents](https://thetoolstackreviews.com/tools/agency-agents.html): Free MIT library of 284 specialist AI agent personas across 18 divisions.
-- [OpenSEO](https://thetoolstackreviews.com/tools/openseo.html): Open-source SEO tool: free software, pay-as-you-go data — keyword, rank, backlink and audit data without the suite bill.
-- [Recordly](https://thetoolstackreviews.com/tools/recordly.html): Free-for-personal-use screen recorder with auto-zooms — commercial use of the official app needs Plus.
-- [Upscayl](https://thetoolstackreviews.com/tools/upscayl.html): Free open-source AI image upscaler that runs locally — needs a Vulkan-compatible GPU.
+- [OpenSEO](https://thetoolstackreviews.com/tools/openseo.html): Open-source SEO tool: free software, pay-as-you-go data, keyword, rank, backlink and audit data without the suite bill.
+- [Recordly](https://thetoolstackreviews.com/tools/recordly.html): Free-for-personal-use screen recorder with auto-zooms, commercial use of the official app needs Plus.
+- [Upscayl](https://thetoolstackreviews.com/tools/upscayl.html): Free open-source AI image upscaler that runs locally, needs a Vulkan-compatible GPU.
 - [Skydive](https://thetoolstackreviews.com/tools/skydive.html): OpenAI real-time computer use in the ChatGPT desktop app for Mac and Windows; not free, from $100/month, checked 24 December 2026.
 - [Stitch Loop](https://thetoolstackreviews.com/tools/stitch-loop.html): Google Labs long-running product agent for GitHub code and live metrics; global waitlist only, no published price, checked 24 December 2026.
 - [Freefall](https://thetoolstackreviews.com/tools/freefall.html): Free MIT voice-controlled computer agent for macOS; bring your own model/API, early software, checked 24 December 2026.
@@ -93,8 +93,8 @@
 
 - [Learn AI Tools Free](https://thetoolstackreviews.com/learn.html): Beginner learning paths for AI tools plus official free courses.
 - [AI Basics for Beginners](https://thetoolstackreviews.com/ai-basics.html): Free step-by-step AI basics path.
-- [Prompting Well](https://thetoolstackreviews.com/prompting-well.html): Free prompting learning path — goal, context, format, examples and checking answers.
-- [AI for Freelancers](https://thetoolstackreviews.com/ai-for-freelancers.html): Free freelancer learning path — proposals, client emails, invoices and cost tracking.
-- [AI Video & Audio Creator](https://thetoolstackreviews.com/ai-video-audio-creator.html): Free creator learning path — planning, scripting, voice, editing and publishing.
-- [AI Coding Starter](https://thetoolstackreviews.com/ai-coding-starter.html): Free beginner coding learning path — choosing tools, reading code and testing.
-- [Free Tools Starter](https://thetoolstackreviews.com/free-tools-starter.html): Free tools learning path — writing, design, notes and search with useful free plans.
+- [Prompting Well](https://thetoolstackreviews.com/prompting-well.html): Free prompting learning path, goal, context, format, examples and checking answers.
+- [AI for Freelancers](https://thetoolstackreviews.com/ai-for-freelancers.html): Free freelancer learning path, proposals, client emails, invoices and cost tracking.
+- [AI Video & Audio Creator](https://thetoolstackreviews.com/ai-video-audio-creator.html): Free creator learning path, planning, scripting, voice, editing and publishing.
+- [AI Coding Starter](https://thetoolstackreviews.com/ai-coding-starter.html): Free beginner coding learning path, choosing tools, reading code and testing.
+- [Free Tools Starter](https://thetoolstackreviews.com/free-tools-starter.html): Free tools learning path, writing, design, notes and search with useful free plans.

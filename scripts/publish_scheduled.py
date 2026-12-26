@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Publish scheduled articles for thetoolstackreviews.com — INSERT MODE.
+"""Publish scheduled articles for thetoolstackreviews.com, INSERT MODE.
 
 Reads queue/queue.json. Payloads live in queue/toolstack-queue.zip:
 each day folder holds the article file, card.html (the hub card) and
 anchor.txt (the href of the hub card to insert after).
 
 APPROVAL GATE (added 2026-12-04, permanent fix): an entry publishes
-only when its "approved" field is exactly true — set only after Nuwan
+only when its "approved" field is exactly true, set only after Nuwan
 has seen that article and OK'd it for scheduling. A missing, false or
 any other value means NOT approved (fail-closed): the entry is logged
 as "SKIPPED (not approved)" and left untouched. An article Nuwan has
@@ -15,8 +15,8 @@ with no further asking. KILL SWITCH: if a file named HOLD exists in
 queue/, nothing publishes at all and the run exits 0.
 
 Per-article isolation (2026-12-25): one due article failing the
-pre-publish guard (or any per-entry error) is HELD — left queued,
-fully rolled back (article/images/sitemap/hub/category), reported —
+pre-publish guard (or any per-entry error) is HELD, left queued,
+fully rolled back (article/images/sitemap/hub/category), reported -
 and the day's other article still publishes. Exit 2 means "state
 saved, but article(s) held" (workflow commits the good publish, then
 fails the run so 04:35 verification sees it); exit 1 remains
@@ -137,7 +137,7 @@ def webp_width(path: Path):
 def srcset_attrs(img_name: str, sizes: str) -> str:
     """srcset/sizes attributes for a card image, or "" if the
     -480w/-800w variants (see scripts/srcset_variants.py) are not
-    on disk — a card must never point at a variant that would 404."""
+    on disk, a card must never point at a variant that would 404."""
     stem = img_name.rsplit(".", 1)[0]
     variants = [ROOT / "images" / f"{stem}-{w}w.webp" for w in (480, 800)]
     if not all(p.exists() for p in variants):
@@ -151,7 +151,7 @@ def srcset_attrs(img_name: str, sizes: str) -> str:
 
 ONESIGNAL_APP_ID = "108c26e9-43e4-4669-af7b-4e314b6247fd"
 # Prompt delay (approved 2026-12-19): official OneSignal Web SDK v16
-# promptOptions slidedown delay — auto-prompt from the 2nd pageview,
+# promptOptions slidedown delay, auto-prompt from the 2nd pageview,
 # after a 20s wait. Init options apply to Custom Code Setup; a
 # dashboard-configured (Typical Site) prompt keeps its dashboard delay.
 ONESIGNAL_INIT = (
@@ -304,7 +304,7 @@ def publish_entry(e, work: Path) -> None:
         if len(idx) != 1:
             raise RuntimeError(
                 f'anchor card {anchor} found {len(idx)} times in {e["hub"]} '
-                f'— refusing to guess; hub left unchanged')
+                f'- refusing to guess; hub left unchanged')
         lines.insert(idx[0] + 1, card)
         hub = "\n".join(lines)
         edits_file = folder / "edits.json"
@@ -330,7 +330,7 @@ def publish_entry(e, work: Path) -> None:
             if len(idx) != 1:
                 raise RuntimeError(
                     f'cat-guides marker found {len(idx)} times in '
-                    f'{category_hub} — refusing to guess; '
+                    f'{category_hub}, refusing to guess; '
                     f'category page left unchanged')
             lines.insert(idx[0] + 1, card2)
             cat_path.write_text("\n".join(lines), encoding="utf-8")
@@ -349,7 +349,7 @@ def build_latest_card(e) -> str:
         m = re.search(pattern, text)
         return html.unescape(m.group(1)).strip() if m else ""
     title = meta(r'<meta property="og:title" content="([^"]*)"')
-    title = re.sub(r"\s*[—-]\s*ToolStack Reviews$", "", title)
+    title = re.sub(r"\s*[--]\s*ToolStack Reviews$", "", title)
     desc = meta(r'<meta name="description" content="([^"]*)"')
     if not title or not desc:
         raise RuntimeError(
@@ -391,7 +391,7 @@ def refresh_homepage_latest(entries) -> None:
     grid_close = page.find("\n</div>", grid_open)
     if head == -1 or grid_open == -1 or grid_close == -1:
         raise RuntimeError(
-            "homepage Latest grid not found — refusing to guess; "
+            "homepage Latest grid not found, refusing to guess; "
             "index.html left unchanged")
     old_grid = page[grid_open:grid_close]
     existing = {}
@@ -510,7 +510,7 @@ def finish_run() -> int:
     rebuild_feed()
     problems = check_future_links()
     if problems:
-        print("FUTURE-LINK CHECK FAILED — live pages link unpublished "
+        print("FUTURE-LINK CHECK FAILED, live pages link unpublished "
               "articles (would 404):")
         for prob in problems:
             print(f"  {prob}")
@@ -551,7 +551,7 @@ def main() -> int:
     today = date.fromisoformat(override) if override else today_local()
     print(f"Publish check for Colombo date: {today.isoformat()}")
     if HOLD_FILE.exists():
-        print("PUBLISHING ON HOLD — queue/HOLD file present. Nothing published.")
+        print("PUBLISHING ON HOLD, queue/HOLD file present. Nothing published.")
         return 0
     entries = json.loads(QUEUE_JSON.read_text(encoding="utf-8"))
     for e in entries:

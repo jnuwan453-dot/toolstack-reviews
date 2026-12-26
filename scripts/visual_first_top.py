@@ -42,7 +42,7 @@ def pill_label(h):
                       (['sources'], 'Sources')]:
         if any(k in low for k in keys):
             return lab
-    return ' '.join(h.split()[:3]).rstrip(':—-')
+    return ' '.join(h.split()[:3]).rstrip(':--')
 
 def extract_div(s, start):
     """Return (div_html, end_index) for div starting at start, nesting-aware."""
@@ -172,7 +172,7 @@ def retrofit(path, hero_map=None):
             rows = re.findall(r'<tr><td>(.*?)</td><td>(.*?)</td><td>(.*?)</td><td>(.*?)</td>', kt_div, re.S)
             bullets = []
             for tool, bestfor, price, free in rows[:3]:
-                bullets.append(f"<li><strong>{html.escape(txt(tool))}</strong> — {html.escape(txt(price))} · Free plan: {html.escape(txt(free))}</li>")
+                bullets.append(f"<li><strong>{html.escape(txt(tool))}</strong>, {html.escape(txt(price))} · Free plan: {html.escape(txt(free))}</li>")
             intro_p = re.search(r'<p class="section-intro">(.*?)</p>', kt_div, re.S)
             table_m = re.search(r'<table class="quick-picks">.*?</table>', kt_div, re.S)
             quick_table = ('<h2>Quick picks at a glance</h2>\n'

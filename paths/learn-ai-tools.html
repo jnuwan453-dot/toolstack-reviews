@@ -121,42 +121,42 @@
 
 <footer>
   <p>By <b>Nuwan Janaka · Founder &amp; Editor</b> · ToolStack Reviews</p>
-  <p>Free learning paths, honest tool reviews and real free-plan limits — <a href="../learn.html">all learning paths</a> · <a href="../index.html">thetoolstackreviews.com</a></p>
+  <p>Free learning paths, honest tool reviews and real free-plan limits, <a href="../learn.html">all learning paths</a> · <a href="../index.html">thetoolstackreviews.com</a></p>
 </footer>
 
 <script>
 /* ============================================================
-   REUSABLE TEMPLATE — a new path = a new DATA object only.
+   REUSABLE TEMPLATE, a new path = a new DATA object only.
    Copy this file, replace DATA, save as /paths/<slug>.html
    ============================================================ */
 const DATA = {
   titleHTML: 'Learn AI Tools:<br><span class="grad">Your 4-Step Path</span>',
-  subtitle: 'One clear path from zero to confident. Press play and watch each step open — then tap any bubble to read it again.',
+  subtitle: 'One clear path from zero to confident. Press play and watch each step open, then tap any bubble to read it again.',
   center: { label: 'Learn AI Tools', sub: 'Start here' },
   steps: [
     { color:'#2dd4bf', label:'Step 1 · Pick One Tool', x:22, y:24,
-      caption:'<b>Step 1 — Pick one tool.</b> Do not try ten tools at once. Start with ChatGPT or Claude, and give it one real job.',
+      caption:'<b>Step 1, Pick one tool.</b> Do not try ten tools at once. Start with ChatGPT or Claude, and give it one real job.',
       children:[
         {label:'ChatGPT or Claude', x:10, y:10},
         {label:'One job, one tool', x:13, y:40}
       ],
-      card:'Start with ChatGPT or Claude. One real job, one tool — that is how confidence begins, not by collecting accounts.' },
+      card:'Start with ChatGPT or Claude. One real job, one tool, that is how confidence begins, not by collecting accounts.' },
     { color:'#8b7cf6', label:'Step 2 · Learn the Basics', x:78, y:24,
-      caption:'<b>Step 2 — Learn the basics.</b> Clear prompts get clear answers. Save every prompt that works, so you can reuse it.',
+      caption:'<b>Step 2, Learn the basics.</b> Clear prompts get clear answers. Save every prompt that works, so you can reuse it.',
       children:[
         {label:'Write clear prompts', x:90, y:10},
         {label:'Save prompts that work', x:88, y:40}
       ],
-      card:'Clear prompts get clear answers. Keep a small library of prompts that worked — your future self will thank you.' },
+      card:'Clear prompts get clear answers. Keep a small library of prompts that worked, your future self will thank you.' },
     { color:'#fbbf24', label:'Step 3 · Use It Daily', x:22, y:76,
-      caption:'<b>Step 3 — Use it daily.</b> Writing, study help, images, sound and video. Small daily wins beat one big weekend.',
+      caption:'<b>Step 3, Use it daily.</b> Writing, study help, images, sound and video. Small daily wins beat one big weekend.',
       children:[
         {label:'Writing & study help', x:11, y:62},
         {label:'Images, sound & video', x:13, y:92}
       ],
       card:'Use AI for writing, study help, images, sound and video. Ten useful minutes a day beats one big weekend.' },
     { color:'#fb7185', label:'Step 4 · Check the Limits', x:78, y:76,
-      caption:'<b>Step 4 — Check the limits.</b> Know exactly what the free plan gives you, before you pay for anything.',
+      caption:'<b>Step 4, Check the limits.</b> Know exactly what the free plan gives you, before you pay for anything.',
       children:[
         {label:'Free plan limits', x:89, y:62},
         {label:'Paid: is it worth it?', x:87, y:92}
@@ -220,7 +220,7 @@ function camera(x,y,scale){
 const STEP_MS=2500, CENTER_MS=1600;
 const stages=[{ms:CENTER_MS,run(){
     centerEl.classList.add('on');camera(50,50,1.05);
-    showCaption('<b>'+DATA.center.label+'</b> — four steps, in order. No overwhelm, no hype.',centerEl);
+    showCaption('<b>'+DATA.center.label+'</b>, four steps, in order. No overwhelm, no hype.',centerEl);
   }}];
 stepEls.forEach((st,i)=>{
   stages.push({ms:STEP_MS,run(){
@@ -328,7 +328,7 @@ if(params.has('all')||reducedMotion&&!params.has('play')){
   showAll();
 }else{
   centerEl.classList.add('on');
-  showCaption('<b>'+DATA.center.label+'</b> — four steps, in order. No overwhelm, no hype.',centerEl);
+  showCaption('<b>'+DATA.center.label+'</b>, four steps, in order. No overwhelm, no hype.',centerEl);
   state='playing';setButton();
   schedule(400);
   /* first timer just kicks off stage 0 properly */

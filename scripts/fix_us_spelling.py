@@ -3,7 +3,7 @@
 
 Word-boundary, case-preserving replacements of a curated word list.
 Only .html files are touched. 'analyses' (plural noun) is deliberately
-NOT in the map — it is spelled the same in US English.
+NOT in the map, it is spelled the same in US English.
 Prints a per-file report and totals.
 """
 import os

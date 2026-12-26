@@ -43,12 +43,12 @@
 <p><a class="btn" href="https://claude.com/resources/articles/claude-3d-builds" rel="noopener">Read Anthropic's launch article →</a></p>
 
 <h2>What is Claude 3D Builds?</h2>
-<p>Claude 3D Builds is a type of artifact — an interactive workspace that opens inside a Claude conversation — built for designing physical objects. Anthropic's examples give the flavor: a wall-mounted case for an LED display showing the time, weather, and next train; a bunny-shaped clothes hanger you can tug on in simulation; a low bookshelf sized to fit under a window, complete with a shopping list and assembly steps; and a winged unicorn toy whose gears make its legs trot and wings flap when pushed. The common thread is practical, makeable things rather than decorative renders.</p>
+<p>Claude 3D Builds is a type of artifact, an interactive workspace that opens inside a Claude conversation, built for designing physical objects. Anthropic's examples give the flavor: a wall-mounted case for an LED display showing the time, weather, and next train; a bunny-shaped clothes hanger you can tug on in simulation; a low bookshelf sized to fit under a window, complete with a shopping list and assembly steps; and a winged unicorn toy whose gears make its legs trot and wings flap when pushed. The common thread is practical, makeable things rather than decorative renders.</p>
 <p>Anthropic frames the workflow in three steps: design it, try it, build it. You describe what you want, including key measurements and how you plan to make it, or share a photo, sketch, or CAD file. Claude builds the first version, usually in several minutes, and you refine it through chat, by clicking or circling a spot on the model to flag a change, by typing exact dimensions for individual parts, by editing shapes by hand, and by using measure, section, and explode views to inspect how pieces fit. Earlier versions can be restored, which matters when an edit makes things worse.</p>
 <figure class="section-photo"><img src="../images/claude-3d-builds/sketch.webp" srcset="../images/claude-3d-builds/sketch-480w.webp 480w, ../images/claude-3d-builds/sketch-800w.webp 800w, ../images/claude-3d-builds/sketch.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Hands holding a pencil sketch of a bookshelf over a workbench with wood, calipers, and printed brackets" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative image. A sketch plus measurements is one of the starting points Anthropic describes for a 3D Build.</p>
 
 <h2>How do the simulation and export steps work?</h2>
-<p>The “try it” step puts the design in a scene with simulated physics: push a wheeled toy to see how it moves, tug a hanger to see how it responds, or run a stress test for an early estimate of where a part might bend or break. This is genuinely useful for catching obvious problems — a gear that cannot turn, a part that looks far too thin — before you spend filament and time. It is not engineering certification. Anthropic is explicit that stress results are estimates and that anything holding weight or affecting safety should also be checked in real life. Print a prototype, check the fit against the real object, and load it gradually before trusting it.</p>
+<p>The “try it” step puts the design in a scene with simulated physics: push a wheeled toy to see how it moves, tug a hanger to see how it responds, or run a stress test for an early estimate of where a part might bend or break. This is genuinely useful for catching obvious problems, a gear that cannot turn, a part that looks far too thin, before you spend filament and time. It is not engineering certification. Anthropic is explicit that stress results are estimates and that anything holding weight or affecting safety should also be checked in real life. Print a prototype, check the fit against the real object, and load it gradually before trusting it.</p>
 <p>The “build it” step lays out the parts, how to make each one, and how they fit together, with downloadable files for 3D printing software or further work in another CAD program. If you do not own a printer, Claude can also help with other materials, including printable templates for cardboard-style builds. To get started at all, note one setup requirement from the Help Center: cloud code execution and file creation (called “Create and edit files” in the newer settings layout) must be turned on under Settings &gt; Capabilities, because Claude needs it to make a design.</p>
 <table><tr><th>Format</th><th>Best for</th><th>What to know</th></tr>
 <tr><td><strong>3MF</strong></td><td>3D printing</td><td>Can keep colors and print settings for your slicer.</td></tr>
@@ -75,11 +75,11 @@
 
 <div class="warning-card"><h2>What should you watch out for before you print?</h2>
 <p>Three things. First, <strong>fit</strong>: a model built from a description is only as accurate as the measurements you gave it, so measure the real space, the real screw holes, and the real object twice, and print a small test piece before a full part. Second, <strong>strength</strong>: printed plastic fails along layer lines and at thin sections in ways a simulation may not fully capture, especially under sudden loads. Third, <strong>sharing</strong>: a view-only link is not copy-proof, and a STEP file may carry traces of deleted parts, so think before sending a confidential design to anyone.</p>
-<p>There is also a wider context worth knowing. The Opus 5.6 and Sonnet 5.6 launch drew criticism for new safeguards that redirect certain requests — covering areas such as biology, cybersecurity, cryptography, and, on Opus 5.6, LLM pretraining research — to earlier models. Anthropic says the safeguards start strict, may block some valuable work through false positives, and will be narrowed over time. That debate is about the models rather than 3D Builds itself, but if your design work touches adjacent technical topics, occasional redirects are a realistic possibility.</p></div>
+<p>There is also a wider context worth knowing. The Opus 5.6 and Sonnet 5.6 launch drew criticism for new safeguards that redirect certain requests, covering areas such as biology, cybersecurity, cryptography, and, on Opus 5.6, LLM pretraining research, to earlier models. Anthropic says the safeguards start strict, may block some valuable work through false positives, and will be narrowed over time. That debate is about the models rather than 3D Builds itself, but if your design work touches adjacent technical topics, occasional redirects are a realistic possibility.</p></div>
 
 <div class="premium-card"><h2>How much does Claude 3D Builds cost in 2026?</h2>
 <p>Claude 3D Builds is included in beta with <strong>Claude Pro ($20 per month, or $17 per month billed annually at $200 up front), Max ($100 per month), and Ultra ($200 per month)</strong>, before tax, checked 24 December 2026. Anthropic lists no separate per-design price; instead, designs count toward your plan's usage limits and each uses more than a typical chat. Anthropic also offered up to double usage limits on eligible paid plans from 21 December 2026 to 3 January 2027, which softens the quota cost during the launch window but does not change the underlying pricing.</p>
-<p>For developers, the models behind the feature are priced separately on the API: Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 and $10, the same per-token prices as their predecessors. That API pricing does not buy 3D Builds itself, which is an artifact in the Claude apps — budget for a Pro, Max, or Ultra subscription if this feature is your reason to pay.</p></div>
+<p>For developers, the models behind the feature are priced separately on the API: Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 and $10, the same per-token prices as their predecessors. That API pricing does not buy 3D Builds itself, which is an artifact in the Claude apps, budget for a Pro, Max, or Ultra subscription if this feature is your reason to pay.</p></div>
 <figure class="section-photo"><img src="../images/claude-3d-builds/real-test.webp" srcset="../images/claude-3d-builds/real-test-480w.webp 480w, ../images/claude-3d-builds/real-test-800w.webp 800w, ../images/claude-3d-builds/real-test.webp 2048w" sizes="(max-width: 700px) 92vw, 900px" alt="Person hanging a heavy coat on a wall hook beside printed storage boxes in a bright entryway" width="2048" height="1152" loading="lazy"></figure><p class="photo-caption">Illustrative image. Anthropic's own advice: anything that holds weight needs a real-life test, not just a simulation.</p>
 
 <h2>Who is Claude 3D Builds best for, and who should skip it?</h2>
@@ -87,19 +87,19 @@
 <p><strong>Skip it, for now, if:</strong> you need certified, load-bearing, medical, electrical, or otherwise safety-critical parts; you need a fully editable parametric CAD history rather than exported shapes; your designs are confidential and cannot leave your machine; or you would be subscribing only for this beta and expect production reliability from day one. Professional CAD users will likely treat it as a fast first-draft tool and finish in their usual software, which the STEP export at least makes possible.</p>
 
 <div class="verdict"><h2>Is Claude 3D Builds worth it?</h2>
-<p>For existing Pro, Max, or Ultra subscribers, yes — it is already included, and the ability to go from a sentence or a sketch to an STL, 3MF, or STEP file inside the same conversation is a genuinely new capability, not a demo trick. The refinement tools, version history, and physics previews make iteration feel like conversation rather than CAD homework, and Anthropic's BenchCAD numbers suggest the underlying spatial reasoning improved sharply with the 5.6 models.</p>
-<p>Subscribing <em>only</em> for 3D Builds is a closer call. At $20 per month for Pro it is reasonably priced for a maker who prints custom parts regularly, but it is still a beta: quota costs per design are unpublished, stress tests are estimates, STEP exports lose feature history, and Free, Team, and Enterprise users are not listed. Our advice: if you already pay for Claude, try it on a low-stakes part this week and test the print for real. If you do not, wait for the beta to settle — or start with one month of Pro, one measured project, and honest expectations.</p></div>
+<p>For existing Pro, Max, or Ultra subscribers, yes, it is already included, and the ability to go from a sentence or a sketch to an STL, 3MF, or STEP file inside the same conversation is a genuinely new capability, not a demo trick. The refinement tools, version history, and physics previews make iteration feel like conversation rather than CAD homework, and Anthropic's BenchCAD numbers suggest the underlying spatial reasoning improved sharply with the 5.6 models.</p>
+<p>Subscribing <em>only</em> for 3D Builds is a closer call. At $20 per month for Pro it is reasonably priced for a maker who prints custom parts regularly, but it is still a beta: quota costs per design are unpublished, stress tests are estimates, STEP exports lose feature history, and Free, Team, and Enterprise users are not listed. Our advice: if you already pay for Claude, try it on a low-stakes part this week and test the print for real. If you do not, wait for the beta to settle, or start with one month of Pro, one measured project, and honest expectations.</p></div>
 
 <h2>What are the best Claude 3D Builds alternatives?</h2>
-<p>The alternatives split by philosophy. Traditional CAD programs give you full parametric control and an editable feature history, at the cost of a real learning curve — the opposite trade from describing a part in chat. Beginner-friendly modelers lower that curve but still ask you to build shapes by hand. Text-to-3D generators aimed at games and rendering focus on textured meshes rather than printable, dimensioned parts, so check export formats carefully before assuming a model will print well. Claude 3D Builds' bet is that conversation, simulation, and print-ready exports in one place matter more than modeling depth. If you mainly need a capable general assistant with design help, start with our <a href="https://thetoolstackreviews.com/tools/claude.html">Claude profile</a>; if you need engineering-grade CAD, keep your CAD program and treat 3D Builds as a fast way to draft the first version.</p>
+<p>The alternatives split by philosophy. Traditional CAD programs give you full parametric control and an editable feature history, at the cost of a real learning curve, the opposite trade from describing a part in chat. Beginner-friendly modelers lower that curve but still ask you to build shapes by hand. Text-to-3D generators aimed at games and rendering focus on textured meshes rather than printable, dimensioned parts, so check export formats carefully before assuming a model will print well. Claude 3D Builds' bet is that conversation, simulation, and print-ready exports in one place matter more than modeling depth. If you mainly need a capable general assistant with design help, start with our <a href="https://thetoolstackreviews.com/tools/claude.html">Claude profile</a>; if you need engineering-grade CAD, keep your CAD program and treat 3D Builds as a fast way to draft the first version.</p>
 
-<section class="section-photo"><img src="../images/template-claude-3d-brief.webp" srcset="../images/template-claude-3d-brief-480w.webp 480w, ../images/template-claude-3d-brief-800w.webp 800w, ../images/template-claude-3d-brief.webp 1200w" sizes="(max-width: 760px) 92vw, 900px" alt="Free 3D Design Brief Template cover" width="1200" height="900" loading="lazy"><figcaption>Free 3D Design Brief Template — free from ToolStack Reviews.</figcaption></section>
+<section class="section-photo"><img src="../images/template-claude-3d-brief.webp" srcset="../images/template-claude-3d-brief-480w.webp 480w, ../images/template-claude-3d-brief-800w.webp 800w, ../images/template-claude-3d-brief.webp 1200w" sizes="(max-width: 760px) 92vw, 900px" alt="Free 3D Design Brief Template cover" width="1200" height="900" loading="lazy"><figcaption>Free 3D Design Brief Template, free from ToolStack Reviews.</figcaption></section>
 <h2>Can I get a free template for this?</h2>
-<p>Describe your printable design clearly the first time, with safety checks built in. PDF, Word and tracker spreadsheet — direct download, no email required. Want new free templates by email? That part is optional — the download is free either way, and you can join the list on our <a href="../templates.html">templates page</a>.</p>
+<p>Describe your printable design clearly the first time, with safety checks built in. PDF, Word and tracker spreadsheet, direct download, no email required. Want new free templates by email? That part is optional, the download is free either way, and you can join the list on our <a href="../templates.html">templates page</a>.</p>
 <p><a href="../downloads/templates/Claude-3D-Design-Brief-Template.pdf" download><strong>Download free (PDF)</strong></a> · <a href="../downloads/templates/Claude-3D-Design-Brief-Template.docx" download>Editable version</a> · <a href="../templates.html">All free templates</a></p>
-<section class="section-photo" style="max-width:420px;margin-left:auto;margin-right:auto"><img src="../images/guide-claude-3d-builds-cover.webp" srcset="../images/guide-claude-3d-builds-cover-480w.webp 480w, ../images/guide-claude-3d-builds-cover-800w.webp 800w, ../images/guide-claude-3d-builds-cover.webp 827w" sizes="(max-width: 760px) 92vw, 420px" alt="Free Claude 3D Builds beginner guide cover" width="827" height="1170" loading="lazy"><figcaption>Claude 3D Builds Beginner Guide — free from ToolStack Reviews.</figcaption></section>
+<section class="section-photo" style="max-width:420px;margin-left:auto;margin-right:auto"><img src="../images/guide-claude-3d-builds-cover.webp" srcset="../images/guide-claude-3d-builds-cover-480w.webp 480w, ../images/guide-claude-3d-builds-cover-800w.webp 800w, ../images/guide-claude-3d-builds-cover.webp 827w" sizes="(max-width: 760px) 92vw, 420px" alt="Free Claude 3D Builds beginner guide cover" width="827" height="1170" loading="lazy"><figcaption>Claude 3D Builds Beginner Guide, free from ToolStack Reviews.</figcaption></section>
 <h2>Can I get a free guide for this?</h2>
-<p>From an idea, photo or sketch to a printable 3D design: write a clear brief, check the result with simulation, and prepare the export — with beta limits stated plainly. Claude 3D Builds is a paid beta — this guide is free. Direct download, no email required. Want new free guides by email? That part is optional — the download is free either way, and you can join the list on our <a href="../templates.html">templates page</a>.</p>
+<p>From an idea, photo or sketch to a printable 3D design: write a clear brief, check the result with simulation, and prepare the export, with beta limits stated plainly. Claude 3D Builds is a paid beta, this guide is free. Direct download, no email required. Want new free guides by email? That part is optional, the download is free either way, and you can join the list on our <a href="../templates.html">templates page</a>.</p>
 <p><a href="../downloads/guides/Claude-3D-Builds-Beginner-Guide.pdf" download><strong>Download the free guide (PDF, 9-page)</strong></a> · <a href="../free-library.html">All free guides</a></p>
 <h2>Frequently asked questions</h2>
 <h3>Is Claude 3D Builds free?</h3><p>No. Claude 3D Builds is in beta on Claude Pro, Max, and Ultra plans, checked 24 December 2026. Pro is $20 per month, or $17 per month billed annually ($200 up front); Max is $100 per month; and Ultra is $200 per month, before tax. There is no separate 3D Builds fee listed, but each design counts toward your plan usage limits and uses more than a typical chat.</p>
@@ -108,7 +108,7 @@
 <h3>Can I trust the physics simulation and stress test?</h3><p>Treat them as early estimates, not proof. Anthropic says to test anything that holds weight or affects safety in real life too. A design that looks fine in simulation can still fail when printed, assembled, or loaded, so print a prototype and check fit and strength before relying on a part.</p>
 <h3>Does Claude 3D Builds work on the Free, Team, or Enterprise plans?</h3><p>Anthropic lists the beta on Pro, Max, and Ultra only, checked 24 December 2026. Free users get Sonnet 5.6 as the default model, but 3D Builds itself is not listed for Free, Team, or Enterprise in the launch material we checked. Confirm your plan on Anthropic&#x27;s site before subscribing for this feature alone.</p>
 <h3>What requests will Claude 3D Builds decline?</h3><p>Anthropic says its usage policy does not allow weapons or copyrighted characters, and Claude is designed to decline those requests. That includes weapon parts and replicas according to the Help Center summary, so plan on original, lawful designs instead.</p>
-<p style="margin-top:24px"><strong>Sources:</strong> Anthropic, “Introducing Claude Opus 5.6 and Claude Sonnet 5.6” and “Turn ideas into physical objects with Claude 3D Builds” (published 21 December 2026); Claude Help Center, “Get started with Claude 3D Builds” (updated 21 December 2026); Anthropic plan pricing as listed for Pro, Max, and Ultra — all checked 24 December 2026. Export-format and limitation details are from the Help Center article; where Anthropic does not publish a number, such as exact quota per design, this profile says so rather than estimating.</p>
+<p style="margin-top:24px"><strong>Sources:</strong> Anthropic, “Introducing Claude Opus 5.6 and Claude Sonnet 5.6” and “Turn ideas into physical objects with Claude 3D Builds” (published 21 December 2026); Claude Help Center, “Get started with Claude 3D Builds” (updated 21 December 2026); Anthropic plan pricing as listed for Pro, Max, and Ultra, all checked 24 December 2026. Export-format and limitation details are from the Help Center article; where Anthropic does not publish a number, such as exact quota per design, this profile says so rather than estimating.</p>
 </div></div></section></article></main>
 <!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
 <div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
@@ -117,7 +117,7 @@
     <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
     <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
   </div>
-  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you, free.</div>
   <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Want the free prompt library? Put your email here and we will send the link, plus new guides as they land.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
     <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
@@ -146,7 +146,7 @@
           </div>
           <input type="hidden" name="ml-submit" value="1">
           <div class="ml-form-embedSubmit" style="margin-top:10px">
-            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free — open the library</button>
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free, open the library</button>
             <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
           </div>
           <input type="hidden" name="anticsrf" value="true">
@@ -175,7 +175,7 @@
   fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
 </script>
 <!-- /MailerLite form: Master Prompt Library Signup -->
-  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library — every article on this site stays free to read, no account needed.</div>
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library, every article on this site stays free to read, no account needed.</div>
   <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
 </div>
 
@@ -192,7 +192,7 @@
     m.style.display = "block";
   }
   function gSigninOnCredential(response) {
-    gSigninShowMsg("Almost done — sending your confirmation email…");
+    gSigninShowMsg("Almost done, sending your confirmation email…");
     fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -203,11 +203,11 @@
         if (res.ok && res.j.ok) {
           gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
         } else {
-          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+          gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
         }
       })
       .catch(function () {
-        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
       });
   }
   window.addEventListener("load", function () {
@@ -237,7 +237,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
-        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software, written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
       </div>
       <div class="footer-links">
         <h3>Explore</h3>
@@ -271,7 +271,7 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
-      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+      <span>Prices and features change often, always confirm details on the vendor's own site before you buy.</span>
     </div>
   </div>
 </footer>

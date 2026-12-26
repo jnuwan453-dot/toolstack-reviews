@@ -126,7 +126,7 @@ footer a{color:#c4b5fd}
 <div class="wrap hero">
 <figure style="margin:0">
 <img src="../images/github-copilot-hero.webp" srcset="../images/github-copilot-hero-480w.webp 480w, ../images/github-copilot-hero-800w.webp 800w, ../images/github-copilot-hero.webp 1600w" sizes="(max-width: 760px) 94vw, 1120px" alt="Developer silhouette at a glowing violet code screen at night, with the words GitHub Copilot: $10, unlimited completions" width="1600" height="900" fetchpriority="high">
-<figcaption>Illustration. The $10 headline is real, but only completions are unlimited — chat and agent work spend AI credits, and that split decides the true cost.</figcaption>
+<figcaption>Illustration. The $10 headline is real, but only completions are unlimited, chat and agent work spend AI credits, and that split decides the true cost.</figcaption>
 </figure>
 <div class="band">
 <nav aria-label="Breadcrumb"><a href="https://thetoolstackreviews.com/">Home</a> &rsaquo; <a href="https://thetoolstackreviews.com/tools.html">Tools Directory</a> &rsaquo; GitHub Copilot</nav>
@@ -154,7 +154,7 @@ footer a{color:#c4b5fd}
 
 <div class="kt">
 <h2>Key takeaways</h2>
-<ul><li><strong>Free plan:</strong> Yes — 2,000 completions a month and limited chat at $0, with no credit card required.</li>
+<ul><li><strong>Free plan:</strong> Yes, 2,000 completions a month and limited chat at $0, with no credit card required.</li>
 <li><strong>Pro is the sweet spot for most solo developers:</strong> $10 a month buys unlimited code completions plus 1,500 AI credits for chat and agent tasks, which covers everyday use without watching a meter.</li>
 <li><strong>The free plan is a genuine starting point, not a demo:</strong> 2,000 completions a month and limited chat at $0, with no credit card required, though models are entry-level and chosen for you.</li>
 <li><strong>Heavy agent users should budget past the headline:</strong> credits reset monthly and never roll over, so sustained cloud-agent work pushes you toward Pro+ at $39, Max at $100, or paid extra usage.</li>
@@ -167,11 +167,11 @@ footer a{color:#c4b5fd}
 </div>
 
 <h2 id="what-it-does">What does GitHub Copilot actually do?</h2>
-<p>Copilot is an AI coding assistant that lives where developers already work: inside editors such as Visual Studio Code, Visual Studio, JetBrains IDEs, Xcode, Vim, Neovim, Zed and Eclipse, in the terminal through Copilot CLI, and on GitHub itself. Its simplest job is inline completion — suggesting the next lines of code as you type, including next edit suggestions that predict where you will change code next. Beyond that, Copilot Chat answers questions about your codebase, agent mode works through multi-step tasks in your editor, and the cloud agent can pick up an issue and return a pull request for review.</p>
+<p>Copilot is an AI coding assistant that lives where developers already work: inside editors such as Visual Studio Code, Visual Studio, JetBrains IDEs, Xcode, Vim, Neovim, Zed and Eclipse, in the terminal through Copilot CLI, and on GitHub itself. Its simplest job is inline completion, suggesting the next lines of code as you type, including next edit suggestions that predict where you will change code next. Beyond that, Copilot Chat answers questions about your codebase, agent mode works through multi-step tasks in your editor, and the cloud agent can pick up an issue and return a pull request for review.</p>
 <p>That GitHub-native loop is the differentiator: a change can start as an issue, return as an agent-drafted pull request, get reviewed and merge where your repositories already live. Copilot also integrates with MCP servers and follows custom project instructions. If your code sits elsewhere, much of that advantage fades.</p>
 
 <h2 id="pricing">How much does GitHub Copilot cost in 2026?</h2>
-<p>GitHub sells four individual plans and two organization plans. Every paid tier includes unlimited code completions; what changes as price rises is the monthly AI credit allowance, the models you can pick, and — for teams — management controls. Prices below are in US dollars, checked on GitHub's official plans page and documentation on 20 December 2026.</p>
+<p>GitHub sells four individual plans and two organization plans. Every paid tier includes unlimited code completions; what changes as price rises is the monthly AI credit allowance, the models you can pick, and, for teams, management controls. Prices below are in US dollars, checked on GitHub's official plans page and documentation on 20 December 2026.</p>
 <table>
 <thead><tr><th>Plan</th><th>Price</th><th>AI credits / month</th><th>What it adds</th></tr></thead>
 <tbody>
@@ -184,12 +184,12 @@ footer a{color:#c4b5fd}
 <tr><td>Enterprise</td><td>$39 per seat / month</td><td>3,900 per user, pooled</td><td>Business features plus a larger pool and enterprise capabilities; requires GitHub Enterprise Cloud</td></tr>
 </tbody>
 </table>
-<p>Source: <a href="https://github.com/features/copilot/plans" target="_blank" rel="noopener nofollow">github.com/features/copilot/plans</a> and GitHub Docs plan pages · Checked 20 December 2026. Eligible enterprises can instead choose Copilot access, with a $0 seat charge for GitHub Enterprise Cloud license holders or $10 per user per month standalone, and no included credits — every interaction is metered from the first use. For a deeper plan-by-plan breakdown, see our <a href="../guides/github-copilot-pricing.html">GitHub Copilot pricing guide</a>.</p>
+<p>Source: <a href="https://github.com/features/copilot/plans" target="_blank" rel="noopener nofollow">github.com/features/copilot/plans</a> and GitHub Docs plan pages · Checked 20 December 2026. Eligible enterprises can instead choose Copilot access, with a $0 seat charge for GitHub Enterprise Cloud license holders or $10 per user per month standalone, and no included credits, every interaction is metered from the first use. For a deeper plan-by-plan breakdown, see our <a href="../guides/github-copilot-pricing.html">GitHub Copilot pricing guide</a>.</p>
 
 <h2 id="credits">How do AI credits change the real cost?</h2>
 <p>Credits are the part of Copilot pricing most people misread, so it is worth slowing down. One AI credit equals $0.01. Chat, agent mode, the CLI, the cloud agent, Spaces and third-party coding agents all spend credits, priced by the model you choose and the tokens the task consumes. A quick question to a lightweight model can cost a fraction of a credit; a long cloud-agent session on a frontier model across many files costs far more. Code completions and next edit suggestions are the exception: on paid plans they use no credits and stay unlimited, even if your credit budget is exhausted.</p>
-<p>Each paid individual plan blends two parts. Base credits match the subscription price — 1,000 on Pro, 3,900 on Pro+, 10,000 on Max, and a flex allotment adds 500, 3,100 and 10,000 respectively. GitHub states the flex portion may change over time as model economics shift, so treat it as a bonus rather than a guarantee. Included credits never carry over: the allowance resets at 00:00 UTC on the first day of each calendar month, regardless of your billing date. Run out mid-month and you can upgrade, set a budget for extra usage at $0.01 per credit, or wait for the reset.</p>
-<div class="callout"><strong>The practical reading:</strong> if you mostly accept inline suggestions and ask occasional questions, Pro's 1,500 credits are roomy. If agents write a large share of your code, your credit burn, not the $10 headline — decides your plan.</div>
+<p>Each paid individual plan blends two parts. Base credits match the subscription price, 1,000 on Pro, 3,900 on Pro+, 10,000 on Max, and a flex allotment adds 500, 3,100 and 10,000 respectively. GitHub states the flex portion may change over time as model economics shift, so treat it as a bonus rather than a guarantee. Included credits never carry over: the allowance resets at 00:00 UTC on the first day of each calendar month, regardless of your billing date. Run out mid-month and you can upgrade, set a budget for extra usage at $0.01 per credit, or wait for the reset.</p>
+<div class="callout"><strong>The practical reading:</strong> if you mostly accept inline suggestions and ask occasional questions, Pro's 1,500 credits are roomy. If agents write a large share of your code, your credit burn, not the $10 headline, decides your plan.</div>
 <p>Two discounts soften the meter: 10% off model costs with auto model selection on paid plans, and 30% off Copilot Fusion model costs through 31 December 2026.</p>
 
 <h2 id="free-plan">What does the free plan let you do?</h2>
@@ -202,7 +202,7 @@ footer a{color:#c4b5fd}
 <li>Developers whose repositories live on GitHub and who want assistance inside their current editor, not a new one.</li>
 <li>Teams that need central policy control, pooled credits and admin spending limits through Business or Enterprise.</li>
 <li>Students, teachers and open-source maintainers who qualify for free access.</li>
-<li>Beginners who want completions and explanations while learning — our <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">best AI coding tools for beginners</a> guide puts Copilot in context.</li>
+<li>Beginners who want completions and explanations while learning, our <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">best AI coding tools for beginners</a> guide puts Copilot in context.</li>
 </ul></div>
 <div class="box bad"><h3>Skip it if</h3><ul>
 <li>You want an AI-first editor that restructures how you code, rather than an assistant layered onto your existing setup.</li>
@@ -230,7 +230,7 @@ footer a{color:#c4b5fd}
 <p>One privacy point: GitHub states individual subscribers' interaction data may train its models, with an opt-out in Copilot settings that does not affect feature access.</p>
 
 <h2 id="verdict">Our verdict: is GitHub Copilot worth it?</h2>
-<p>For a developer already on GitHub, yes — start free, then move to Pro when completions or model choice start to pinch. At $10 a month with unlimited completions, Pro is priced like a utility rather than a platform, and 1,500 credits cover a realistic month of chat and moderate agent use. Pro+ earns its $39 only when premium models and heavier agent sessions are daily tools, while Max at $100 is a specialist tier for sustained, high-volume agent workflows, not a default upgrade.</p>
+<p>For a developer already on GitHub, yes, start free, then move to Pro when completions or model choice start to pinch. At $10 a month with unlimited completions, Pro is priced like a utility rather than a platform, and 1,500 credits cover a realistic month of chat and moderate agent use. Pro+ earns its $39 only when premium models and heavier agent sessions are daily tools, while Max at $100 is a specialist tier for sustained, high-volume agent workflows, not a default upgrade.</p>
 <p>Teams should compare Business at $19 per seat against individual Pro seats: the pooled credits and policy controls usually justify the difference once more than a handful of developers are involved. And whatever tier you pick, set an extra-usage budget deliberately rather than discovering the meter on an invoice. Browse the wider field in our <a href="https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html">AI Coding, Web &amp; App Builders</a> category before committing.</p>
 
 <h2 id="alternatives">What are the best GitHub Copilot alternatives?</h2>
@@ -242,7 +242,7 @@ footer a{color:#c4b5fd}
 <p style="margin-top:22px"><a href="https://thetoolstackreviews.com/tools.html">&larr; Back to the Tools Directory</a></p>
 
 <div class="faq" id="faq">
-<style>.evidence-box{border:1px solid rgba(127,127,127,.35);border-radius:14px;padding:18px;margin:28px 0;overflow-x:auto}.evidence-box h2{margin-top:0}.evidence-box table{width:100%;border-collapse:collapse;font-size:.9em;table-layout:fixed}.evidence-box th,.evidence-box td{padding:8px 6px;overflow-wrap:break-word;border-bottom:1px solid rgba(127,127,127,.25);text-align:left;vertical-align:top}.evidence-box .checked{font-size:.9em;opacity:.85}</style><section class="evidence-box"><h2>Copilot cost, worked out</h2><p>Researched from official GitHub sources; this page is not based on a product test. Prices checked December 20, 2026 — the yearly figures below are our maths from those prices.</p><table><thead><tr><th>Measure</th><th>Figure</th><th>What it shows</th></tr></thead><tbody><tr><td>Pro</td><td>$10/month = $120/year</td><td>Unlimited completions plus 1,500 AI credits a month</td></tr><tr><td>Credits per year on Pro</td><td>18,000</td><td>1,500 × 12; they reset monthly and never roll over</td></tr><tr><td>Free plan</td><td>$0</td><td>2,000 completions a month and limited chat, no credit card</td></tr><tr><td>Who should skip it</td><td>Heavy agent users on a fixed budget</td><td>Credit spend, not the $10 headline, decides the real bill</td></tr></tbody></table><p class="checked">How we checked: GitHub's own Copilot plans page, December 20, 2026. If your chat and agent use is light, Pro is the sweet spot; if it is heavy, model the credits first.</p></section>
+<style>.evidence-box{border:1px solid rgba(127,127,127,.35);border-radius:14px;padding:18px;margin:28px 0;overflow-x:auto}.evidence-box h2{margin-top:0}.evidence-box table{width:100%;border-collapse:collapse;font-size:.9em;table-layout:fixed}.evidence-box th,.evidence-box td{padding:8px 6px;overflow-wrap:break-word;border-bottom:1px solid rgba(127,127,127,.25);text-align:left;vertical-align:top}.evidence-box .checked{font-size:.9em;opacity:.85}</style><section class="evidence-box"><h2>Copilot cost, worked out</h2><p>Researched from official GitHub sources; this page is not based on a product test. Prices checked December 20, 2026: the yearly figures below are our maths from those prices.</p><table><thead><tr><th>Measure</th><th>Figure</th><th>What it shows</th></tr></thead><tbody><tr><td>Pro</td><td>$10/month = $120/year</td><td>Unlimited completions plus 1,500 AI credits a month</td></tr><tr><td>Credits per year on Pro</td><td>18,000</td><td>1,500 × 12; they reset monthly and never roll over</td></tr><tr><td>Free plan</td><td>$0</td><td>2,000 completions a month and limited chat, no credit card</td></tr><tr><td>Who should skip it</td><td>Heavy agent users on a fixed budget</td><td>Credit spend, not the $10 headline, decides the real bill</td></tr></tbody></table><p class="checked">How we checked: GitHub's own Copilot plans page, December 20, 2026. If your chat and agent use is light, Pro is the sweet spot; if it is heavy, model the credits first.</p></section>
 <h2>Frequently asked questions</h2>
 <h3>Does GitHub Copilot have a free plan?</h3>
 <p>Yes. Copilot Free costs $0, needs no credit card, and includes 2,000 code completions a month plus a limited allowance for chat and agent use with entry-level models chosen automatically.</p>
@@ -264,7 +264,7 @@ footer a{color:#c4b5fd}
     <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
     <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
   </div>
-  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you — free.</div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you, free.</div>
   <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Free to join. Tool picks, price changes and prompts worth keeping, straight to your inbox.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
     <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
@@ -293,7 +293,7 @@ footer a{color:#c4b5fd}
           </div>
           <input type="hidden" name="ml-submit" value="1">
           <div class="ml-form-embedSubmit" style="margin-top:10px">
-            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free — open the library</button>
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free, open the library</button>
             <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
           </div>
           <input type="hidden" name="anticsrf" value="true">
@@ -322,7 +322,7 @@ footer a{color:#c4b5fd}
   fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
 </script>
 <!-- /MailerLite form: Master Prompt Library Signup -->
-  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library — every article on this site stays free to read, no account needed.</div>
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library, every article on this site stays free to read, no account needed.</div>
   <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
 </div>
 
@@ -339,7 +339,7 @@ footer a{color:#c4b5fd}
     m.style.display = "block";
   }
   function gSigninOnCredential(response) {
-    gSigninShowMsg("Almost done — sending your confirmation email…");
+    gSigninShowMsg("Almost done, sending your confirmation email…");
     fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -350,11 +350,11 @@ footer a{color:#c4b5fd}
         if (res.ok && res.j.ok) {
           gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
         } else {
-          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+          gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
         }
       })
       .catch(function () {
-        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
       });
   }
   window.addEventListener("load", function () {
@@ -385,7 +385,7 @@ footer a{color:#c4b5fd}
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
-        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software — written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software, written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
       </div>
       <div class="footer-links">
         <h3>Explore</h3>
@@ -419,7 +419,7 @@ footer a{color:#c4b5fd}
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
-      <span>Prices and features change often — always confirm details on the vendor's own site before you buy.</span>
+      <span>Prices and features change often, always confirm details on the vendor's own site before you buy.</span>
     </div>
   </div>
 </footer>

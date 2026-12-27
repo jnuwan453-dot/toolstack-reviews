@@ -952,9 +952,10 @@
     "article_file": "cal-com-alternatives.html",
     "hub": "best-tools.html",
     "image": "cal-com-alternatives-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
-    "category_hub": "categories/productivity-workspace.html"
+    "category_hub": "categories/productivity-workspace.html",
+    "published_on": "2026-12-28"
   },
   {
     "date": "2026-12-28",
@@ -963,8 +964,9 @@
     "article_file": "best-free-ai-image-generators.html",
     "hub": "best-tools.html",
     "image": "best-free-ai-image-generators-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
-    "category_hub": "categories/ai-video-audio-content.html"
+    "category_hub": "categories/ai-video-audio-content.html",
+    "published_on": "2026-12-28"
   }
 ]

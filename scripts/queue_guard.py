@@ -125,6 +125,35 @@ def check_entry(e, queue, zip_names, payload_dir):
             rel = pg._local_rel(m.group(1), dest, BASE)
             if rel and not (ROOT / rel).exists() and (payload_dir / rel).exists():
                 og_file = payload_dir / rel
+        # Anchor chain (2026-12-29 rescue): the hub card this article
+        # inserts after must already be on the hub, or belong to an
+        # approved queued article publishing before it (earlier date,
+        # or same date earlier in queue order, mirroring
+        # publish_scheduled.py). A displaced anchor held both
+        # 2026-12-29 articles at 04:30 while this guard passed.
+        anchor = (payload_dir / folder / "anchor.txt").read_text(
+            encoding="utf-8").strip()
+        hub_path = ROOT / e.get("hub", "best-tools.html")
+        hub_cards = set()
+        if hub_path.exists():
+            for line in hub_path.read_text(
+                    encoding="utf-8", errors="ignore").splitlines():
+                if "hub-card" in line:
+                    hm = re.search(r'href="([^"]+)"', line)
+                    if hm:
+                        hub_cards.add(hm.group(1))
+        my_index = queue.index(e)
+        earlier = {
+            dest_of(o) for i, o in enumerate(queue)
+            if o.get("approved") is True and o.get("status") == "queued"
+            and (o.get("date", "") < e.get("date", "")
+                 or (o.get("date", "") == e.get("date", "")
+                     and i < my_index))}
+        if anchor not in hub_cards and anchor not in earlier:
+            problems.append(
+                f"anchor card {anchor} will not be on {e.get('hub')} "
+                f"when this publishes (not on hub, not an earlier "
+                f"queued article)")
     return problems + validate_candidate(text, dest, allowed, og_file)
 
 

@@ -287,12 +287,13 @@
     "article_file": "build-an-ai-customer-support-chatbot.html",
     "hub": "best-tools.html",
     "image": "build-an-ai-customer-support-chatbot-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Shown in chat 2026-12-06; title fixed to 56 chars first; Nuwan approved.",
-    "category_hub": "categories/business-workflow-automation.html"
+    "category_hub": "categories/business-workflow-automation.html",
+    "published_on": "2026-12-29"
   },
   {
     "date": "2026-12-30",
@@ -848,12 +849,13 @@
     "article_file": "asana-vs-clickup.html",
     "hub": "best-tools.html",
     "image": "asana-vs-clickup-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan approved Asana vs ClickUp (held draft reviewed) 2026-12-19 Asia/Colombo. Dec 29 SECOND article; Dec 29 first article (AI customer support chatbot, day17) untouched. Adapted to premium site template (coral/cream, photo-first); prices checked December 19, 2026 on official vendor pages.",
-    "category_hub": "categories/productivity-workspace.html"
+    "category_hub": "categories/productivity-workspace.html",
+    "published_on": "2026-12-29"
   },
   {
     "date": "2026-12-30",

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build an AI Customer Support Chatbot, ToolStack Reviews</title>
+<meta name="description" content="Launch an AI support chatbot step by step: pick a platform, train it on help content, set handoff rules, deploy, and measure resolution rates.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="Build an AI Customer Support Chatbot">
+<meta property="og:description" content="Launch an AI support chatbot step by step: pick a platform, train it on help content, set handoff rules, deploy, and measure resolution rates.">
+<meta property="og:url" content="https://thetoolstackreviews.com/guides/build-an-ai-customer-support-chatbot.html">
+<meta property="og:image" content="https://thetoolstackreviews.com/images/build-an-ai-customer-support-chatbot-hook-og-1200x630.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Build an AI Customer Support Chatbot">
+<meta name="twitter:description" content="Launch an AI support chatbot step by step: pick a platform, train it on help content, set handoff rules, deploy, and measure resolution rates.">
+<link rel="canonical" href="https://thetoolstackreviews.com/guides/build-an-ai-customer-support-chatbot.html">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Build an AI Customer Support Chatbot",
+  "description": "Launch an AI support chatbot step by step: pick a platform, train it on your help content, set handoff rules, deploy it, and measure resolution rates.",
+  "url": "https://thetoolstackreviews.com/guides/build-an-ai-customer-support-chatbot.html",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-19",
+  "author": {
+    "@type": "Person",
+    "name": "Nuwan Janaka",
+    "url": "https://thetoolstackreviews.com/author.html",
+    "jobTitle": "Founder & Editor"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ToolStack Reviews",
+    "url": "https://thetoolstackreviews.com/", "sameAs": ["https://www.youtube.com/@TheToolStackReviews", "https://x.com/janakagx5n", "https://www.pinterest.com/Toolstackreviews/"]}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://thetoolstackreviews.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://thetoolstackreviews.com/best-tools.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Build an AI Customer Support Chatbot",
+      "item": "https://thetoolstackreviews.com/guides/build-an-ai-customer-support-chatbot.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a developer to add an AI chatbot to my website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not. Tidio installs through plugins for common platforms like WordPress and Shopify, or with a short code snippet pasted into your site, and the whole setup, training sources, widget colors, handoff rules, is handled in a visual dashboard. Intercom's Fin is switched on inside an existing Intercom account. You only need a developer if you want the bot embedded in a custom app or tied into internal systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the chatbot answer from, can it invent answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "These AI agents are designed to answer from your own content: your website pages, FAQ and help-center articles, and guidance you add. That grounding is what separates them from a general chatbot. They can still phrase things badly or stretch a source too far, which is why the workflow in this guide includes test questions before launch and regular review of real conversations afterwards, and clear handoff rules for anything outside the sources."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when the chatbot can't answer a question?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It hands the conversation to a human. In Tidio, Lyro passes the chat to your team in the same shared inbox, with the transcript attached; outside your operating hours it can take the customer's details as a ticket instead. Intercom's Fin works the same way inside the Intercom inbox. A good setup never leaves the customer at a dead end, if the bot cannot resolve it, a person or a ticket picks it up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does an AI support chatbot cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can start free: Tidio's free plan includes 50 human conversations a month and 50 one-time Lyro AI conversations, so you can test the AI before paying. Tidio's Starter plan with Lyro costs $33/month billed annually (50 AI and human conversations sharing one quota), and Growth with Lyro starts at $63/month billed annually. Intercom's Fin is priced differently, $0.99 per resolution, on top of Intercom seats that start at $29 per seat/month billed annually. All prices checked December 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the chatbot handle email as well as website chat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on the right plans. Tidio's plans with Lyro cover chat and email, Lyro can answer incoming support emails as well as website conversations, and both land in the same inbox. Intercom's Fin also works across chat and email. If most of your support arrives by email rather than live chat, check that the plan you pick includes the AI on that channel before you buy."
+      }
+    }
+  ]
+}
+</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
+    });
+  });
+</script>
+<meta name="twitter:image" content="https://thetoolstackreviews.com/images/build-an-ai-customer-support-chatbot-hook-og-1200x630.webp">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../categories.html">Categories</a>
+      <a href="../tools.html">Tools Directory</a>
+      <a href="../best-tools.html">Best Tools</a>
+      <a href="../comparisons.html">Comparisons</a>
+      <a href="../deals.html">Deals</a>
+      <a href="../tool-finder.html">Tool Finder</a>
+      <a href="../review-methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main><article>
+<div class="container photo-first-hero" style="padding-top:18px"><!-- visual-first-top -->
+<figure class="tool-shot" ><img src="../images/build-an-ai-customer-support-chatbot-hook.webp" srcset="../images/build-an-ai-customer-support-chatbot-hook-480w.webp 480w, ../images/build-an-ai-customer-support-chatbot-hook-800w.webp 800w, ../images/build-an-ai-customer-support-chatbot-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 778px" alt="Guide cover: Same 20 questions. 200 times a week., build an AI customer support chatbot" width="1600" height="900" style="border-radius:14px;margin-bottom:22px" fetchpriority="high"></figure></div>
+<div class="page-hero band" style="padding:16px 0 14px"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb" style="margin:0;color:#c9d6ea"><a href="../index.html">Home</a> &rsaquo; <a href="../best-tools.html">Guides</a></nav><h1 style="margin:6px 0 0">Build an AI Customer Support Chatbot</h1></div></div>
+<section style="padding-top:18px"><div class="container">
+<div class="prose" style="padding-top:0">
+
+
+
+
+<p style="font-size:1.18rem;line-height:1.55;margin:16px 0 8px">Your support inbox is the same twenty questions asked two hundred times.</p>
+<p class="last-updated" style="margin:0 0 18px">Updated 29 December 2026 · By <a href="../author.html">Nuwan Janaka</a> · Founder &amp; Editor · <a href="../affiliate-disclosure.html">Affiliate disclosure</a></p>
+<div class="key-takeaways" style="margin:0 0 18px">
+    <h2>Key Takeaways</h2>
+    <ul>
+      <li>A support chatbot succeeds or fails on its training content and handoff rules, not its model: accurate help articles in, clear escalation to a human out.</li>
+      <li>Choose the platform where your team already works, feed it accurate help content, fence it with clear handoff rules, and treat month one as tuning.</li>
+      <li>Done well, the bot absorbs repetitive questions while humans keep the conversations that need them.</li>
+    </ul>
+  </div>
+<p class="official-source-cta" style="margin:0 0 18px"><a href="https://www.intercom.com" target="_blank" rel="noopener" style="display:inline-block;padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(90deg,#6d28d9,#0891b2)">Visit Intercom &rarr;</a></p>
+<p style="margin:0 0 18px;font-size:.92rem">Official sources: <a href="https://www.intercom.com" target="_blank" rel="noopener">Intercom official site</a> · <a href="https://www.zendesk.com" target="_blank" rel="noopener">Zendesk official site</a>. Start on the vendor's own site so you see current plans and prices before you sign up.</p>
+
+<nav aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px">
+<a href="#step-1-pick-the-platform-that-matches-where-support-already-" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 1: Pick</a>
+<a href="#step-2-gather-the-content-the-bot-will-learn-from" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 2: Gather</a>
+<a href="#step-3-train-the-agent-on-your-help-content" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 3: Train</a>
+<a href="#step-4-set-the-handoff-rules-and-guardrails" style="padding:7px 14px;border:1px solid var(--border,#d8dee7);border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff">Step 4: Set</a>
+</nav>
+<div class="disclosure-box"><p><strong>About this guide:</strong> This tutorial is based on the platforms' published documentation and pricing pages, Tidio's Lyro setup and plan pages, and Intercom's Fin pricing, checked in December 2026. It is research-based; we do not claim hands-on testing. No affiliate links are used in this article, outbound links go to the vendors' own sites (see our <a href="../affiliate-disclosure.html">Affiliate Disclosure</a>).</p></div>
+<p>This step-by-step guide builds an AI agent that answers the routine ones instantly, and hands everything else to a human, gracefully.</p>
+
+
+
+<p>A customer waits six hours for an answer that took you thirty seconds to type. Multiply that by every routine question, every day, that is the queue an AI support agent quietly deletes.</p>
+<p>Most small-business support is the same twenty questions asked two hundred times: shipping times, return windows, opening hours, how to reset a password, where an order is. Answering them by hand is slow for you and slower for the customer, who waits hours for a reply that took you thirty seconds to type. An AI support chatbot fixes exactly that slice of work, it answers the routine questions instantly, from your own help content, at <strong>2</strong> a.m. as happily as at noon.</p>
+<p>This guide walks through the whole build: choosing a platform, training the bot on your content, setting the rules for when it must hand over to a person, putting it on your website, and measuring whether it is actually helping. The worked example is <a href="https://thetoolstackreviews.com/tools/tidio.html">Tidio</a> and its Lyro AI agent, the natural starting point for a small business; the same steps map closely onto <a href="https://thetoolstackreviews.com/tools/intercom.html">Intercom</a>'s Fin if you already run support there.</p>
+
+<h2 id="step-1-pick-the-platform-that-matches-where-support-already-">Step 1: Pick the platform that matches where support already lives</h2>
+<p>Start from your current setup, not from feature lists. If you have no helpdesk yet and support means a website chat widget and an inbox, Tidio is the straightforward choice: live chat, a shared inbox and the Lyro AI agent in one tool, with a free plan to start. If your team already works in Intercom, Fin is the better fit, it is Intercom's own AI agent, switched on inside the helpdesk you already pay for, and priced per resolution. If you are on <a href="https://thetoolstackreviews.com/tools/zendesk.html">Zendesk</a>, its own AI agents play the same role there. The principle: the bot should live where your humans already answer, so handoffs are seamless.</p>
+
+<h2 id="step-2-gather-the-content-the-bot-will-learn-from">Step 2: Gather the content the bot will learn from</h2>
+<p>An AI agent is only as good as its sources. Before touching any settings, assemble what it will answer from: your FAQ page, shipping and returns policies, pricing and plan details, setup or how-to articles, and the answers you find yourself pasting into replies every week. If an answer exists only in your head, write it down now, a short, plain paragraph per question. This content-gathering step is the least glamorous part of the project and the one that decides whether the bot is useful or embarrassing.</p>
+
+<h2 id="step-3-train-the-agent-on-your-help-content">Step 3: Train the agent on your help content</h2>
+<p>In Tidio, you add your sources to Lyro, pointing it at your website and FAQ content, and it learns to answer from that material in natural language rather than following a script. Intercom's Fin is trained on your help center and support content the same way. Work through the sources list once it has been processed: check that the current returns policy is in, the retired one is out, and that pricing answers match what your sales page says today. When your policies change, update the source, the bot will keep quoting the old policy until you do.</p>
+
+<h2 id="step-4-set-the-handoff-rules-and-guardrails">Step 4: Set the handoff rules and guardrails</h2>
+<p>Decide, in advance, what the bot must never handle alone. Typical rules: anything about a specific customer's order, payment or account goes to a human (or through a verified lookup if your platform offers one); complaints and anything emotional go straight to a person; questions outside its sources get an honest "let me connect you with the team" rather than a guess. Set your operating hours so that outside them, the bot takes the customer's details as a ticket instead of promising a live reply. Give the bot a name and a tone that matches your brand, friendly and brief beats chatty and clever in support.</p>
+
+<img class="card-img" src="../images/sub-5-uiux.webp" srcset="../images/sub-5-uiux-480w.webp 480w, ../images/sub-5-uiux-800w.webp 800w, ../images/sub-5-uiux.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Chat interface design on a screen" width="1600" height="900" loading="lazy" style="border-radius:14px;margin:22px 0">
+<h2>Step 5: Deploy it on your website</h2>
+<p>Tidio's widget installs through plugins for platforms like WordPress and Shopify, or via a small code snippet on any other site. Place it where support intent is highest, most businesses run it site-wide, since the "contact us" page is rarely where questions actually occur. Match the widget's color to your site, write a first message that says what the bot can do ("Ask me about shipping, returns or your order"), and preview it on a phone as well as a desktop: most of your visitors will meet it on a small screen.</p>
+
+<h2>Step 6: Test with your twenty real questions</h2>
+<p>Before real customers meet the bot, interrogate it yourself. Take the twenty questions your team answers most often, ask them the way customers actually phrase them, typos and all, and grade the answers against your sources. Then ask five questions it should <em>not</em> answer and confirm it hands those off instead of improvising. Every wrong answer at this stage traces back to a source problem: a missing page, an outdated policy, or two pages that contradict each other. Fix the content, not just the bot, and re-test.</p>
+
+<h2>Step 7: Measure results and keep tuning</h2>
+<p>After launch, three numbers tell you whether the bot is earning its place. <strong>Resolution rate</strong>: how many conversations the AI closes without a human. <strong>Handoff rate and reasons</strong>: what it passes over tells you which content to write next. <strong>Customer reaction</strong>: ratings or follow-up complaints on bot-handled chats. Review real conversations weekly for the first month, you will find phrasing gaps and new questions no FAQ anticipated. Pricing makes measurement concrete on Intercom in particular: at $0.99 per Fin resolution, your monthly AI bill is a direct readout of how much routine work the bot absorbed.</p>
+
+<h2>How much does this cost?</h2>
+<p>Tidio's free plan is a genuine test bed: 50 human conversations a month, 100 Flows visitors, and 50 one-time Lyro AI conversations. Paid plans with Lyro start with Starter at $33/month billed annually ($39 month-to-month) for 50 conversations shared between AI and your team, and Growth with Lyro starts at $63/month billed annually, scaling up to 1,000 shared conversations. Intercom's model is usage-based instead: Fin costs $0.99 per resolution on top of Intercom seats from $29 per seat/month billed annually. Full details are on our <a href="https://thetoolstackreviews.com/tools/tidio.html">Tidio</a> and <a href="https://thetoolstackreviews.com/tools/intercom.html">Intercom</a> pages; all figures checked December 2026, confirm them on the vendors' pricing pages before you buy.</p>
+
+<h2>The bottom line</h2>
+<p>The technology is the easy half; the content is the product. Pick the platform that sits where your team already works, feed it accurate and current help content, fence it in with clear handoff rules, and treat the first month as a tuning exercise. Do that, and the bot takes the repetitive questions off your plate while your humans keep the conversations that actually need one.</p>
+
+<div class="faq-section">
+<p><strong>Related reading:</strong> <a href="../guides/what-is-an-ai-agent.html">what an AI agent is</a>, <a href="../guides/best-crm-software-for-small-business.html">best CRM software for small business</a>, <a href="../guides/best-ai-tools-for-ecommerce.html">best AI tools for ecommerce</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>Do I need a developer to add an AI chatbot to my website?</h3>
+<p>Usually not. Tidio installs through plugins for common platforms like WordPress and Shopify, or with a short code snippet pasted into your site, and the whole setup, training sources, widget colors, handoff rules, is handled in a visual dashboard. Intercom's Fin is switched on inside an existing Intercom account. You only need a developer if you want the bot embedded in a custom app or tied into internal systems.</p>
+<h3>What does the chatbot answer from, can it invent answers?</h3>
+<p>These AI agents are designed to answer from your own content: your website pages, FAQ and help-center articles, and guidance you add. That grounding is what separates them from a general chatbot. They can still phrase things badly or stretch a source too far, which is why the workflow in this guide includes test questions before launch and regular review of real conversations afterwards, and clear handoff rules for anything outside the sources.</p>
+<h3>What happens when the chatbot can't answer a question?</h3>
+<p>It hands the conversation to a human. In Tidio, Lyro passes the chat to your team in the same shared inbox, with the transcript attached; outside your operating hours it can take the customer's details as a ticket instead. Intercom's Fin works the same way inside the Intercom inbox. A good setup never leaves the customer at a dead end, if the bot cannot resolve it, a person or a ticket picks it up.</p>
+<h3>How much does an AI support chatbot cost?</h3>
+<p>You can start free: Tidio's free plan includes 50 human conversations a month and 50 one-time Lyro AI conversations, so you can test the AI before paying. Tidio's Starter plan with Lyro costs $33/month billed annually (50 AI and human conversations sharing one quota), and Growth with Lyro starts at $63/month billed annually. Intercom's Fin is priced differently, $0.99 per resolution, on top of Intercom seats that start at $29 per seat/month billed annually. All prices checked December 2026.</p>
+<h3>Can the chatbot handle email as well as website chat?</h3>
+<p>Yes, on the right plans. Tidio's plans with Lyro cover chat and email, Lyro can answer incoming support emails as well as website conversations, and both land in the same inbox. Intercom's Fin also works across chat and email. If most of your support arrives by email rather than live chat, check that the plan you pick includes the AI on that channel before you buy.</p>
+</div>
+
+<p style="margin-top:26px"><a href="../best-tools.html">← Back to Best Tools guides</a> · See also the <a href="https://thetoolstackreviews.com/tools/tidio.html">Tidio review page</a></p>
+</div>
+</div></section>
+<!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
+<div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
+  <div style="margin-bottom:16px;background:linear-gradient(120deg,#082f49,#0e7490 60%,#f97316);border-radius:12px;min-height:150px;display:flex;align-items:center;gap:18px;padding:22px;box-sizing:border-box;overflow:visible"><span style="background:#fff;border-radius:16px;padding:12px;display:inline-flex;flex:0 0 auto"><img src="../favicon.svg" alt="ToolStack Reviews" width="64" height="64" loading="lazy" decoding="async" style="width:64px;height:64px;object-fit:contain;display:block"></span><span style="min-width:0"><span style="display:block;font-size:30px;font-weight:900;line-height:1.15;color:#fff">Two tools. One decision.</span><span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#cffafe">GUIDE ON TOOLSTACK REVIEWS</span></span></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
+    <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
+  </div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you, free.</div>
+  <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free and unlock the prompts, tools and guides that help you choose the right AI tools, and get more freelance work done.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:cover;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+  </div>
+  <!-- Google sign-in (alongside the email form below) -->
+  <div class="g-signin" style="margin:18px 0 0">
+    <div id="g-signin-button"></div>
+    <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0;color:#fff"></p>
+    <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox to unlock the free library.</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#a89fd6;font-size:12px;letter-spacing:.08em"><span style="flex:1;border-top:1px solid #3b2d7a"></span>OR JOIN WITH EMAIL<span style="flex:1;border-top:1px solid #3b2d7a"></span></div>
+  <!-- MailerLite form: Master Prompt Library Signup (created by Nuwan 2026-12-14, double opt-in, group Toolstack Reviews) -->
+<div id="mlb2-49898572" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49898572">
+  <div class="ml-form-align-center">
+    <div class="ml-form-embedWrapper embedForm" style="background:transparent;width:100%;max-width:520px">
+      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form" style="padding:0">
+        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/subscribe" data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #4c3a9e;background:#171038;color:#fff;font-size:15px">
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1">
+          <div class="ml-form-embedSubmit" style="margin-top:10px">
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free, open the library</button>
+            <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true">
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display:none">
+        <div class="ml-form-successContent">
+          <h3 style="color:#fff;margin:0 0 6px;font-size:1rem">Almost there!</h3>
+          <p style="color:#d6cdf5;margin:0">Check your inbox and click the confirmation link to open your free library.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function ml_webform_success_49898572() {
+    try {
+      window.top.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    } catch (e) {
+      window.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    }
+  }
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>
+  fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
+</script>
+<!-- /MailerLite form: Master Prompt Library Signup -->
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library, every article on this site stays free to read, no account needed.</div>
+  <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
+</div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_CONFIG = {
+    offer: "ts-library",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninOnCredential(response) {
+    gSigninShowMsg("Almost done, sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+</article></main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software, written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../author.html">Author: Nuwan Janaka</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often, always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+<script src="../share.js" defer></script>
+</body>
+</html>

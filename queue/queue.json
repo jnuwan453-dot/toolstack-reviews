@@ -1138,5 +1138,33 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
     "approval_note": "Nuwan reviewed hero images + phone screenshots in chat and approved both Jan 4 articles, 2026-12-29 16:23 Asia/Colombo."
+  },
+  {
+    "date": "2027-01-05",
+    "folder": "day77",
+    "article": "guides/grammarly-pricing.html",
+    "article_file": "grammarly-pricing.html",
+    "hub": "best-tools.html",
+    "image": "grammarly-pricing-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/ai-video-audio-content.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero images + phone screenshots in chat and approved both Jan 5 articles, 2026-12-29 16:27 Asia/Colombo."
+  },
+  {
+    "date": "2027-01-05",
+    "folder": "day78",
+    "article": "guides/what-is-an-mcp-server-in-ai.html",
+    "article_file": "what-is-an-mcp-server-in-ai.html",
+    "hub": "best-tools.html",
+    "image": "mcp-server-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/business-workflow-automation.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero images + phone screenshots in chat and approved both Jan 5 articles, 2026-12-29 16:27 Asia/Colombo."
   }
 ]

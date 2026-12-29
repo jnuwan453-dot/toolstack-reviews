@@ -998,5 +998,33 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
     "approval_note": "Nuwan reviewed hero + 390px screenshot in chat and said OK, queue all four, 2026-12-29 16:03 Asia/Colombo. New rules 97/100 batch live from 2026-12-30; previous queue moved to 2027-01-06..11."
+  },
+  {
+    "date": "2026-12-31",
+    "folder": "day67",
+    "article": "guides/chatgpt-vs-claude-vs-gemini-pricing.html",
+    "article_file": "chatgpt-vs-claude-vs-gemini-pricing.html",
+    "hub": "best-tools.html",
+    "image": "chatgpt-claude-gemini-pricing-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/reviews-comparisons.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Dec 31 articles, 2026-12-29 16:07 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-31",
+    "folder": "day68",
+    "article": "guides/midjourney-stealth-mode-plan.html",
+    "article_file": "midjourney-stealth-mode-plan.html",
+    "hub": "best-tools.html",
+    "image": "midjourney-stealth-mode-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/ai-video-audio-content.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Dec 31 articles, 2026-12-29 16:07 Asia/Colombo."
   }
 ]

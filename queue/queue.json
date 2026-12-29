@@ -978,12 +978,13 @@
     "article_file": "zapier-pricing.html",
     "hub": "best-tools.html",
     "image": "zapier-pricing-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "category_hub": "categories/business-workflow-automation.html",
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan reviewed hero + 390px screenshot in chat and said OK, queue all four, 2026-12-29 16:03 Asia/Colombo. New rules 97/100 batch live from 2026-12-30; previous queue moved to 2027-01-06..11."
+    "approval_note": "Nuwan reviewed hero + 390px screenshot in chat and said OK, queue all four, 2026-12-29 16:03 Asia/Colombo. New rules 97/100 batch live from 2026-12-30; previous queue moved to 2027-01-06..11.",
+    "published_on": "2026-12-30"
   },
   {
     "date": "2026-12-30",
@@ -992,12 +993,13 @@
     "article_file": "google-analytics-pricing.html",
     "hub": "best-tools.html",
     "image": "google-analytics-pricing-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "category_hub": "categories/marketing-seo-growth.html",
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan reviewed hero + 390px screenshot in chat and said OK, queue all four, 2026-12-29 16:03 Asia/Colombo. New rules 97/100 batch live from 2026-12-30; previous queue moved to 2027-01-06..11."
+    "approval_note": "Nuwan reviewed hero + 390px screenshot in chat and said OK, queue all four, 2026-12-29 16:03 Asia/Colombo. New rules 97/100 batch live from 2026-12-30; previous queue moved to 2027-01-06..11.",
+    "published_on": "2026-12-30"
   },
   {
     "date": "2026-12-31",

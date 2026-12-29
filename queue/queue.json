@@ -267,7 +267,7 @@
     "published_on": "2026-12-25"
   },
   {
-    "date": "2027-01-04",
+    "date": "2027-01-11",
     "folder": "day16",
     "article": "guides/automate-invoice-processing-with-ai.html",
     "article_file": "automate-invoice-processing-with-ai.html",
@@ -296,7 +296,7 @@
     "published_on": "2026-12-29"
   },
   {
-    "date": "2026-12-30",
+    "date": "2027-01-06",
     "folder": "day18",
     "article": "guides/automate-your-youtube-workflow-with-ai.html",
     "article_file": "automate-your-youtube-workflow-with-ai.html",
@@ -310,7 +310,7 @@
     "category_hub": "categories/ai-video-audio-content.html"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-07",
     "folder": "day19",
     "article": "guides/is-jasper-worth-it.html",
     "article_file": "is-jasper-worth-it.html",
@@ -324,7 +324,7 @@
     "category_hub": "categories/ai-video-audio-content.html"
   },
   {
-    "date": "2027-01-01",
+    "date": "2027-01-08",
     "folder": "day20",
     "article": "guides/best-ai-tools-for-youtubers.html",
     "article_file": "best-ai-tools-for-youtubers.html",
@@ -743,7 +743,7 @@
     "published_on": "2026-12-25"
   },
   {
-    "date": "2027-01-02",
+    "date": "2027-01-09",
     "folder": "day48",
     "article": "guides/is-canva-pro-worth-it.html",
     "article_file": "is-canva-pro-worth-it.html",
@@ -757,7 +757,7 @@
     "category_hub": "categories/ai-video-audio-content.html"
   },
   {
-    "date": "2027-01-02",
+    "date": "2027-01-09",
     "folder": "day49",
     "article": "guides/best-free-ai-tools-for-students.html",
     "article_file": "best-free-ai-tools-for-students.html",
@@ -786,7 +786,7 @@
     "published_on": "2026-12-19"
   },
   {
-    "date": "2027-01-03",
+    "date": "2027-01-10",
     "folder": "day51",
     "article": "guides/best-ai-tools-2027.html",
     "article_file": "best-ai-tools-2027.html",
@@ -800,7 +800,7 @@
     "category_hub": "categories/reviews-comparisons.html"
   },
   {
-    "date": "2027-01-03",
+    "date": "2027-01-10",
     "folder": "day52",
     "article": "guides/calendly-alternatives.html",
     "article_file": "calendly-alternatives.html",
@@ -829,7 +829,7 @@
     "published_on": "2026-12-23"
   },
   {
-    "date": "2027-01-04",
+    "date": "2027-01-11",
     "folder": "day54",
     "article": "guides/buffer-vs-hootsuite.html",
     "article_file": "buffer-vs-hootsuite.html",
@@ -858,7 +858,7 @@
     "published_on": "2026-12-29"
   },
   {
-    "date": "2026-12-30",
+    "date": "2027-01-06",
     "folder": "day56",
     "article": "comparisons/grok-build-vs-devin-desktop.html",
     "article_file": "grok-build-vs-devin-desktop.html",
@@ -872,7 +872,7 @@
     "category_hub": "categories/ai-coding-web-app-builders.html"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-07",
     "folder": "day57",
     "article": "comparisons/wix-vs-webflow.html",
     "article_file": "wix-vs-webflow.html",
@@ -886,7 +886,7 @@
     "category_hub": "categories/startup-ai-tools.html"
   },
   {
-    "date": "2027-01-01",
+    "date": "2027-01-08",
     "folder": "day58",
     "article": "guides/canva-alternatives.html",
     "article_file": "canva-alternatives.html",
@@ -970,5 +970,33 @@
     "approved": true,
     "category_hub": "categories/ai-video-audio-content.html",
     "published_on": "2026-12-28"
+  },
+  {
+    "date": "2026-12-30",
+    "folder": "day65",
+    "article": "guides/zapier-pricing.html",
+    "article_file": "zapier-pricing.html",
+    "hub": "best-tools.html",
+    "image": "zapier-pricing-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/business-workflow-automation.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero + 390px screenshot in chat and said OK, queue all four, 2026-12-29 16:03 Asia/Colombo. New rules 97/100 batch live from 2026-12-30; previous queue moved to 2027-01-06..11."
+  },
+  {
+    "date": "2026-12-30",
+    "folder": "day66",
+    "article": "guides/google-analytics-pricing.html",
+    "article_file": "google-analytics-pricing.html",
+    "hub": "best-tools.html",
+    "image": "google-analytics-pricing-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/marketing-seo-growth.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero + 390px screenshot in chat and said OK, queue all four, 2026-12-29 16:03 Asia/Colombo. New rules 97/100 batch live from 2026-12-30; previous queue moved to 2027-01-06..11."
   }
 ]

@@ -411,3 +411,24 @@ section>.container>h2::before{background:#6d28d9}
 .cta-box .ml-form-successContent p{color:#e9e6f5!important}
 .cta-box .ml-form-successContent{margin:18px 20px}
 #hero-signup .ml-form-successContent{margin:18px 20px!important}
+
+/* Fix 1 (2026-12-29): mobile nav one scrollable row, header 277px to 119px at 390px. */
+@media (max-width:760px){
+  .header-inner{gap:2px;padding:8px 16px 6px}
+  .main-nav{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:2px;padding:2px 0 4px}
+  .main-nav a{flex:0 0 auto}
+}
+/* Fix 4 (2026-12-29): Tools Directory card and A-Z index overflow at phone width. */
+@media (max-width:760px){
+  .tool-card .tool-top{flex-wrap:wrap}
+  .tool-card .tool-top>div{min-width:0;flex:1 1 auto}
+  .tool-card h3{overflow-wrap:anywhere;hyphens:auto;font-size:.92rem}
+  .tool-card .tool-cat{overflow-wrap:anywhere}
+  .tool-card .tag{flex:0 0 auto}
+}
+.az-index{columns:3;column-gap:28px;list-style:none;padding:0;margin:18px 0 0;line-height:2}
+.az-index li{break-inside:avoid}
+.az-index a{overflow-wrap:anywhere;hyphens:auto}
+@media (max-width:760px){.az-index{columns:2;column-gap:20px}}
+/* Fix 3 (2026-12-29): signup email placeholder contrast on the dark input. */
+.ml-field-email input::placeholder{color:#c4b5fd;opacity:1}

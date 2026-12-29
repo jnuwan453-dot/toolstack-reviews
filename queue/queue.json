@@ -1110,5 +1110,33 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
     "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 3 articles, 2026-12-29 16:18 Asia/Colombo."
+  },
+  {
+    "date": "2027-01-04",
+    "folder": "day75",
+    "article": "guides/notion-pricing.html",
+    "article_file": "notion-pricing.html",
+    "hub": "best-tools.html",
+    "image": "notion-pricing-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/productivity-workspace.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero images + phone screenshots in chat and approved both Jan 4 articles, 2026-12-29 16:23 Asia/Colombo."
+  },
+  {
+    "date": "2027-01-04",
+    "folder": "day76",
+    "article": "guides/how-to-edit-photos-with-gemini-ai.html",
+    "article_file": "how-to-edit-photos-with-gemini-ai.html",
+    "hub": "best-tools.html",
+    "image": "gemini-ai-photo-editor-hook.webp",
+    "status": "queued",
+    "approved": true,
+    "category_hub": "categories/ai-video-audio-content.html",
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan reviewed hero images + phone screenshots in chat and approved both Jan 4 articles, 2026-12-29 16:23 Asia/Colombo."
   }
 ]

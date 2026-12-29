@@ -371,3 +371,43 @@ main>.breadcrumb{max-width:var(--max);margin:10px auto 6px;padding:0 20px;box-si
 /* Photo-first top (rules 92-94): distinct hook hero before slim H1 band */
 .photo-first-hero figure{margin:0}
 .photo-first-hero img{margin-bottom:0!important}
+
+:root{--bg:#ffffff;--surface:#f7f5ff;--surface-2:#ece7fa;--navy:#171321;--navy-2:#241d33;--indigo:#241d33;--text:#1f2430;--muted:#5b6472;--border:#e2e0ea;--accent:#6d28d9;--accent-dark:#5b21b6;--accent-soft:#f1eafd;--cyan:#6d28d9;--cyan-bright:#c4b5fd;--violet:#6d28d9;--violet-soft:#f1eafd;--grad:#171321;--shadow:0 1px 3px rgba(23,19,33,.05),0 10px 28px rgba(23,19,33,.06);--shadow-lift:0 4px 10px rgba(23,19,33,.07),0 18px 40px rgba(23,19,33,.12)}
+
+/* Fix 5 live (2026-12-29, Nuwan OK): C light premium, purple only as a small accent. Solid colour only.
+   No gradient text, no radial glow. Hook images and wording untouched. */
+.site-header{background:#ffffff;border-bottom:1px solid #e2e0ea;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.site-footer{background:#171321;border-top:3px solid #6d28d9;border-image:none}
+.hero{background-image:linear-gradient(100deg,rgba(23,19,33,.95) 26%,rgba(23,19,33,.80) 55%,rgba(36,29,51,.45) 100%),url("images/hero-new.webp");background-size:cover,cover;background-position:center,center right}
+@media (max-width:760px){.hero{background-image:linear-gradient(100deg,rgba(23,19,33,.95) 30%,rgba(23,19,33,.88) 62%,rgba(36,29,51,.72) 100%),url("images/hero-new.webp")}} 
+.search-bar button,.btn,.chip.active,.editor-avatar,.cta-form button{background:#171321;color:#ffffff;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.search-bar button:hover,.btn:hover{background:#6d28d9;color:#ffffff;filter:none}
+.btn.secondary{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.55);box-shadow:none}
+.btn.secondary:hover{border-color:#c4b5fd;color:#c4b5fd;background:rgba(255,255,255,.06)}
+section>.container>h2::before{background:#6d28d9}
+.page-hero{background:#f7f5ff}
+.page-hero h1::before{background:#6d28d9}
+.page-hero.band{background-image:none;background-color:#241d33}
+.page-hero.band::after{background:#6d28d9}
+.card-top-grad{background:#241d33;text-shadow:none}
+.trend-rank{background:none;-webkit-background-clip:initial;background-clip:initial;-webkit-text-fill-color:currentColor;color:#6d28d9}
+.cta-box{background:#efeafd;border:1px solid #d8ccf5;box-shadow:0 10px 28px rgba(0,0,0,.12)}
+.cta-box h2{color:#1f2430}
+.cta-box p{color:#2e2a3d}
+.cta-box .magnet{background:#ffffff;border:1px solid #d8ccf5;color:#1f2430}
+.cta-note{color:#4b4560}
+.cta-box .nl-join-label{color:#1f2430!important}
+.cta-box .g-signin p{color:#4b4560!important}
+.cta-box #mlb2-49336128.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button{background:#171321!important;color:#ffffff!important}
+::selection{background:rgba(109,40,217,.20)}
+.site-header{box-shadow:0 1px 0 #e2e0ea}.logo{color:#171321}.logo:hover{color:#171321}.main-nav a{color:#334155}.main-nav a:hover{color:#6d28d9;border-bottom-color:#6d28d9;background:transparent}.hero p.lead{color:#e9e6f5}.hero-note{color:#cfc9e3}.hero-note a{color:#c4b5fd}.hero-actions-label{color:#bdb4d6}.card:hover,.tool-card:hover,.hub-card:hover,.trend-card:hover,.deal-card:hover{border-color:#c9b8f2}.footer-links a:hover,.footer-social a{color:#c4b5fd}.breadcrumb a{color:#6d28d9}.cta-box .ml-form-embedSubmit button{box-shadow:none}
+/* Light premium: primary buttons on the dark photo hero are white with ink
+   text so the button shape stays visible; ink buttons elsewhere. */
+.hero .btn:not(.secondary),.hero .search-bar button{background:#ffffff;color:#171321}
+.hero .btn:not(.secondary):hover,.hero .search-bar button:hover{background:#e9e2fb;color:#171321}
+/* Hidden MailerLite success message carries inline white text, so it sits
+   on a dark panel inside the light CTA box. */
+.cta-box .ml-form-successBody{background:#171321;border-radius:12px;padding:18px 20px!important}
+.cta-box .ml-form-successContent p{color:#e9e6f5!important}
+.cta-box .ml-form-successContent{margin:18px 20px}
+#hero-signup .ml-form-successContent{margin:18px 20px!important}

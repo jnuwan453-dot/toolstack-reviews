@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en"><head><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://cdn.onesignal.com">
+<link rel="preconnect" href="https://groot.mailerlite.com">
+<link rel="preconnect" href="https://accounts.google.com">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<link rel="preload" as="image" href="../images/chrome-devtools-mcp-hero.webp" fetchpriority="high" imagesrcset="../images/chrome-devtools-mcp-hero-480w.webp 480w, ../images/chrome-devtools-mcp-hero-800w.webp 800w, ../images/chrome-devtools-mcp-hero.webp 1600w" imagesizes="(max-width: 700px) 92vw, 844px"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chrome DevTools MCP: Let Your Agent See Chrome</title>
+<meta name="description" content="Chrome DevTools MCP is Google free open source server that lets a coding agent control and inspect live Chrome. Checked Dec 29, 2026. Read the security warning first.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://thetoolstackreviews.com/tools/chrome-devtools-mcp.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="Chrome DevTools MCP: Let Your Agent See Chrome"><meta property="og:description" content="Google free open source server that lets a coding agent control and inspect live Chrome. Checked Dec 29, 2026. Read the security warning first.">
+<meta property="og:url" content="https://thetoolstackreviews.com/tools/chrome-devtools-mcp.html"><meta property="og:image" content="https://thetoolstackreviews.com/images/chrome-devtools-mcp-hero-og-1200x630.webp">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Chrome DevTools MCP: Let Your Agent See Chrome">
+<meta name="twitter:description" content="Google free open source server that lets a coding agent control and inspect live Chrome. Checked Dec 29, 2026."><meta name="twitter:image" content="https://thetoolstackreviews.com/images/chrome-devtools-mcp-hero-og-1200x630.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Directory", "item": "https://thetoolstackreviews.com/tools.html"}, {"@type": "ListItem", "position": 3, "name": "Chrome DevTools MCP", "item": "https://thetoolstackreviews.com/tools/chrome-devtools-mcp.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Chrome DevTools MCP really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The server itself is free and open source, checked Dec 29, 2026. GitHub listed the license as BSD 3-Clause on that date. You may still pay for the coding agent that connects to it."}}, {"@type": "Question", "name": "Is it safe to use with my normal Chrome profile?", "acceptedAnswer": {"@type": "Answer", "text": "That is not a good idea. The server exposes browser content to the MCP client, including pages where you are logged in. Use a separate Chrome profile with no personal accounts signed in."}}, {"@type": "Question", "name": "What do I need to install it?", "acceptedAnswer": {"@type": "Answer", "text": "You need a Node.js LTS version, npm, Chrome current stable or newer, and a coding agent that supports MCP, such as Claude Code, Cursor or Copilot."}}, {"@type": "Question", "name": "Does Google collect usage statistics?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, by default. Google says it collects tool success rates, latency and environment information. You can opt out with the no usage statistics flag shown in the official guide."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Chrome DevTools MCP", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Chrome DevTools MCP: Let Your Agent See Chrome", "url": "https://thetoolstackreviews.com/tools/chrome-devtools-mcp.html", "author": {"@type": "Person", "name": "Nuwan Janaka", "url": "https://thetoolstackreviews.com/author.html", "jobTitle": "Founder & Editor"}, "publisher": {"@type": "Organization", "name": "ToolStack Reviews", "url": "https://thetoolstackreviews.com/"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#172033;background:#fff8e7;line-height:1.65}
+header{background:#172033;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header b{font-size:19px}header nav a{color:#ffe9a8;text-decoration:none;margin-left:16px;font-size:14px}
+.wrap{max-width:900px;margin:0 auto;padding:18px 18px 60px}
+.sample{background:#fff;border:1px solid #f0c36d;border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:14px}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:20px;box-shadow:0 18px 44px rgba(80,40,0,.18)}
+figcaption{font-size:13px;color:#667085;padding:8px 4px}
+.band{border-radius:18px;color:#fff;padding:22px;margin:14px 0}
+.band a{color:#ffe9a8;text-decoration:none;font-size:14px}.band h1{margin:6px 0 0;font-size:44px;line-height:1.05}
+.lead{font-size:19px;line-height:1.55}.byline{color:#667085;font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.pills a{padding:7px 14px;border:1px solid #e5d9bd;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;color:#172033;background:#fff}
+.pills a.cta{color:#fff;border:0}
+.card{background:#fff;border:1px solid #eee3c8;border-radius:18px;padding:22px;margin:18px 0}
+.warn{background:#fff1f2;border:2px solid #e11d48;border-radius:18px;padding:22px;margin:18px 0}
+.warn h2{margin-top:0;color:#9f1239}
+h2{font-size:27px;line-height:1.25;margin:34px 0 10px}h3{margin:22px 0 6px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:640px){.pc{grid-template-columns:1fr}.band h1{font-size:34px}}
+.pc div{border-radius:16px;padding:18px}.pros{background:#ecfdf5}.cons{background:#fff1f2}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #eee3c8;padding:10px;text-align:left;vertical-align:top}
+.signup{border-radius:18px;padding:24px;color:#fff;margin:30px 0}.signup a{color:#fff;font-weight:800}
+footer{color:#667085;font-size:14px;border-top:1px solid #eee3c8;padding-top:18px;margin-top:34px}
+code{background:#fff3d6;padding:2px 6px;border-radius:6px;word-break:break-word}
+pre{background:#172033;color:#fff;padding:16px;border-radius:14px;overflow:auto;font-size:13px}
+</style><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+</head><body>
+<header><b>ToolStack Reviews</b><nav><a href="https://thetoolstackreviews.com/">Home</a><a href="https://thetoolstackreviews.com/categories.html">Categories</a><a href="https://thetoolstackreviews.com/tools.html">Tools Directory</a><a href="https://thetoolstackreviews.com/best-tools.html">Best Tools</a></nav></header>
+<main class="wrap">
+<figure><img src="../images/chrome-devtools-mcp-hero.webp" srcset="../images/chrome-devtools-mcp-hero-480w.webp 480w, ../images/chrome-devtools-mcp-hero-800w.webp 800w, ../images/chrome-devtools-mcp-hero.webp 2048w" sizes="(max-width: 700px) 92vw, 864px" alt="YOUR AGENT SEES CHROME in huge letters beside a generic browser window with a speed gauge and magnifying glass" width="2048" height="1152" fetchpriority="high"><figcaption>Your agent sees Chrome. Illustrative image, not a screenshot and not a Google logo.</figcaption></figure>
+<div class="band" style="background:linear-gradient(120deg,#b91c1c,#1d4ed8 62%,#b45309)"><a href="https://thetoolstackreviews.com/">Home</a> &rsaquo; <a href="https://thetoolstackreviews.com/tools.html">Tools Directory</a> &rsaquo; <a href="https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html">AI Coding</a><h1>Chrome DevTools MCP</h1></div>
+<p class="lead"><strong>Stop pasting screenshots to your coding agent.</strong> Chrome DevTools MCP is Google's official server that lets an agent open a live Chrome browser, look at the page, read errors, and check why the page is slow.</p>
+<p class="byline">By Nuwan Janaka &middot; Founder &amp; Editor &middot; Checked Dec 29, 2026 &middot; Free &middot; Open source &middot; Coding agent may cost extra &middot; <a href="https://thetoolstackreviews.com/affiliate-disclosure.html">Affiliate disclosure</a></p>
+<nav class="pills"><a href="#security">Security first</a><a href="#pros-and-cons">Pros &amp; cons</a><a href="#pricing">Pricing</a><a href="#frequently-asked-questions">FAQ</a><a class="cta" style="background:linear-gradient(120deg,#b91c1c,#1d4ed8)" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener nofollow">Visit official GitHub &rarr;</a></nav>
+
+<div class="warn" id="security"><h2>Read this security warning before you install anything</h2>
+<p><strong>This tool exposes your browser content to your coding agent.</strong> Google's own disclaimer says the server exposes content of the browser instance to MCP clients, allowing them to inspect, debug, and modify any data in the browser or DevTools. In plain words, if that Chrome profile is logged into email, banking, work admin pages, or a shop dashboard, the agent can see what is in those pages.</p>
+<p><strong>Use a separate Chrome profile.</strong> Make a clean profile for agent work, with no personal accounts signed in, and only sign into test accounts you are happy for the agent to see. Do not point it at the profile you use every day. Google also says usage statistics collection is on by default, and performance tools may send trace URLs to the Google CrUX API unless you turn that off. The opt out flags are listed below.</p></div>
+
+<h2>Key Takeaways</h2>
+<div class="card"><ul>
+<li>Chrome DevTools MCP is a free, open source, Google official MCP server and command line tool, checked Dec 29, 2026.</li>
+<li>It lets a coding agent such as Claude Code, Cursor, or Copilot control and inspect a live Chrome browser.</li>
+<li>The agent can check performance, read network requests and console messages, and take screenshots.</li>
+<li>The server is free, but the coding agent you connect to it may cost money.</li>
+<li>Security comes first. Use a separate Chrome profile, because browser content, including logged in sessions, is exposed to the agent.</li>
+</ul></div>
+
+<h2>What is Chrome DevTools MCP, in plain words?</h2>
+<p>Most coding agents write code without seeing the result. You run the page, spot a broken layout or a red error, take a screenshot, paste it back, and explain what went wrong. You become the messenger between the browser and the agent.</p>
+<p>Chrome DevTools MCP shortens that loop. MCP stands for Model Context Protocol, a common way for an AI tool to connect to outside tools. This server connects your coding agent to Chrome DevTools, the inspection panel built into Chrome. The official README says it lets your coding agent control and inspect a live Chrome browser, and that it is available as an MCP server and as a CLI, which is a command line version you run in a terminal.</p>
+<p>It comes from Google. The repository lives under the ChromeDevTools account on GitHub, and Google documents it on developer.chrome.com as Chrome DevTools for agents. On Dec 29, 2026 the GitHub page showed 64,940 stars and 4,623 forks. Those numbers move daily, so read them as a dated snapshot of interest, not as proof of quality. The same page listed the license as BSD 3-Clause. Some third party pages call it Apache 2.0, so we follow the official repository listing here and label that third party claim unverified.</p>
+<p>If the words agent and MCP are new to you, start with our guides on <a href="https://thetoolstackreviews.com/guides/what-is-an-ai-agent.html">what an AI agent is</a> and the <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">best AI coding tools for beginners</a>. This page assumes you already use, or plan to use, a coding agent.</p>
+
+<h2>What can your agent do with it?</h2>
+<p>Google lists three headline jobs. First, performance. The agent can record a performance trace in DevTools and pull out plain findings about what made a page slow. Second, debugging. It can analyze network requests, take screenshots, and check browser console messages, with source mapped stack traces that point back to your original code. Third, automation. It uses Puppeteer, a browser automation library, to click, type, and move through pages, and it waits for results instead of racing ahead.</p>
+<p>Think of a normal bad afternoon. Your checkout page loads slowly and the console shows an error you cannot place. Without this server, you copy the error, describe the page, and hope the agent guesses right. With it, the agent can open the page, read the console, look at which network calls were slow, take a screenshot of the broken state, and then work on the code with that evidence in hand. It does not remove your judgment. It gives the agent eyes, and you still decide what ships.</p>
+<p>The package also includes skills, which are written guides that teach an agent how to use the tools for jobs like accessibility checks, cookie problems, memory leaks, and slow largest contentful paint. A plugin install can add the server and the skills together in tools that support plugins.</p>
+<figure><img src="../images/chrome-devtools-mcp-supporting.webp" srcset="../images/chrome-devtools-mcp-supporting-480w.webp 480w, ../images/chrome-devtools-mcp-supporting-800w.webp 800w, ../images/chrome-devtools-mcp-supporting.webp 2048w" sizes="(max-width: 700px) 92vw, 864px" alt="USE A SEPARATE PROFILE in huge letters above two browser profile cards split by a yellow wall, one with a padlock and one with a robot hand" width="2048" height="1152" loading="lazy"><figcaption>Use a separate profile. Illustrative image, not a screenshot.</figcaption></figure>
+
+<h2>How do you install it?</h2>
+<p>You need three things before you start, per the official requirements: a Node.js LTS version, npm, and Chrome current stable or newer. LTS means the long term support release of Node.js. You also need a coding agent that supports MCP. Google names Antigravity, Claude, Cursor, and Copilot as examples, and its client guide covers editors and agents such as Claude Code, Cursor, and VS Code.</p>
+<p>The basic setup is one config block in your MCP client:</p>
+<pre>{
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"]
+    }
+  }
+}</pre>
+<p>Using the latest tag means your client picks up the newest server version. That is handy, and it also means behavior can change after an update, so read release notes if a workflow matters to you. Google's first prompt to check the setup is simple: ask the agent to check the performance of the Chrome developers site. The browser should open and record a trace. Note that connecting to the server alone does not start Chrome. The browser starts when the agent first uses a tool that needs a running browser.</p>
+<p>There are plugin routes too. In Claude Code, Google says to run <code>/plugin marketplace add ChromeDevTools/chrome-devtools-mcp</code>, then <code>/plugin install chrome-devtools-mcp@chrome-devtools-plugins</code>. Codex, Copilot in VS Code, and Gemini CLI have their own plugin steps in the official guide. If you want the terminal version without an agent, install the package globally with <code>npm i chrome-devtools-mcp@latest -g</code> and use the <code>chrome-devtools</code> command.</p>
+
+<h2 id="pricing">How much does Chrome DevTools MCP cost?</h2>
+<p>The server costs nothing. It is free and open source, with no paid tier listed on the official repository, checked Dec 29, 2026. The honest catch is the agent. Chrome DevTools MCP is not a chat app you open on its own. It is a connector. You bring a coding agent, and that agent may need a paid plan, usage credits, or an API key that bills by use.</p>
+<table><tr><th>Item</th><th>Price, checked Dec 29, 2026</th><th>Notes</th></tr>
+<tr><td>Chrome DevTools MCP server and CLI</td><td>$0</td><td>Free and open source. GitHub listed BSD 3-Clause on Dec 29, 2026.</td></tr>
+<tr><td>Coding agent that connects to it</td><td>Varies by tool and plan</td><td>Claude Code, Cursor, Copilot and similar tools may cost extra. Check the plan you already have before you budget.</td></tr>
+<tr><td>Chrome, Node.js LTS, and npm</td><td>$0</td><td>You provide the computer. Official support is Google Chrome and Chrome for Testing only.</td></tr></table>
+<p>So the fair line is free connector, paid brain possible. If you already pay for a coding agent, this adds no new bill from Google. If you do not, price the agent first. Our pages on <a href="https://thetoolstackreviews.com/tools/claude.html">Claude</a>, <a href="https://thetoolstackreviews.com/tools/cursor.html">Cursor</a>, and <a href="https://thetoolstackreviews.com/tools/github-copilot.html">GitHub Copilot</a> can help you compare the host side, and the <a href="https://thetoolstackreviews.com/guides/github-copilot-alternatives.html">GitHub Copilot alternatives guide</a> looks at cheaper routes. For a wider free list, see our <a href="https://thetoolstackreviews.com/guides/free-ai-tools.html">free AI tools guide</a>.</p>
+
+<h2>What are the privacy and safety details?</h2>
+<p>There are four details to know before your first run. First, browser exposure, covered in the red box at the top. The agent can inspect, debug, and modify data in that browser instance. Treat anything open in that profile as shared with the agent and with the AI provider behind it.</p>
+<p>Second, usage statistics. Google says it collects statistics such as tool invocation success rates, latency, and environment information to improve reliability, and that collection is enabled by default. To opt out, add the <code>--no-usage-statistics</code> flag to the server args. Collection is also off if the <code>CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS</code> or <code>CI</code> environment variable is set. This setting is separate from Chrome browser statistics, so turning off one does not turn off the other.</p>
+<p>Third, performance data. Performance tools may send trace URLs to the Google CrUX API to fetch real user experience data, so lab results can sit next to field data. Add <code>--no-performance-crux</code> if you do not want that. Fourth, browser support. Google officially supports Google Chrome and Chrome for Testing only. Other Chromium based browsers may work, but Google does not promise it, and you may hit odd behavior.</p>
+<p>Our plain advice is a clean profile, test accounts only, statistics off if that matters to you, and a quick read of the official disclaimers before you connect it to any real project. The skills idea is covered more broadly on our <a href="https://thetoolstackreviews.com/tools/agent-skills.html">Agent Skills</a> page.</p>
+
+<h2 id="pros-and-cons">What are the pros and cons?</h2>
+<div class="pc"><div class="pros"><h3>Pros</h3><ul>
+<li>Free and open source, from Google's Chrome DevTools team.</li>
+<li>Gives the agent live evidence: console, network, screenshots, and performance traces.</li>
+<li>Works with several coding agents, so you are not tied to one editor.</li>
+<li>Also ships as a CLI for terminal use without MCP.</li>
+<li>Bundled skills teach the agent common debugging jobs.</li></ul></div>
+<div class="cons"><h3>Cons</h3><ul>
+<li>Exposes browser content, including logged in sessions, to the agent.</li>
+<li>Needs a coding agent, which may cost money.</li>
+<li>Usage statistics are on by default until you opt out.</li>
+<li>Official support covers Chrome and Chrome for Testing only.</li>
+<li>Terminal and config setup will feel heavy for total beginners.</li></ul></div></div>
+
+<h2>Who is Chrome DevTools MCP best for?</h2>
+<p>It fits web developers and site owners who already work with a coding agent and lose time copying errors and screenshots by hand. It also fits anyone who cares about page speed, because performance traces with plain findings are easier to act on than a raw chart. If you build pages for clients, the screenshot and network views can help you show what changed and why.</p>
+<p>It is not a first tool for a total beginner. If you have never opened a terminal, start with our <a href="https://thetoolstackreviews.com/ai-coding-starter.html">AI coding starter guide</a> and the <a href="https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html">AI Coding category</a>, then come back. And if your main browser holds your whole life, do not connect that profile. Make the separate profile first, every time.</p>
+
+<h2>Is Chrome DevTools MCP worth trying?</h2>
+<p>Yes, with the safety steps done first. The price is right, the source is official, and the idea is sound: an agent that can see the page makes fewer blind guesses. Go in clear eyed about the two costs that are not money. Your browser content is exposed to the agent, and Google collects usage statistics unless you opt out. Handle both, and this is one of the more useful free connectors a web builder can add today.</p>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>Is Chrome DevTools MCP really free?</h3><p>Yes. The server itself is free and open source, checked Dec 29, 2026. GitHub listed the license as BSD 3-Clause on that date. You may still pay for the coding agent that connects to it.</p>
+<h3>Is it safe to use with my normal Chrome profile?</h3><p>That is not a good idea. The server exposes browser content to the MCP client, including pages where you are logged in. Use a separate Chrome profile with no personal accounts signed in.</p>
+<h3>What do I need to install it?</h3><p>You need a Node.js LTS version, npm, Chrome current stable or newer, and a coding agent that supports MCP, such as Claude Code, Cursor or Copilot.</p>
+<h3>Does Google collect usage statistics?</h3><p>Yes, by default. Google says it collects tool success rates, latency and environment information. You can opt out with the no usage statistics flag shown in the official guide.</p>
+<p><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener nofollow"><strong>Visit the official GitHub repository</strong></a> or read Google's guide on <a href="https://developer.chrome.com/docs/devtools/agents" target="_blank" rel="noopener nofollow">developer.chrome.com</a>.</p>
+
+<!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
+<div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
+  <div style="margin-bottom:16px;background:linear-gradient(120deg,#082f49,#0891b2 60%,#2dd4bf);border-radius:12px;min-height:150px;display:flex;align-items:center;gap:18px;padding:22px;box-sizing:border-box;overflow:visible"><span style="background:#fff;border-radius:16px;padding:12px;display:inline-flex;flex:0 0 auto"><img src="../images/chrome-devtools-mcp-hero.webp" alt="Chrome DevTools MCP illustration" width="64" height="64" loading="lazy" decoding="async" style="width:64px;height:64px;object-fit:contain;display:block"></span><span style="min-width:0"><span style="display:block;font-size:30px;font-weight:900;line-height:1.15;color:#fff">Your agent sees Chrome.</span><span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#a5f3fc">CHROME DEVTOOLS MCP ON TOOLSTACK REVIEWS</span></span></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
+    <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
+  </div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you, free.</div>
+  <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free. We send the prompts, templates and tool picks readers actually use, about once a week.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+  </div>
+  <!-- Google sign-in (alongside the email form below) -->
+  <div class="g-signin" style="margin:18px 0 0">
+    <div id="g-signin-button"></div>
+    <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0;color:#fff"></p>
+    <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox to unlock the free library.</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#a89fd6;font-size:12px;letter-spacing:.08em"><span style="flex:1;border-top:1px solid #3b2d7a"></span>OR JOIN WITH EMAIL<span style="flex:1;border-top:1px solid #3b2d7a"></span></div>
+  <!-- MailerLite form: Master Prompt Library Signup (created by Nuwan 2026-12-14, double opt-in, group Toolstack Reviews) -->
+<div id="mlb2-49898572" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49898572">
+  <div class="ml-form-align-center">
+    <div class="ml-form-embedWrapper embedForm" style="background:transparent;width:100%;max-width:520px">
+      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form" style="padding:0">
+        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/subscribe" data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #4c3a9e;background:#171038;color:#fff;font-size:15px">
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1">
+          <div class="ml-form-embedSubmit" style="margin-top:10px">
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free, open the library</button>
+            <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true">
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display:none">
+        <div class="ml-form-successContent">
+          <h3 style="color:#fff;margin:0 0 6px;font-size:1rem">Almost there!</h3>
+          <p style="color:#d6cdf5;margin:0">Check your inbox and click the confirmation link to open your free library.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function ml_webform_success_49898572() {
+    try {
+      window.top.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    } catch (e) {
+      window.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    }
+  }
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>
+  fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
+</script>
+<!-- /MailerLite form: Master Prompt Library Signup -->
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library, every article on this site stays free to read, no account needed.</div>
+  <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
+</div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_CONFIG = {
+    offer: "ts-library",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninOnCredential(response) {
+    gSigninShowMsg("Almost done, sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software, written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../author.html">Author: Nuwan Janaka</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often, always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+</main></body></html>

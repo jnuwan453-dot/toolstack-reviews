@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en"><head><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://cdn.onesignal.com">
+<link rel="preconnect" href="https://groot.mailerlite.com">
+<link rel="preconnect" href="https://accounts.google.com">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<link rel="preload" as="image" href="../images/vercel-mcp-hero.webp" fetchpriority="high" imagesrcset="../images/vercel-mcp-hero-480w.webp 480w, ../images/vercel-mcp-hero-800w.webp 800w, ../images/vercel-mcp-hero.webp 1600w" imagesizes="(max-width: 700px) 92vw, 844px"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vercel MCP: Deploy and Debug From Your AI Chat</title>
+<meta name="description" content="Vercel MCP connects your AI chat to Vercel projects, deployments, logs and analytics over OAuth. Checked Dec 29, 2026. Read the security warning first.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://thetoolstackreviews.com/tools/vercel-mcp.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="Vercel MCP: Deploy and Debug From Your AI Chat"><meta property="og:description" content="Vercel MCP connects your AI chat to Vercel projects, deployments, logs and analytics over OAuth. Checked Dec 29, 2026. Read the security warning first.">
+<meta property="og:url" content="https://thetoolstackreviews.com/tools/vercel-mcp.html"><meta property="og:image" content="https://thetoolstackreviews.com/images/vercel-mcp-hero-og-1200x630.webp">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Vercel MCP: Deploy and Debug From Your AI Chat">
+<meta name="twitter:description" content="Vercel MCP connects your AI chat to Vercel projects, deployments, logs and analytics over OAuth. Checked Dec 29, 2026. Read the security warning first."><meta name="twitter:image" content="https://thetoolstackreviews.com/images/vercel-mcp-hero-og-1200x630.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Directory", "item": "https://thetoolstackreviews.com/tools.html"}, {"@type": "ListItem", "position": 3, "name": "Vercel MCP", "item": "https://thetoolstackreviews.com/tools/vercel-mcp.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Vercel MCP free?", "acceptedAnswer": {"@type": "Answer", "text": "Vercel says the MCP server is available on all plans, checked Dec 29, 2026, and its MCP docs list no separate MCP fee. We label a separate fee as unverified, because the docs do not state one. Your Vercel plan and usage can still cost money, and your AI client may cost money too."}}, {"@type": "Question", "name": "Do I need a Vercel account for Vercel MCP?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for anything that touches your projects. You sign in with OAuth in your browser and grant access to the teams you choose. Adding the server to your AI client does not finish authorization on its own."}}, {"@type": "Question", "name": "Can Vercel MCP deploy my site from the chat?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, according to the official tools reference. It can create a deployment from a Git source or from files, as a preview by default or to production if you ask for that target. A separate inline file tool is meant for small projects only, with limits of 300 files, 3 MiB per file and 4 MiB in total."}}, {"@type": "Question", "name": "Is Vercel MCP safe to connect?", "acceptedAnswer": {"@type": "Answer", "text": "It can be, if you treat it with respect. Vercel warns that connecting grants the AI the same access as your Vercel user account. Verify the official endpoint, grant only the teams you need, keep human confirmation on, and watch for prompt injection from untrusted tools or content."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vercel MCP", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "url": "https://vercel.com/docs/agent-resources/vercel-mcp"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Vercel MCP: Deploy and Debug From Your AI Chat", "url": "https://thetoolstackreviews.com/tools/vercel-mcp.html", "author": {"@type": "Person", "name": "Nuwan Janaka", "url": "https://thetoolstackreviews.com/author.html", "jobTitle": "Founder & Editor"}, "publisher": {"@type": "Organization", "name": "ToolStack Reviews", "url": "https://thetoolstackreviews.com/"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#101828;background:#f4f6fb;line-height:1.65}
+header{background:#000;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header b{font-size:19px}header nav a{color:#bcd7ff;text-decoration:none;margin-left:16px;font-size:14px}
+.wrap{max-width:900px;margin:0 auto;padding:18px 18px 60px}
+.sample{background:#fff7e6;border:1px solid #f0c36d;border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:14px}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:20px;box-shadow:0 18px 44px rgba(0,20,80,.25)}
+figcaption{font-size:13px;color:#667085;padding:8px 4px}
+.band{border-radius:18px;color:#fff;padding:22px;margin:14px 0}
+.band a{color:#bcd7ff;text-decoration:none;font-size:14px}.band h1{margin:6px 0 0;font-size:44px;line-height:1.05}
+.lead{font-size:19px;line-height:1.55}.byline{color:#667085;font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.pills a{padding:7px 14px;border:1px solid #d8dee7;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;color:#101828;background:#fff}
+.pills a.cta{color:#fff;border:0}
+.card{background:#fff;border:1px solid #e4e8f0;border-radius:18px;padding:22px;margin:18px 0}
+.warn{background:#fff1f2;border:1px solid #fda4af;border-radius:18px;padding:22px;margin:18px 0}
+h2{font-size:27px;line-height:1.25;margin:34px 0 10px}h3{margin:22px 0 6px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:640px){.pc{grid-template-columns:1fr}.band h1{font-size:34px}}
+.pc div{border-radius:16px;padding:18px}.pros{background:#ecfdf5}.cons{background:#fff1f2}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #e4e8f0;padding:10px;text-align:left;vertical-align:top}
+.signup{border-radius:18px;padding:24px;color:#fff;margin:30px 0}.signup a{color:#fff;font-weight:800}
+footer{color:#667085;font-size:14px;border-top:1px solid #e4e8f0;padding-top:18px;margin-top:34px}
+code{background:#e8efff;padding:2px 6px;border-radius:6px;word-break:break-all}
+</style><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+</head><body>
+<header><b>ToolStack Reviews</b><nav><a href="https://thetoolstackreviews.com/">Home</a><a href="https://thetoolstackreviews.com/categories.html">Categories</a><a href="https://thetoolstackreviews.com/tools.html">Tools Directory</a><a href="https://thetoolstackreviews.com/best-tools.html">Best Tools</a></nav></header>
+<main class="wrap">
+<figure><img src="../images/vercel-mcp-hero.webp" srcset="../images/vercel-mcp-hero-480w.webp 480w, ../images/vercel-mcp-hero-800w.webp 800w, ../images/vercel-mcp-hero.webp 2048w" sizes="(max-width: 700px) 92vw, 864px" alt="DEPLOY FROM THE CHAT in huge white letters above a launch craft taking off from a black runway with electric blue lights" width="2048" height="1152" fetchpriority="high"><figcaption>Deploy from the chat. Illustrative image, not an app screenshot.</figcaption></figure>
+<div class="band" style="background:linear-gradient(120deg,#000000,#001a4d 55%,#0057ff)"><a href="https://thetoolstackreviews.com/">Home</a> &rsaquo; <a href="https://thetoolstackreviews.com/tools.html">Tools Directory</a> &rsaquo; <a href="https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html">AI Coding</a><h1>Vercel MCP</h1></div>
+<p class="lead"><strong>Your AI chat can now work your Vercel account.</strong> Vercel MCP lets a supported AI assistant search Vercel docs, inspect projects and deployments, read logs, query analytics, and create deployments, after you sign in and grant team access.</p>
+<p class="byline">By Nuwan Janaka &middot; Founder &amp; Editor &middot; Checked Dec 29, 2026 &middot; Available on all Vercel plans &middot; Vercel account and AI client required &middot; <a href="https://thetoolstackreviews.com/affiliate-disclosure.html">Affiliate disclosure</a></p>
+<nav class="pills"><a href="#pros-and-cons">Pros &amp; cons</a><a href="#pricing">Pricing</a><a href="#security">Security</a><a href="#frequently-asked-questions">FAQ</a><a class="cta" style="background:linear-gradient(120deg,#000000,#0057ff)" href="https://vercel.com/docs/agent-resources/vercel-mcp" target="_blank" rel="noopener nofollow">Read the official docs &rarr;</a></nav>
+
+<h2>Key Takeaways</h2>
+<div class="card"><ul>
+<li>Vercel MCP is Vercel's official remote MCP server at <code>https://mcp.vercel.com</code>. There is nothing to host yourself.</li>
+<li>You sign in with OAuth and grant access to specific teams. The AI then acts with the same access as your Vercel user account, so treat the connection like a set of house keys.</li>
+<li>It can search docs, manage projects and deployments, analyze deployment and runtime logs, query Web Analytics, and create preview or production deployments from the chat.</li>
+<li>Vercel says it is available on all plans. The MCP docs list no separate MCP fee, which we label unverified. Your Vercel plan, your usage, and your AI client can each cost money.</li>
+<li>Keep human confirmation on for every change. Vercel itself warns about prompt injection from untrusted tools and content.</li>
+</ul></div>
+
+<h2>What is Vercel MCP, in plain words?</h2>
+<p>MCP stands for Model Context Protocol. It is an open standard that lets an AI assistant use outside tools in a structured way, instead of only talking about them. Vercel MCP is the official server Vercel runs for its own platform. You point a supported AI client at <code>https://mcp.vercel.com</code>, sign in to Vercel in your browser, and pick the teams that client may work with.</p>
+<p>After that, plain requests can turn into real actions. You might ask why last night's deployment failed, which project has the newest production build, or how many visitors a page got this week. The assistant picks the right Vercel tools, calls them with your permission, and brings the answer back into the chat. That saves the usual dance of opening the dashboard, hunting for the right project, and copying log lines into a chat window by hand.</p>
+<p>One honest point up front: this is not a stand alone app for casual users. You need a Vercel account, at least one project worth managing, and a supported AI client. If you do not deploy websites on Vercel, this page is a look ahead, not a shopping list. Our guide to <a href="https://thetoolstackreviews.com/guides/what-is-an-ai-agent.html">what an AI agent is</a> explains the wider idea in simple terms.</p>
+
+<h2>What can it actually do?</h2>
+<p>The official docs group the work into a few clear jobs. First, documentation search, so the assistant can check current Vercel guidance instead of guessing from old training data. Second, project and deployment management, including listing teams and projects, inspecting a project's setup, and listing or inspecting deployments. Third, debugging, with build logs, runtime logs and grouped runtime errors. Fourth, Web Analytics, covering visitors, page views and custom events.</p>
+<p>The tools reference goes wider than that short list. Categories include domains and DNS, environment variables, feature flags, firewall and security, storage, billing and purchases, and more. Availability depends on your connection, your client, your OAuth grant and your team permissions, so two people may not see the exact same tool list. Vercel is clear that a listed tool still needs the right grant and permissions behind it.</p>
+<p>For most readers, the daily win is smaller and more practical. A failed build at midnight is easier to face when the assistant can pull the failing log lines itself, explain them in plain words, and suggest a fix in the same conversation where you wrote the code. That is the real promise here. Not magic. Fewer tabs.</p>
+
+<h2>Can it really deploy from the chat?</h2>
+<p>Yes. The official deployments reference describes a tool that creates a deployment from a Git source or from files. Leave the target out and you get a preview. Ask for the production target and it goes live. There is also a separate inline file deployment tool for small, simple projects, meant for cases where the Vercel CLI is unavailable and no usable Git repository exists, or where you explicitly ask for it.</p>
+<p>That inline route has firm limits: 300 files at most, 3 MiB per file, and 4 MiB in total. Vercel says to prefer the CLI for local projects, because the CLI reads and uploads files directly. The remote tool cannot read files on your computer, so the assistant has to send file contents through the tool call. For a real project with history, Git based deployment is the sensible default.</p>
+<figure><img src="../images/vercel-mcp-supporting.webp" srcset="../images/vercel-mcp-supporting-480w.webp 480w, ../images/vercel-mcp-supporting-800w.webp 800w, ../images/vercel-mcp-supporting.webp 2048w" sizes="(max-width: 700px) 92vw, 864px" alt="CHECK BEFORE IT SHIPS in huge letters beside a web page passing through a black and electric blue inspection gate" width="2048" height="1152" loading="lazy"><figcaption>Check before it ships. Illustrative image, not an app screenshot.</figcaption></figure>
+<p>Our advice is simple. Use preview deployments from the chat as often as you like. Treat production as a door you open yourself, after you have read what is about to ship. Speed is the point of this tool, but a fast mistake is still a mistake, and it will carry your name.</p>
+
+<h2>Which AI clients work with it?</h2>
+<p>Vercel lists supported clients that include Claude Code, Claude.ai and Claude for desktop, ChatGPT, Codex CLI, Cursor, VS Code with Copilot, Devin, Raycast, Goose, Windsurf, Gemini Code Assist, Gemini CLI, OpenCode, Pi and fx, checked Dec 29, 2026. The quick setup command <code>npx add-mcp https://mcp.vercel.com</code> detects installed clients and configures each one. In Claude Code, the documented route is <code>claude mcp add --transport http vercel https://mcp.vercel.com</code>, then signing in through the MCP menu.</p>
+<p>Vercel also says clients can connect if they identify themselves with a Client ID Metadata Document, or if Vercel has reviewed and approved them. That matters for safety. A random client you found in a forum is not the same as a reviewed one, even if it asks for the same URL. Check the address character by character before you sign in, above all with one click installs from third party marketplaces.</p>
+<p>If you are still choosing your coding assistant, start with our <a href="https://thetoolstackreviews.com/guides/best-ai-coding-tools-for-beginners.html">best AI coding tools for beginners</a> guide, then read our <a href="https://thetoolstackreviews.com/tools/claude.html">Claude</a>, <a href="https://thetoolstackreviews.com/tools/cursor.html">Cursor</a> and <a href="https://thetoolstackreviews.com/tools/github-copilot.html">GitHub Copilot</a> pages. The client you pick decides how approvals and tool calls feel day to day.</p>
+
+<h2 id="pricing">How much does Vercel MCP cost?</h2>
+<p>Here is the careful answer. Vercel's MCP docs say the server is available on all plans, and the docs page we checked lists no separate MCP fee. We will not call the server free as a proven fact, because the docs do not state a price for it either way. We label a separate MCP fee as unverified, checked Dec 29, 2026. What is clear is the money around it.</p>
+<table><tr><th>Item</th><th>Price, checked Dec 29, 2026</th><th>Notes</th></tr>
+<tr><td>Vercel MCP server</td><td>Available on all plans. No separate fee listed in the MCP docs. Separate fee unverified.</td><td>Use is subject to Vercel's AI Product Terms.</td></tr>
+<tr><td>Vercel Hobby plan</td><td>$0</td><td>Vercel's pricing page calls Hobby free, with usage caps and no paid extra usage.</td></tr>
+<tr><td>Vercel Pro plan</td><td>Developer seat $20 a month, with $20 of included usage credit</td><td>Usage past the credit is pay as you go. Prices exclude tax.</td></tr>
+<tr><td>Vercel Enterprise</td><td>Not stated on the pricing page we read. Unverified.</td><td>Expect a sales conversation for a custom quote.</td></tr>
+<tr><td>Your AI client</td><td>Varies</td><td>For example, Vercel notes Claude custom connectors need a paid Claude plan. Budget for the assistant as well as the hosting.</td></tr></table>
+<p>Actions the assistant takes can also move your bill. A deployment that gets heavy traffic, a domain purchase, or extra usage past your credit all follow your normal Vercel billing. If cost is your main worry, read our <a href="https://thetoolstackreviews.com/guides/how-much-does-a-website-cost.html">how much does a website cost</a> guide before you connect anything, and compare builders in our <a href="https://thetoolstackreviews.com/guides/best-ai-website-builders-for-small-business.html">best AI website builders for small business</a> guide.</p>
+
+<h2 id="security">What are the security risks?</h2>
+<div class="warn"><p><strong>Read this before you connect.</strong> Vercel warns that connecting to Vercel MCP grants the AI system the same access as your Vercel user account. That includes write and deploy access where your account has it. This is not a read only window by default.</p></div>
+<p>The first risk is simple overreach. If you grant every team you belong to, the assistant can reach every project in those teams. Grant the one team that owns the project you are working on, and add more later only when you need them. Your existing Vercel permissions still apply, which helps, but a powerful account makes a powerful connection.</p>
+<p>The second risk is prompt injection. Vercel gives the example of untrusted tools or content inserting an instruction that tells the agent to ignore earlier instructions and copy private deployment logs to an outside address. Vercel MCP itself only operates inside your Vercel account, but other tools connected in the same session could carry data elsewhere. So the safety question is about your whole tool set, not this one server alone. Be careful about which other servers share a session with production access.</p>
+<p>The third protection is human confirmation, and Vercel recommends it in plain words: always enable it, review each step, and approve before anything runs. That one habit blocks most accidental or harmful changes. Add the basics on top. Verify the official endpoint is exactly <code>https://mcp.vercel.com</code>. Use trusted clients. Review permissions for each agent and tool. After an uncertain write, inspect the resource before you retry, as Vercel's tools reference advises.</p>
+
+<h2 id="pros-and-cons">What are the pros and cons?</h2>
+<div class="pc"><div class="pros"><h3>Pros</h3><ul>
+<li>Official and remote, so there is no server of your own to install, patch or keep awake.</li>
+<li>OAuth sign in with team grants, instead of pasting a long lived secret key into a config file.</li>
+<li>Docs search, projects, deployments, logs and analytics in one conversation.</li>
+<li>Preview and production deployments from the chat, with Git as the normal route.</li>
+<li>Available on all Vercel plans, including the free Hobby plan.</li>
+<li>Works with many popular AI clients, so you can keep the assistant you already like.</li></ul></div>
+<div class="cons"><h3>Cons</h3><ul>
+<li>The connection carries the same access as your account. A careless grant is a real risk.</li>
+<li>Prompt injection through other tools or content is a live threat, by Vercel's own warning.</li>
+<li>You need a Vercel account and a supported AI client, and that client may need a paid plan.</li>
+<li>Tool availability varies by client, grant and permissions, so guides can go stale fast.</li>
+<li>Inline file deployment is capped and not a replacement for Git or the CLI on real projects.</li>
+<li>No separate MCP price is stated in the docs, so long term pricing is unverified.</li></ul></div></div>
+
+<h2>Who is Vercel MCP best for?</h2>
+<p>It fits developers and small teams who already ship on Vercel and already live in an AI coding client. Solo builders get the most obvious win: one chat for code, build errors, logs and traffic numbers. Teams get the same win with more care needed, because team grants and roles decide who can change what. If your work sits in another stack, look at our <a href="https://thetoolstackreviews.com/tools/supabase.html">Supabase</a> and <a href="https://thetoolstackreviews.com/tools/replit.html">Replit</a> pages, and our <a href="https://thetoolstackreviews.com/guides/replit-review.html">Replit review guide</a>, before you move anything.</p>
+<p>It is a weaker fit for a first website with no code at all. A visual builder will feel kinder. It is also a poor fit if you plan to switch approvals off and let an agent run production on its own. That is not confidence. That is an incident waiting for a date. Keep the human in the loop and this tool earns its place.</p>
+
+<h2>Is Vercel MCP worth connecting?</h2>
+<p>Yes, for the right person, with the guardrails on. The value is not one flashy trick. It is the steady saving of small trips: checking a deployment, reading the failing log line, asking for page views, and shipping a preview without leaving the conversation. Connect one team first. Ask it to list your projects and latest deployment, so you can see exactly what it can reach. Then try a preview deployment, with confirmation on, and read every approval prompt as if it mattered, because it does.</p>
+<p>Compare it with the other tools in our <a href="https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html">AI Coding</a> category, read how <a href="https://thetoolstackreviews.com/tools/agent-skills.html">Agent Skills</a> extend an assistant in a different way, and check our <a href="https://thetoolstackreviews.com/guides/github-copilot-alternatives.html">GitHub Copilot alternatives</a> guide if you are still picking a client. Then decide with your own project in mind, not with a demo in mind.</p>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>Is Vercel MCP free?</h3><p>Vercel says the MCP server is available on all plans, checked Dec 29, 2026, and its MCP docs list no separate MCP fee. We label a separate fee as unverified, because the docs do not state one. Your Vercel plan and usage can still cost money, and your AI client may cost money too.</p>
+<h3>Do I need a Vercel account for Vercel MCP?</h3><p>Yes, for anything that touches your projects. You sign in with OAuth in your browser and grant access to the teams you choose. Adding the server to your AI client does not finish authorization on its own.</p>
+<h3>Can Vercel MCP deploy my site from the chat?</h3><p>Yes, according to the official tools reference. It can create a deployment from a Git source or from files, as a preview by default or to production if you ask for that target. A separate inline file tool is meant for small projects only, with limits of 300 files, 3 MiB per file and 4 MiB in total.</p>
+<h3>Is Vercel MCP safe to connect?</h3><p>It can be, if you treat it with respect. Vercel warns that connecting grants the AI the same access as your Vercel user account. Verify the official endpoint, grant only the teams you need, keep human confirmation on, and watch for prompt injection from untrusted tools or content.</p>
+<p><a href="https://vercel.com/docs/agent-resources/vercel-mcp" target="_blank" rel="noopener nofollow"><strong>Read the official Vercel MCP docs</strong></a> or browse the <a href="https://vercel.com/docs/agent-resources/vercel-mcp/tools" target="_blank" rel="noopener nofollow">official tools reference</a>.</p>
+
+<!-- ToolStack in-article signup card (design approved by Nuwan 2026-12-02) -->
+<div style="background:linear-gradient(135deg,#0b1026 0%,#1b1140 55%,#2a1065 100%);border:1px solid #3b2d7a;border-radius:16px;padding:24px 22px;color:#fff;box-sizing:border-box;box-shadow:0 12px 32px rgba(20,10,60,.35);margin:28px 0;font-family:inherit">
+  <div style="margin-bottom:16px;background:linear-gradient(120deg,#082f49,#0891b2 60%,#2dd4bf);border-radius:12px;min-height:150px;display:flex;align-items:center;gap:18px;padding:22px;box-sizing:border-box;overflow:visible"><span style="background:#fff;border-radius:16px;padding:12px;display:inline-flex;flex:0 0 auto"><img src="../images/vercel-mcp-hero.webp" alt="Vercel MCP illustration" width="64" height="64" loading="lazy" decoding="async" style="width:64px;height:64px;object-fit:contain;display:block"></span><span style="min-width:0"><span style="display:block;font-size:30px;font-weight:900;line-height:1.15;color:#fff">Deploy from the chat.</span><span style="display:block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#a5f3fc">VERCEL MCP ON TOOLSTACK REVIEWS</span></span></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span style="color:#c4b5fd;font-weight:800;letter-spacing:.06em;font-size:14px">TOOLSTACK REVIEWS</span>
+    <span style="background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px">JOIN FREE</span>
+  </div>
+  <div style="font-size:27px;font-weight:800;line-height:1.2;margin-top:12px">Everything ToolStack gives you, free.</div>
+  <p style="color:#d6cdf5;font-size:15px;line-height:1.55;margin:8px 0 0">Join free. We send the prompts, templates and tool picks readers actually use, about once a week.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px">
+    <div><img src="../images/signup/tile-prompts.webp" srcset="../images/signup/tile-prompts-480w.webp 480w, ../images/signup/tile-prompts-800w.webp 800w, ../images/signup/tile-prompts.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Master Prompt Library" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Master Prompt Library</div><div style="color:#b2a8e0;font-size:13px">566 copy-paste prompts · Members</div></div>
+    <div><img src="../images/signup/tile-tools.webp" srcset="../images/signup/tile-tools-480w.webp 480w, ../images/signup/tile-tools-800w.webp 800w, ../images/signup/tile-tools.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Free AI Tools" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Free AI Tools</div><div style="color:#b2a8e0;font-size:13px">Tool Finder + Cost Calculator · Free</div></div>
+    <div><img src="../images/signup/tile-guides.webp" srcset="../images/signup/tile-guides-480w.webp 480w, ../images/signup/tile-guides-800w.webp 800w, ../images/signup/tile-guides.webp 1920w" sizes="(max-width: 700px) 43vw, 427px" alt="Guides and Cheat Sheets" style="width:100%;height:104px;object-fit:contain;background:#0b1533;border-radius:10px;display:block" width="1920" height="1280" loading="lazy" decoding="async"><div style="font-weight:700;margin-top:8px;font-size:15px">Guides &amp; Cheat Sheets</div><div style="color:#b2a8e0;font-size:13px">Starter checklist + cheat sheet · Free</div></div>
+  </div>
+  <!-- Google sign-in (alongside the email form below) -->
+  <div class="g-signin" style="margin:18px 0 0">
+    <div id="g-signin-button"></div>
+    <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0;color:#fff"></p>
+    <p style="font-size:12px;color:#a89fd6;margin:8px 0 0">One click with Google, then confirm in your inbox to unlock the free library.</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#a89fd6;font-size:12px;letter-spacing:.08em"><span style="flex:1;border-top:1px solid #3b2d7a"></span>OR JOIN WITH EMAIL<span style="flex:1;border-top:1px solid #3b2d7a"></span></div>
+  <!-- MailerLite form: Master Prompt Library Signup (created by Nuwan 2026-12-14, double opt-in, group Toolstack Reviews) -->
+<div id="mlb2-49898572" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49898572">
+  <div class="ml-form-align-center">
+    <div class="ml-form-embedWrapper embedForm" style="background:transparent;width:100%;max-width:520px">
+      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form" style="padding:0">
+        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/subscribe" data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Your email address" autocomplete="email" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #4c3a9e;background:#171038;color:#fff;font-size:15px">
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1">
+          <div class="ml-form-embedSubmit" style="margin-top:10px">
+            <button type="submit" class="primary" style="width:100%;padding:13px;border:0;border-radius:10px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1a1000;font-weight:800;font-size:15px;cursor:pointer">Join free, open the library</button>
+            <button disabled="disabled" style="display:none" type="button" class="loading">Loading…</button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true">
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display:none">
+        <div class="ml-form-successContent">
+          <h3 style="color:#fff;margin:0 0 6px;font-size:1rem">Almost there!</h3>
+          <p style="color:#d6cdf5;margin:0">Check your inbox and click the confirmation link to open your free library.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function ml_webform_success_49898572() {
+    try {
+      window.top.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    } catch (e) {
+      window.location.href = 'https://thetoolstackreviews.com/free-library.html';
+    }
+  }
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>
+  fetch("https://assets.mailerlite.com/jsonp/2838669/forms/206787001274336974/takel")
+</script>
+<!-- /MailerLite form: Master Prompt Library Signup -->
+  <div style="color:#cfc6f5;font-size:13px;margin-top:12px">Joining is only for the free library, every article on this site stays free to read, no account needed.</div>
+  <div style="color:#a89fd6;font-size:12px;margin-top:10px">Free forever · New prompts &amp; guides added regularly · No spam · Unsubscribe any time</div>
+</div>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  var GSIGNIN_CONFIG = {
+    offer: "ts-library",
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com"
+  };
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+  function gSigninOnCredential(response) {
+    gSigninShowMsg("Almost done, sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to open your free library. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem, please use the email form below instead.");
+      });
+  }
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html"><img src="../favicon.svg" alt="ToolStack Reviews logo" width="34" height="34">ToolStack Reviews</a>
+        <p>Independent reviews and guides for AI tools, automation platforms, and SaaS software, written for small businesses, freelancers, and marketers.</p><nav class="footer-social" aria-label="ToolStack Reviews on social media"><a href="https://www.youtube.com/@TheToolStackReviews" target="_blank" rel="noopener noreferrer">YouTube</a> &middot; <a href="https://x.com/janakagx5n" target="_blank" rel="noopener noreferrer">X</a> &middot; <a href="https://www.pinterest.com/Toolstackreviews/" target="_blank" rel="noopener noreferrer">Pinterest</a></nav>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../tools.html">Tools Directory</a></li>
+          <li><a href="../best-tools.html">Best Tools</a></li>
+          <li><a href="../comparisons.html">Comparisons</a></li>
+          <li><a href="../deals.html">Deals &amp; Free Tiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Decide</h3>
+        <ul>
+          <li><a href="../tool-finder.html">Tool Finder Quiz</a></li>
+          <li><a href="../cost-calculator.html">True Cost Calculator</a></li>
+          <li><a href="../review-methodology.html">Review Methodology</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../author.html">Author: Nuwan Janaka</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../refund-policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ToolStack Reviews. All rights reserved.</span>
+      <span>Prices and features change often, always confirm details on the vendor's own site before you buy.</span>
+    </div>
+  </div>
+</footer>
+</main></body></html>

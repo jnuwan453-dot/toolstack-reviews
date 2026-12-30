@@ -17,6 +17,16 @@
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
+    });
+  });
+</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://thetoolstackreviews.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Free Tools Starter", "item": "https://thetoolstackreviews.com/free-tools-starter.html"}]}</script>
 <title>Free AI Tools Worth Your Time | ToolStack Reviews</title><meta name="description" content="A free tools learning path: writing, design, notes and search with genuinely useful free plans, plus cost control.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are these tools really free, or just trials?","acceptedAnswer":{"@type":"Answer","text":"This path focuses on tools with genuinely usable free plans, and our free-plan finder notes the limits we know about. Plans change often, so check the current terms on the tool page and the tool's own site before you rely on a free tier."}},{"@type":"Question","name":"Do I need a credit card to start?","acceptedAnswer":{"@type":"Answer","text":"For the tools in this path, you should be able to start without paying. If a signup asks for a card, read the trial terms carefully and set a reminder before any charge date."}},{"@type":"Question","name":"When is a paid plan worth it?","acceptedAnswer":{"@type":"Answer","text":"When you hit a free limit every week doing real work, and the paid feature removes that exact limit. If you only hit it once, wait, most people upgrade for a busy week and pay for a quiet year."}},{"@type":"Question","name":"Is there a certificate at the end?","acceptedAnswer":{"@type":"Answer","text":"No. ToolStack Reviews does not issue certificates. You finish with a small free toolkit you have set up and used on real tasks."}}]}</script>

@@ -17,6 +17,16 @@
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
+    });
+  });
+</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://thetoolstackreviews.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "AI Coding Starter", "item": "https://thetoolstackreviews.com/ai-coding-starter.html"}]}</script>
 <title>How do beginners start coding with AI help? | ToolStack Reviews</title><meta name="description" content="A beginner coding learning path: what AI assistants can and cannot do, choosing tools, reading code, testing, and honest learning.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to know how to code before starting?", "acceptedAnswer": {"@type": "Answer", "text": "No. This path assumes you are a beginner. It teaches you to ask for explanations, read code before running it, and test in small steps, so the AI helps you learn instead of replacing the learning."}}, {"@type": "Question", "name": "Is AI-generated code safe to use?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically. Read it first, test it on harmless data, and be careful with anything involving passwords, payments or deleting files. If you do not understand a line, ask for an explanation before you run it."}}, {"@type": "Question", "name": "Can students use AI for coding assignments?", "acceptedAnswer": {"@type": "Answer", "text": "For learning, explanations, debugging hints, reviewing your own code, usually yes, but your school or university policy decides. Submitting AI-written code as your own work is not honest use."}}, {"@type": "Question", "name": "Is there a certificate or exam at the end?", "acceptedAnswer": {"@type": "Answer", "text": "No. ToolStack Reviews does not issue certificates or run exams. You finish with one small project you built and can explain."}}]}</script>

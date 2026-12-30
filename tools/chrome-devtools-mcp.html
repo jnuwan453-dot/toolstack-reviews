@@ -56,6 +56,15 @@ footer{color:#667085;font-size:14px;border-top:1px solid #eee3c8;padding-top:18p
 code{background:#fff3d6;padding:2px 6px;border-radius:6px;word-break:break-word}
 pre{background:#172033;color:#fff;padding:16px;border-radius:14px;overflow:auto;font-size:13px}
 </style><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
+    });
+  });
+</script>
 </head><body>
 <header><b>ToolStack Reviews</b><nav><a href="https://thetoolstackreviews.com/">Home</a><a href="https://thetoolstackreviews.com/categories.html">Categories</a><a href="https://thetoolstackreviews.com/tools.html">Tools Directory</a><a href="https://thetoolstackreviews.com/best-tools.html">Best Tools</a></nav></header>
 <main class="wrap">

@@ -17,6 +17,16 @@
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
+    });
+  });
+</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thetoolstackreviews.com/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://thetoolstackreviews.com/ai-basics.html"}]}</script><title>AI Basics for Beginners - Free Path | ToolStack Reviews</title><meta name="description" content="A free step-by-step AI basics path: what AI is, prompting basics, free tools to start, safety and honest use, and next steps.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is AI, in plain words?", "acceptedAnswer": {"@type": "Answer", "text": "Modern AI assistants are software trained on large amounts of text, images and other data so they can predict useful responses to your requests. They are good at drafting, summarizing, explaining and brainstorming. They do not understand the world the way a person does, and they can be confidently wrong, which is why checking matters."}}, {"@type": "Question", "name": "Do I need to pay for a tool to follow this path?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every step works with free plans or free guides. Paid plans mainly add higher limits and extra features. Learn the habits first; pay later only if a limit actually blocks work you value."}}, {"@type": "Question", "name": "How do I know if an AI answer is correct?", "acceptedAnswer": {"@type": "Answer", "text": "Ask for sources, then open them. Compare important facts with a second trusted source, such as official documentation, your textbook, or a reputable publication. For numbers, dates and quotes, never trust the first answer alone."}}, {"@type": "Question", "name": "What should I learn after AI Basics?", "acceptedAnswer": {"@type": "Answer", "text": "Pick the path closest to your goal: Prompting Well if you write a lot, AI for Freelancers if you sell services, the Creator path for video and audio, or the Coding Starter if you want to build software."}}]}</script>
 <style>

@@ -3,6 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GM4CMYG7D');
+</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
+    });
+  });
+</script>
 <title>Learn AI Tools: Your 4-Step Path | ToolStack Reviews</title>
 <meta name="description" content="An animated mind map showing the 4-step path to learning AI tools: pick one tool, learn the basics, use it daily, and check the limits.">
 <meta name="robots" content="index,follow">
@@ -89,6 +107,8 @@
 <meta name="twitter:title" content="Learn AI Tools: Your 4-Step Path | ToolStack Reviews">
 <meta name="twitter:description" content="An animated mind map showing the 4-step path to learning AI tools: pick one tool, learn the basics, use it daily, and check the limits.">
 <meta name="twitter:image" content="https://thetoolstackreviews.com/images/paths-learn-ai-tools-og.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Learn AI Tools: Your 4-Step Path","description":"An animated mind map showing the 4-step path to learning AI tools: pick one tool, learn the basics, use it daily, and check the limits.","url":"https://thetoolstackreviews.com/paths/learn-ai-tools.html","image":"https://thetoolstackreviews.com/images/paths-learn-ai-tools-og.webp","isPartOf":{"@type":"WebSite","name":"ToolStack Reviews","url":"https://thetoolstackreviews.com/"},"author":{"@type":"Person","name":"Nuwan Janaka"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thetoolstackreviews.com/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://thetoolstackreviews.com/learn.html"},{"@type":"ListItem","position":3,"name":"Learn AI Tools: Your 4-Step Path","item":"https://thetoolstackreviews.com/paths/learn-ai-tools.html"}]}</script>
 </head>
 <body>
 <header>
@@ -97,8 +117,8 @@
 </header>
 
 <section class="hero">
-  <h1 id="title"></h1>
-  <p id="subtitle"></p>
+  <h1 id="title">Learn AI Tools:<br><span class="grad">Your 4-Step Path</span></h1>
+  <p id="subtitle">One clear path from zero to confident. Press play and watch each step open, then tap any bubble to read it again.</p>
 </section>
 
 <div class="stage-wrap">

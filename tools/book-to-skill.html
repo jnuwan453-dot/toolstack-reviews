@@ -67,6 +67,15 @@ footer{background:#0b1026;color:#c9d6ea;padding:26px 0;font-size:.92rem}footer a
 table{width:100%;border-collapse:collapse;margin:14px 0}th,td{border:1px solid #d8dee7;padding:10px;text-align:left;vertical-align:top}th{background:#eef2ff}
 </style>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 2, timeDelay: 20 } }] } },
+    });
+  });
+</script>
 </head>
 <body>
 <header class="site-header">

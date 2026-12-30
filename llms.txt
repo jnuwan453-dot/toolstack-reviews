@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 272 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 281 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -69,6 +69,16 @@
 - [Gemini](https://thetoolstackreviews.com/tools/gemini.html): Google AI chatbot, free plan and Google AI bundles checked 30 December 2026.
 - [Elicit](https://thetoolstackreviews.com/tools/elicit.html): AI research assistant for papers, Basic free, checked 30 December 2026.
 - [Todoist](https://thetoolstackreviews.com/tools/todoist.html): Task manager, free Beginner plan and Pro $5 a month billed yearly, checked 30 December 2026.
+
+- [Stable Diffusion](https://thetoolstackreviews.com/tools/stable-diffusion.html): Open image model family you run yourself, free under the Community License below $1M revenue, no official per image price. Checked 30 December 2026.
+- [Magic Studio](https://thetoolstackreviews.com/tools/magic-studio.html): AI headshots from your own photos, free watermarked preview of 50, packs from $59 one time. Checked 30 December 2026.
+- [Photoshop](https://thetoolstackreviews.com/tools/photoshop.html): Adobe photo editor with layers, masks and generative fill, 7 day trial, single app $22.99 a month annual billed monthly. Checked 30 December 2026.
+- [Huemint](https://thetoolstackreviews.com/tools/huemint.html): Machine learning color palettes shown on real layouts, lock a brand color and generate around it, no paid plan listed. Checked 30 December 2026.
+- [Fontjoy](https://thetoolstackreviews.com/tools/fontjoy.html): One click heading and body font pairings from a neural net, no paid plan listed, check font licenses yourself. Checked 30 December 2026.
+- [Pebblely](https://thetoolstackreviews.com/tools/pebblely.html): AI backgrounds for product listings, no free plan, from $9 a month for 30 images, bulk on higher tiers. Checked 30 December 2026.
+- [Topaz AI](https://thetoolstackreviews.com/tools/topaz-ai.html): Sharpen, denoise, face recovery and upscale for photo and video, no free plan, web from $19 a month. Checked 30 December 2026.
+- [Viesus](https://thetoolstackreviews.com/tools/viesus.html): Automatic photo correction and upscaling for catalogs and APIs, free starter credits to confirm, Basic $10 a month for 400 credits. Checked 30 December 2026.
+- [Meshy](https://thetoolstackreviews.com/tools/meshy.html): Text and image to 3D with texturing, rigging and animation, free 100 credits monthly, Pro $20 a month. Checked 30 December 2026.
 
 ## Popular guides
 

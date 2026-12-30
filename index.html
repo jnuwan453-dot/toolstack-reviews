@@ -158,8 +158,7 @@
     }
   }
 </style>
-  <script src="https://www.google.com/recaptcha/api.js"></script>
-  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+  <div class="g-recaptcha" style="min-height:78px" data-lazy-recaptcha="1" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
 </div>
 
               <input type="hidden" name="ml-submit" value="1">
@@ -194,11 +193,10 @@
     </div>
 <!-- Google sign-in (hero band, same Worker/offer as the bottom signup box, unique element IDs) -->
 <div class="g-signin" style="margin:16px 0 0">
-  <div id="g-signin-button-hero"></div>
+  <div id="g-signin-button-hero" style="min-height:40px"><button type="button" class="g-signin-placeholder" data-g-target="g-signin-button-hero" style="display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:8px 20px 8px 12px;border:0;border-radius:999px;background:#1a73e8;color:#fff;font:500 14px Arial,sans-serif;cursor:pointer"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true" style="background:#fff;border-radius:50%;padding:2px;box-sizing:border-box"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span>Continue with Google</span></button></div>
   <p id="g-signin-msg-hero" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
   <p style="font-size:12px;color:#c9c2ec;margin:8px 0 0">Or continue with Google in one click, then confirm in your inbox. Signing up is only for the newsletter, a short email when a new review, comparison, or automation guide goes live.</p>
 </div>
-<script src="https://accounts.google.com/gsi/client" async defer></script>
 <script>
   var GSIGNIN_HERO_CONFIG = {
     offer: "ts-newsletter",
@@ -229,25 +227,6 @@
         gSigninHeroShowMsg("The Google button hit a problem, please use the email form below instead.");
       });
   }
-  window.addEventListener("load", function () {
-    if (!window.google || !google.accounts || !google.accounts.id) {
-      gSigninHeroShowMsg("Please use the email form above to join.");
-      return;
-    }
-    google.accounts.id.initialize({
-      client_id: GSIGNIN_HERO_CONFIG.clientId,
-      callback: gSigninHeroOnCredential,
-      ux_mode: "popup"
-    });
-    google.accounts.id.renderButton(document.getElementById("g-signin-button-hero"), {
-      type: "standard",
-      theme: "filled_blue",
-      size: "large",
-      text: "continue_with",
-      shape: "pill",
-      logo_alignment: "left"
-    });
-  });
 </script>
 <!-- /Google sign-in (hero band) -->
 
@@ -260,7 +239,7 @@
     }
       </script>
 
-      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+      <script defer src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
         <script>
             fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205678626873542074/takel")
         </script>
@@ -301,12 +280,12 @@
 <h2>Latest reviews &amp; guides</h2>
 <p class="section-intro">The newest reviews and guides from Nuwan Janaka, founder &amp; editor, researched, with prices checked against vendor pages where shown and the check date noted.</p>
 <div class="grid">
-  <div class="card has-img"><img class="card-img" src="images/google-analytics-pricing-hook.webp" srcset="images/google-analytics-pricing-hook-480w.webp 480w, images/google-analytics-pricing-hook-800w.webp 800w, images/google-analytics-pricing-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" style="aspect-ratio:16/9" alt="Guide cover: Google Analytics Pricing: Free vs Analytics 360 Cost" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 30 Dec 2026</p><h3>Google Analytics Pricing: Free vs Analytics 360 Cost</h3><p>Google Analytics pricing: standard GA4 is free, Analytics 360 has no public price. 360 billing is a base fee including 25M monthly events, then per-event fees. Checked Dec 29, 2026.</p><a class="card-link" href="guides/google-analytics-pricing.html">Read the guide →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/zapier-pricing-hook.webp" srcset="images/zapier-pricing-hook-480w.webp 480w, images/zapier-pricing-hook-800w.webp 800w, images/zapier-pricing-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" style="aspect-ratio:16/9" alt="Guide cover: Zapier Pricing: Is Zapier Free? Task Costs in 2027" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 30 Dec 2026</p><h3>Zapier Pricing: Is Zapier Free? Task Costs in 2027</h3><p>Zapier pricing explained: Free $0 for 100 tasks, Professional from $19.99 a month billed yearly, Team from $69. MCP calls use 1 task from Jan 5, 2027. Checked Dec 29, 2026.</p><a class="card-link" href="guides/zapier-pricing.html">Read the guide →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/asana-vs-clickup-hook.webp" srcset="images/asana-vs-clickup-hook-480w.webp 480w, images/asana-vs-clickup-hook-800w.webp 800w, images/asana-vs-clickup-hook.webp 2048w" sizes="(max-width: 700px) 92vw, 346px" style="aspect-ratio:16/9" alt="Guide cover: Asana vs ClickUp 2026: Prices" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 29 Dec 2026</p><h3>Asana vs ClickUp 2026: Prices</h3><p>Asana vs ClickUp in 2026 with prices checked December 19, 2026: ClickUp Core $9 vs Asana Starter $10.99 per user, free plans, gates and who should pick which.</p><a class="card-link" href="guides/asana-vs-clickup.html">Read the guide →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/build-an-ai-customer-support-chatbot-hook.webp" srcset="images/build-an-ai-customer-support-chatbot-hook-480w.webp 480w, images/build-an-ai-customer-support-chatbot-hook-800w.webp 800w, images/build-an-ai-customer-support-chatbot-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" style="aspect-ratio:16/9" alt="Guide cover: Build an AI Customer Support Chatbot" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 29 Dec 2026</p><h3>Build an AI Customer Support Chatbot</h3><p>Launch an AI support chatbot step by step: pick a platform, train it on help content, set handoff rules, deploy, and measure resolution rates.</p><a class="card-link" href="guides/build-an-ai-customer-support-chatbot.html">Read the guide →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/best-free-ai-image-generators-hook.webp" srcset="images/best-free-ai-image-generators-hook-480w.webp 480w, images/best-free-ai-image-generators-hook-800w.webp 800w, images/best-free-ai-image-generators-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" style="aspect-ratio:16/9" alt="Guide cover: Best Free AI Image Generators: Free Plans Compared in 2027" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 28 Dec 2026</p><h3>Best Free AI Image Generators: Free Plans Compared in 2027</h3><p>Best free AI image generators compared honestly: Leonardo, Adobe Firefly, Canva, Krea, Recraft and Ideogram&#x27;s changed free plan. Checked December 28, 2026.</p><a class="card-link" href="guides/best-free-ai-image-generators.html">Read the guide →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/cal-com-alternatives-hook.webp" srcset="images/cal-com-alternatives-hook-480w.webp 480w, images/cal-com-alternatives-hook-800w.webp 800w, images/cal-com-alternatives-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" style="aspect-ratio:16/9" alt="Guide cover: Cal.com Alternatives: 6 Booking Tools Compared in 2027" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 28 Dec 2026</p><h3>Cal.com Alternatives: 6 Booking Tools Compared in 2027</h3><p>Cal.com alternatives compared: Calendly, SavvyCal, Zcal, Acuity, TidyCal and YouCanBookMe, with free plans and per-seat prices checked December 28, 2026.</p><a class="card-link" href="guides/cal-com-alternatives.html">Read the guide →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/google-analytics-pricing-hook.webp" srcset="images/google-analytics-pricing-hook-480w.webp 480w, images/google-analytics-pricing-hook-800w.webp 800w, images/google-analytics-pricing-hook.webp 1600w" sizes="(max-width: 700px) 160px, 346px" style="aspect-ratio:16/9" alt="Guide cover: Google Analytics Pricing: Free vs Analytics 360 Cost" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 30 Dec 2026</p><h3>Google Analytics Pricing: Free vs Analytics 360 Cost</h3><p>Google Analytics pricing: standard GA4 is free, Analytics 360 has no public price. 360 billing is a base fee including 25M monthly events, then per-event fees. Checked Dec 29, 2026.</p><a class="card-link" href="guides/google-analytics-pricing.html">Read the guide →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/zapier-pricing-hook.webp" srcset="images/zapier-pricing-hook-480w.webp 480w, images/zapier-pricing-hook-800w.webp 800w, images/zapier-pricing-hook.webp 1600w" sizes="(max-width: 700px) 160px, 346px" style="aspect-ratio:16/9" alt="Guide cover: Zapier Pricing: Is Zapier Free? Task Costs in 2027" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 30 Dec 2026</p><h3>Zapier Pricing: Is Zapier Free? Task Costs in 2027</h3><p>Zapier pricing explained: Free $0 for 100 tasks, Professional from $19.99 a month billed yearly, Team from $69. MCP calls use 1 task from Jan 5, 2027. Checked Dec 29, 2026.</p><a class="card-link" href="guides/zapier-pricing.html">Read the guide →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/asana-vs-clickup-hook.webp" srcset="images/asana-vs-clickup-hook-480w.webp 480w, images/asana-vs-clickup-hook-800w.webp 800w, images/asana-vs-clickup-hook.webp 2048w" sizes="(max-width: 700px) 160px, 346px" style="aspect-ratio:16/9" alt="Guide cover: Asana vs ClickUp 2026: Prices" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 29 Dec 2026</p><h3>Asana vs ClickUp 2026: Prices</h3><p>Asana vs ClickUp in 2026 with prices checked December 19, 2026: ClickUp Core $9 vs Asana Starter $10.99 per user, free plans, gates and who should pick which.</p><a class="card-link" href="guides/asana-vs-clickup.html">Read the guide →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/build-an-ai-customer-support-chatbot-hook.webp" srcset="images/build-an-ai-customer-support-chatbot-hook-480w.webp 480w, images/build-an-ai-customer-support-chatbot-hook-800w.webp 800w, images/build-an-ai-customer-support-chatbot-hook.webp 1600w" sizes="(max-width: 700px) 160px, 346px" style="aspect-ratio:16/9" alt="Guide cover: Build an AI Customer Support Chatbot" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 29 Dec 2026</p><h3>Build an AI Customer Support Chatbot</h3><p>Launch an AI support chatbot step by step: pick a platform, train it on help content, set handoff rules, deploy, and measure resolution rates.</p><a class="card-link" href="guides/build-an-ai-customer-support-chatbot.html">Read the guide →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/best-free-ai-image-generators-hook.webp" srcset="images/best-free-ai-image-generators-hook-480w.webp 480w, images/best-free-ai-image-generators-hook-800w.webp 800w, images/best-free-ai-image-generators-hook.webp 1600w" sizes="(max-width: 700px) 160px, 346px" style="aspect-ratio:16/9" alt="Guide cover: Best Free AI Image Generators: Free Plans Compared in 2027" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 28 Dec 2026</p><h3>Best Free AI Image Generators: Free Plans Compared in 2027</h3><p>Best free AI image generators compared honestly: Leonardo, Adobe Firefly, Canva, Krea, Recraft and Ideogram&#x27;s changed free plan. Checked December 28, 2026.</p><a class="card-link" href="guides/best-free-ai-image-generators.html">Read the guide →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/cal-com-alternatives-hook.webp" srcset="images/cal-com-alternatives-hook-480w.webp 480w, images/cal-com-alternatives-hook-800w.webp 800w, images/cal-com-alternatives-hook.webp 1600w" sizes="(max-width: 700px) 160px, 346px" style="aspect-ratio:16/9" alt="Guide cover: Cal.com Alternatives: 6 Booking Tools Compared in 2027" width="800" height="600" loading="lazy"><div class="card-body"><p class="card-label">Guide · 28 Dec 2026</p><h3>Cal.com Alternatives: 6 Booking Tools Compared in 2027</h3><p>Cal.com alternatives compared: Calendly, SavvyCal, Zcal, Acuity, TidyCal and YouCanBookMe, with free plans and per-seat prices checked December 28, 2026.</p><a class="card-link" href="guides/cal-com-alternatives.html">Read the guide →</a></div></div>
 </div>
 <p style="margin-top:18px"><a class="card-link" href="best-tools.html">See all tutorials &amp; guides →</a></p>
 </div></section>
@@ -315,12 +294,12 @@
 <h2>From our shop</h2>
 <p class="section-intro">Practical ToolStack products that go deeper than the free reviews and guides on this site.</p>
 <div class="grid">
-  <div class="card has-img"><img class="card-img" src="images/small-business-ai-starter-stack-wide.webp" srcset="images/small-business-ai-starter-stack-wide-480w.webp 480w, images/small-business-ai-starter-stack-wide-800w.webp 800w, images/small-business-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The Small Business AI Starter Stack, Pro Edition" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Small Business AI Starter Stack: Pro Edition</h3><p>The AI tools, setup and workflows a small business needs to get started with AI, gathered into one practical pack.</p><a class="card-link" href="https://payhip.com/b/uZ4pN" target="_blank" rel="noopener">See it on Payhip →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/local-business-ai-starter-stack-wide.webp" srcset="images/local-business-ai-starter-stack-wide-480w.webp 480w, images/local-business-ai-starter-stack-wide-800w.webp 800w, images/local-business-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The Local Business AI Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Local Business AI Starter Stack</h3><p>AI tools, ready-to-use prompts and weekly workflows for cafés, salons, gyms, clinics and shops, guide $19; inside, a $0/mo free tool path and a $47/mo paid tool path, prices checked where shown.</p><a class="card-link" href="shop.html#local-business">See full details →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/freelancer-ai-starter-stack-wide.webp" srcset="images/freelancer-ai-starter-stack-wide-480w.webp 480w, images/freelancer-ai-starter-stack-wide-800w.webp 800w, images/freelancer-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The Freelancer AI Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Freelancer AI Starter Stack</h3><p>Proposals, client updates, meeting notes and follow-ups for solo freelancers, five tools, free ($0) and paid paths, prices checked where shown.</p><a class="card-link" href="shop.html#freelancer-ai-starter-stack">See full details →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/gpt-6-3-astra-guide-cover-wide.webp" srcset="images/gpt-6-3-astra-guide-cover-wide-480w.webp 480w, images/gpt-6-3-astra-guide-cover-wide-800w.webp 800w, images/gpt-6-3-astra-guide-cover-wide.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of The GPT-6.3 Astra Guide" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The GPT-6.3 Astra Guide</h3><p>What Astra changed, checked pricing, 3 workflows and 9 copy-paste prompts, prices checked 14 December 2026.</p><a class="card-link" href="shop.html#gpt-6-3-astra-guide">See full details →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/ai-for-your-online-store.webp" srcset="images/ai-for-your-online-store-480w.webp 480w, images/ai-for-your-online-store-800w.webp 800w, images/ai-for-your-online-store.webp 1200w" sizes="(max-width: 700px) 92vw, 346px" alt="Cover of AI for Your Online Store: The E-Commerce Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>AI for Your Online Store</h3><p>Listings, support replies, review requests and restock alerts for solo Shopify, Etsy and WooCommerce sellers, free ($0) path included.</p><a class="card-link" href="shop.html#ai-for-your-online-store">See full details →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/guide-free.webp" srcset="images/guide-free-480w.webp 480w, images/guide-free-800w.webp 800w, images/guide-free.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="An open glowing toolbox with luminous app icons rising out of it" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Shop</p><h3>Visit the ToolStack Shop</h3><p>All ToolStack Reviews guides are sold right here on this site, with secure checkout through Payhip.</p><a class="card-link" href="shop.html">Visit the shop →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/small-business-ai-starter-stack-wide.webp" srcset="images/small-business-ai-starter-stack-wide-480w.webp 480w, images/small-business-ai-starter-stack-wide-800w.webp 800w, images/small-business-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Cover of The Small Business AI Starter Stack, Pro Edition" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Small Business AI Starter Stack: Pro Edition</h3><p>The AI tools, setup and workflows a small business needs to get started with AI, gathered into one practical pack.</p><a class="card-link" href="https://payhip.com/b/uZ4pN" target="_blank" rel="noopener">See it on Payhip →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/local-business-ai-starter-stack-wide.webp" srcset="images/local-business-ai-starter-stack-wide-480w.webp 480w, images/local-business-ai-starter-stack-wide-800w.webp 800w, images/local-business-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Cover of The Local Business AI Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Local Business AI Starter Stack</h3><p>AI tools, ready-to-use prompts and weekly workflows for cafés, salons, gyms, clinics and shops, guide $19; inside, a $0/mo free tool path and a $47/mo paid tool path, prices checked where shown.</p><a class="card-link" href="shop.html#local-business">See full details →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/freelancer-ai-starter-stack-wide.webp" srcset="images/freelancer-ai-starter-stack-wide-480w.webp 480w, images/freelancer-ai-starter-stack-wide-800w.webp 800w, images/freelancer-ai-starter-stack-wide.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Cover of The Freelancer AI Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The Freelancer AI Starter Stack</h3><p>Proposals, client updates, meeting notes and follow-ups for solo freelancers, five tools, free ($0) and paid paths, prices checked where shown.</p><a class="card-link" href="shop.html#freelancer-ai-starter-stack">See full details →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/gpt-6-3-astra-guide-cover-wide.webp" srcset="images/gpt-6-3-astra-guide-cover-wide-480w.webp 480w, images/gpt-6-3-astra-guide-cover-wide-800w.webp 800w, images/gpt-6-3-astra-guide-cover-wide.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Cover of The GPT-6.3 Astra Guide" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>The GPT-6.3 Astra Guide</h3><p>What Astra changed, checked pricing, 3 workflows and 9 copy-paste prompts, prices checked 14 December 2026.</p><a class="card-link" href="shop.html#gpt-6-3-astra-guide">See full details →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/ai-for-your-online-store.webp" srcset="images/ai-for-your-online-store-480w.webp 480w, images/ai-for-your-online-store-800w.webp 800w, images/ai-for-your-online-store.webp 1200w" sizes="(max-width: 700px) 160px, 346px" alt="Cover of AI for Your Online Store: The E-Commerce Starter Stack" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Digital product · $19</p><h3>AI for Your Online Store</h3><p>Listings, support replies, review requests and restock alerts for solo Shopify, Etsy and WooCommerce sellers, free ($0) path included.</p><a class="card-link" href="shop.html#ai-for-your-online-store">See full details →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/guide-free.webp" srcset="images/guide-free-480w.webp 480w, images/guide-free-800w.webp 800w, images/guide-free.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="An open glowing toolbox with luminous app icons rising out of it" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Shop</p><h3>Visit the ToolStack Shop</h3><p>All ToolStack Reviews guides are sold right here on this site, with secure checkout through Payhip.</p><a class="card-link" href="shop.html">Visit the shop →</a></div></div>
 </div>
 </div></section>
 
@@ -328,11 +307,11 @@
 <h2>What we cover</h2>
 <p class="section-intro">Five kinds of coverage, one goal: helping you choose software with your eyes open.</p>
 <div class="grid">
-  <div class="card has-img"><img class="card-img" src="images/cat-writing.webp" srcset="images/cat-writing-480w.webp 480w, images/cat-writing-800w.webp 800w, images/cat-writing.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A writer's desk with a laptop showing AI-assisted drafting" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Tools Reviews</h3><p>One tool at a time: what it does, what it costs, where it shines, and where it falls short.</p><span class="count">234 tools in the directory</span><a class="card-link" href="tools.html">Browse tools →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/cat-media.webp" srcset="images/cat-media-480w.webp 480w, images/cat-media-800w.webp 800w, images/cat-media.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A creator's screen with AI-generated video and media artwork" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Best Tools For...</h3><p>Shortlists for a specific job, AI writing tools for small businesses, image generators for marketers, and more.</p><span class="count">58 guides &amp; reviews live</span><a class="card-link" href="best-tools.html">See the guides →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/vs-automation.webp" srcset="images/vs-automation-480w.webp 480w, images/vs-automation-800w.webp 800w, images/vs-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Two rivers of light, orange and purple, connecting chains of glowing app tiles" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Comparisons</h3><p>Head-to-head matchups between the tools you are actually choosing between, feature by feature and dollar by dollar.</p><span class="count">9 matchups live</span><a class="card-link" href="comparisons.html">See the matchups →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/cat-automation.webp" srcset="images/cat-automation-480w.webp 480w, images/cat-automation-800w.webp 800w, images/cat-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Connected apps and workflow nodes showing an automated process" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Automation Tutorials</h3><p>Step-by-step, no-code guides for connecting your apps and automating repetitive work with platforms like Zapier, Make, and n8n.</p><span class="count">Workflow guides live</span><a class="card-link" href="tools.html?cat=Automation">Automation tools →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/guide-free.webp" srcset="images/guide-free-480w.webp 480w, images/guide-free-800w.webp 800w, images/guide-free.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="An open glowing toolbox with luminous app icons rising out of it" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Alternatives &amp; Pricing</h3><p>Honest alternatives when a tool gets too expensive or stops fitting, plus pricing guides that explain what you really pay.</p><span class="count">Deals &amp; free tiers page live</span><a class="card-link" href="deals.html">See deals →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/cat-writing.webp" srcset="images/cat-writing-480w.webp 480w, images/cat-writing-800w.webp 800w, images/cat-writing.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A writer's desk with a laptop showing AI-assisted drafting" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Tools Reviews</h3><p>One tool at a time: what it does, what it costs, where it shines, and where it falls short.</p><span class="count">234 tools in the directory</span><a class="card-link" href="tools.html">Browse tools →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/cat-media.webp" srcset="images/cat-media-480w.webp 480w, images/cat-media-800w.webp 800w, images/cat-media.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A creator's screen with AI-generated video and media artwork" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Best Tools For...</h3><p>Shortlists for a specific job, AI writing tools for small businesses, image generators for marketers, and more.</p><span class="count">58 guides &amp; reviews live</span><a class="card-link" href="best-tools.html">See the guides →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/vs-automation.webp" srcset="images/vs-automation-480w.webp 480w, images/vs-automation-800w.webp 800w, images/vs-automation.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Two rivers of light, orange and purple, connecting chains of glowing app tiles" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Comparisons</h3><p>Head-to-head matchups between the tools you are actually choosing between, feature by feature and dollar by dollar.</p><span class="count">9 matchups live</span><a class="card-link" href="comparisons.html">See the matchups →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/cat-automation.webp" srcset="images/cat-automation-480w.webp 480w, images/cat-automation-800w.webp 800w, images/cat-automation.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Connected apps and workflow nodes showing an automated process" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Automation Tutorials</h3><p>Step-by-step, no-code guides for connecting your apps and automating repetitive work with platforms like Zapier, Make, and n8n.</p><span class="count">Workflow guides live</span><a class="card-link" href="tools.html?cat=Automation">Automation tools →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/guide-free.webp" srcset="images/guide-free-480w.webp 480w, images/guide-free-800w.webp 800w, images/guide-free.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="An open glowing toolbox with luminous app icons rising out of it" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Alternatives &amp; Pricing</h3><p>Honest alternatives when a tool gets too expensive or stops fitting, plus pricing guides that explain what you really pay.</p><span class="count">Deals &amp; free tiers page live</span><a class="card-link" href="deals.html">See deals →</a></div></div>
 </div>
 </div></section>
 
@@ -340,14 +319,14 @@
 <h2>Browse by category</h2>
 <p class="section-intro">Start from the job, not a tool name. Pick a category and explore its subcategories and tools.</p>
 <div class="grid">
-  <div class="card has-img"><img class="card-img" src="images/tax-ai-video-audio-content.webp" srcset="images/tax-ai-video-audio-content-480w.webp 480w, images/tax-ai-video-audio-content-800w.webp 800w, images/tax-ai-video-audio-content.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A creator's studio desk with a video timeline, microphone and holographic media frames" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Video, Audio &amp; Content Creation</h3><p>Video generators, avatars, AI voices, image tools and writing help for creators and marketers.</p><span class="count">6 subcategories</span><a class="card-link" href="categories/ai-video-audio-content.html">Explore the category →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/tax-ai-dance-photo-animation.webp" srcset="images/tax-ai-dance-photo-animation-480w.webp 480w, images/tax-ai-dance-photo-animation-800w.webp 800w, images/tax-ai-dance-photo-animation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A smartphone showing a photo of a dancer coming alive with glowing motion trails" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Dance &amp; Photo Animation</h3><p>Apps that make a still photo dance and move, real prices, honest free tiers, and the weekly traps to avoid.</p><span class="count">8 apps</span><a class="card-link" href="categories/ai-dance-photo-animation.html">Explore the category →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/tax-business-workflow-automation.webp" srcset="images/tax-business-workflow-automation-480w.webp 480w, images/tax-business-workflow-automation-800w.webp 800w, images/tax-business-workflow-automation.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Glowing app tiles and workflow nodes linked by streams of light" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Business &amp; Workflow Automation</h3><p>No-code automations, AI agents, CRM workflows and support bots that give teams their hours back.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/business-workflow-automation.html">Explore the category →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/tax-productivity-workspace.webp" srcset="images/tax-productivity-workspace-480w.webp 480w, images/tax-productivity-workspace-800w.webp 800w, images/tax-productivity-workspace.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A tidy digital workspace with a notebook, calendar, task board and documents as glowing panels" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Best Productivity and Workspace Tools 2026, Compared</h3><p>Note-takers, task managers, smart calendars and collaboration tools for everyday work.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/productivity-workspace.html">Explore the category →</a></div></div><div class="card has-img"><img class="card-img" src="images/pairdrop/hero.webp" srcset="images/pairdrop/hero-480w.webp 480w, images/pairdrop/hero-800w.webp 800w, images/pairdrop/hero.webp 2048w" sizes="(max-width: 700px) 92vw, 346px" alt="Smartphone and laptop linked by a glowing arc of light" width="2048" height="1152" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Free Everyday Tools</h3><p>Non-AI utilities for recording, video, photos, files, PDFs, screenshots and passwords, all free to start.</p><span class="count">11 tools</span><a class="card-link" href="categories/free-everyday-tools.html">Explore the category →</a></div></div>   
-  <div class="card has-img"><img class="card-img" src="images/tax-marketing-seo-growth.webp" srcset="images/tax-marketing-seo-growth-480w.webp 480w, images/tax-marketing-seo-growth-800w.webp 800w, images/tax-marketing-seo-growth.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A marketing dashboard with rising charts, a magnet of light and a megaphone" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Marketing, SEO &amp; Growth Tools</h3><p>SEO, ads, email, landing pages and analytics tools built for marketers and startups.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/marketing-seo-growth.html">Explore the category →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/tax-ai-coding-web-app-builders.webp" srcset="images/tax-ai-coding-web-app-builders-480w.webp 480w, images/tax-ai-coding-web-app-builders-800w.webp 800w, images/tax-ai-coding-web-app-builders.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A developer workspace with glowing code brackets, a website wireframe and app screens" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Coding, Web &amp; App Builders</h3><p>Code assistants, website builders, design AI and no-code app platforms for people who build.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/ai-coding-web-app-builders.html">Explore the category →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/tax-reviews-comparisons.webp" srcset="images/tax-reviews-comparisons-480w.webp 480w, images/tax-reviews-comparisons-800w.webp 800w, images/tax-reviews-comparisons.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="Two review panels examined by a magnifying glass and a balance scale made of light" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>In-Depth Reviews &amp; Comparisons</h3><p>Head-to-head comparisons, honest reviews, best-of guides and pricing breakdowns that help you decide.</p><span class="count">4 content types</span><a class="card-link" href="categories/reviews-comparisons.html">Explore the category →</a></div></div>
-  <div class="card has-img"><img class="card-img" src="images/tax-startup-ai-tools.webp" srcset="images/tax-startup-ai-tools-480w.webp 480w, images/tax-startup-ai-tools-800w.webp 800w, images/tax-startup-ai-tools.webp 1600w" sizes="(max-width: 700px) 92vw, 346px" alt="A paper plane turning into a rocket over a sunrise city skyline" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Startup AI Tools</h3><p>Free-first tools for founders: app builders, agents, support, meetings and voice, in the order a young company needs them.</p><span class="count">For founders</span><a class="card-link" href="categories/startup-ai-tools.html">Explore the category →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/tax-ai-video-audio-content.webp" srcset="images/tax-ai-video-audio-content-480w.webp 480w, images/tax-ai-video-audio-content-800w.webp 800w, images/tax-ai-video-audio-content.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A creator's studio desk with a video timeline, microphone and holographic media frames" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Video, Audio &amp; Content Creation</h3><p>Video generators, avatars, AI voices, image tools and writing help for creators and marketers.</p><span class="count">6 subcategories</span><a class="card-link" href="categories/ai-video-audio-content.html">Explore the category →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/tax-ai-dance-photo-animation.webp" srcset="images/tax-ai-dance-photo-animation-480w.webp 480w, images/tax-ai-dance-photo-animation-800w.webp 800w, images/tax-ai-dance-photo-animation.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A smartphone showing a photo of a dancer coming alive with glowing motion trails" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Dance &amp; Photo Animation</h3><p>Apps that make a still photo dance and move, real prices, honest free tiers, and the weekly traps to avoid.</p><span class="count">8 apps</span><a class="card-link" href="categories/ai-dance-photo-animation.html">Explore the category →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/tax-business-workflow-automation.webp" srcset="images/tax-business-workflow-automation-480w.webp 480w, images/tax-business-workflow-automation-800w.webp 800w, images/tax-business-workflow-automation.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Glowing app tiles and workflow nodes linked by streams of light" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Business &amp; Workflow Automation</h3><p>No-code automations, AI agents, CRM workflows and support bots that give teams their hours back.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/business-workflow-automation.html">Explore the category →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/tax-productivity-workspace.webp" srcset="images/tax-productivity-workspace-480w.webp 480w, images/tax-productivity-workspace-800w.webp 800w, images/tax-productivity-workspace.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A tidy digital workspace with a notebook, calendar, task board and documents as glowing panels" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Best Productivity and Workspace Tools 2026, Compared</h3><p>Note-takers, task managers, smart calendars and collaboration tools for everyday work.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/productivity-workspace.html">Explore the category →</a></div></div><div class="card has-img"><img class="card-img" src="images/pairdrop/hero.webp" srcset="images/pairdrop/hero-480w.webp 480w, images/pairdrop/hero-800w.webp 800w, images/pairdrop/hero.webp 2048w" sizes="(max-width: 700px) 160px, 346px" alt="Smartphone and laptop linked by a glowing arc of light" width="2048" height="1152" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Free Everyday Tools</h3><p>Non-AI utilities for recording, video, photos, files, PDFs, screenshots and passwords, all free to start.</p><span class="count">11 tools</span><a class="card-link" href="categories/free-everyday-tools.html">Explore the category →</a></div></div>   
+  <div class="card has-img"><img class="card-img" src="images/tax-marketing-seo-growth.webp" srcset="images/tax-marketing-seo-growth-480w.webp 480w, images/tax-marketing-seo-growth-800w.webp 800w, images/tax-marketing-seo-growth.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A marketing dashboard with rising charts, a magnet of light and a megaphone" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Marketing, SEO &amp; Growth Tools</h3><p>SEO, ads, email, landing pages and analytics tools built for marketers and startups.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/marketing-seo-growth.html">Explore the category →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/tax-ai-coding-web-app-builders.webp" srcset="images/tax-ai-coding-web-app-builders-480w.webp 480w, images/tax-ai-coding-web-app-builders-800w.webp 800w, images/tax-ai-coding-web-app-builders.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A developer workspace with glowing code brackets, a website wireframe and app screens" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>AI Coding, Web &amp; App Builders</h3><p>Code assistants, website builders, design AI and no-code app platforms for people who build.</p><span class="count">5 subcategories</span><a class="card-link" href="categories/ai-coding-web-app-builders.html">Explore the category →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/tax-reviews-comparisons.webp" srcset="images/tax-reviews-comparisons-480w.webp 480w, images/tax-reviews-comparisons-800w.webp 800w, images/tax-reviews-comparisons.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="Two review panels examined by a magnifying glass and a balance scale made of light" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>In-Depth Reviews &amp; Comparisons</h3><p>Head-to-head comparisons, honest reviews, best-of guides and pricing breakdowns that help you decide.</p><span class="count">4 content types</span><a class="card-link" href="categories/reviews-comparisons.html">Explore the category →</a></div></div>
+  <div class="card has-img"><img class="card-img" src="images/tax-startup-ai-tools.webp" srcset="images/tax-startup-ai-tools-480w.webp 480w, images/tax-startup-ai-tools-800w.webp 800w, images/tax-startup-ai-tools.webp 1600w" sizes="(max-width: 700px) 160px, 346px" alt="A paper plane turning into a rocket over a sunrise city skyline" width="1600" height="900" loading="lazy"><div class="card-body"><p class="card-label">Category</p><h3>Startup AI Tools</h3><p>Free-first tools for founders: app builders, agents, support, meetings and voice, in the order a young company needs them.</p><span class="count">For founders</span><a class="card-link" href="categories/startup-ai-tools.html">Explore the category →</a></div></div>
 </div>
 </div></section>
 
@@ -1025,7 +1004,7 @@
     }
   }
 </style>
-  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+  <div class="g-recaptcha" style="min-height:78px" data-lazy-recaptcha="1" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
 </div>
 
               <input type="hidden" name="ml-submit" value="1">
@@ -1060,7 +1039,7 @@
     </div>
 <!-- Google sign-in (added alongside the MailerLite form, the form below is unchanged) -->
 <div class="g-signin" style="margin:16px 0 0">
-  <div id="g-signin-button"></div>
+  <div id="g-signin-button" style="min-height:40px"><button type="button" class="g-signin-placeholder" data-g-target="g-signin-button" style="display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:8px 20px 8px 12px;border:0;border-radius:999px;background:#1a73e8;color:#fff;font:500 14px Arial,sans-serif;cursor:pointer"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true" style="background:#fff;border-radius:50%;padding:2px;box-sizing:border-box"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span>Continue with Google</span></button></div>
   <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
   <p style="font-size:12px;color:#c9c2ec;margin:8px 0 0">Or continue with Google in one click, then confirm in your inbox. Signing up is only for the newsletter, a short email when a new review, comparison, or automation guide goes live.</p>
 </div>
@@ -1102,27 +1081,6 @@
       });
   }
 
-  window.addEventListener("load", function () {
-    if (!window.google || !google.accounts || !google.accounts.id) {
-      // Google's script was blocked or failed to load: point at the form
-      // below, which remains the working signup path.
-      gSigninShowMsg("Please use the email form above to join.");
-      return;
-    }
-    google.accounts.id.initialize({
-      client_id: GSIGNIN_CONFIG.clientId,
-      callback: gSigninOnCredential,
-      ux_mode: "popup"
-    });
-    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
-      type: "standard",
-      theme: "filled_blue",
-      size: "large",
-      text: "continue_with",
-      shape: "pill",
-      logo_alignment: "left"
-    });
-  });
 </script>
 <!-- /Google sign-in -->
 
@@ -1206,6 +1164,123 @@
     </div>
   </div>
 </footer>
-<script src="share.js"></script>
+<script src="share.js" defer></script>
+
+<script>
+/* Speed sample: load reCAPTCHA and Google sign-in only when needed.
+   GA4 and OneSignal are untouched. */
+(function () {
+  var recaptchaState = "idle"; // idle | loading | ready | failed
+  window.__lazyRecaptchaReady = function () {
+    recaptchaState = "ready";
+    document.querySelectorAll(".g-recaptcha[data-lazy-recaptcha]").forEach(function (el) {
+      if (!el.dataset.rendered) {
+        el.dataset.rendered = "1";
+        grecaptcha.render(el, { sitekey: el.dataset.sitekey });
+      }
+    });
+  };
+  function loadRecaptcha() {
+    if (recaptchaState !== "idle") return;
+    recaptchaState = "loading";
+    var s = document.createElement("script");
+    s.src = "https://www.google.com/recaptcha/api.js?render=explicit&onload=__lazyRecaptchaReady";
+    s.async = true;
+    s.onerror = function () { recaptchaState = "failed"; };
+    document.head.appendChild(s);
+  }
+  document.querySelectorAll("form.ml-block-form").forEach(function (form) {
+    var email = form.querySelector('input[type="email"]');
+    if (email) {
+      email.addEventListener("focus", loadRecaptcha, { once: true });
+      email.addEventListener("input", loadRecaptcha, { once: true });
+    }
+    form.addEventListener("submit", function (e) {
+      if (recaptchaState !== "ready") {
+        e.preventDefault();
+        e.stopPropagation();
+        loadRecaptcha();
+        var note = form.querySelector(".lazy-recaptcha-note");
+        if (!note) {
+          note = document.createElement("p");
+          note.className = "lazy-recaptcha-note";
+          note.style.cssText = "font-size:14px;margin:8px 0;color:#fff";
+          form.appendChild(note);
+        }
+        note.textContent = recaptchaState === "failed"
+          ? "The security check could not load. Please check your connection and tap the button again."
+          : "Loading the security check. Tick it when it appears, then tap Get the free checklist again.";
+      }
+    }, true);
+  });
+
+  var googleState = "idle", lastTarget = "g-signin-button-hero";
+  function showMsg(target, text) {
+    var m = document.getElementById(target === "g-signin-button-hero" ? "g-signin-msg-hero" : "g-signin-msg");
+    if (m) { m.textContent = text; m.style.display = "block"; }
+  }
+  function onCredential(response) {
+    var hero = lastTarget === "g-signin-button-hero";
+    var cfg = hero ? GSIGNIN_HERO_CONFIG : GSIGNIN_CONFIG;
+    var show = hero ? gSigninHeroShowMsg : gSigninShowMsg;
+    show("Almost done, sending your confirmation email\u2026");
+    fetch(cfg.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: cfg.offer })
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        show(res.ok && res.j.ok
+          ? "Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)"
+          : "The Google button hit a problem, please use the email form instead.");
+      }).catch(function () {
+        show("The Google button hit a problem, please use the email form instead.");
+      });
+  }
+  function renderGoogleButtons() {
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_HERO_CONFIG.clientId,
+      callback: onCredential,
+      ux_mode: "popup"
+    });
+    ["g-signin-button-hero", "g-signin-button"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.innerHTML = "";
+        google.accounts.id.renderButton(el, {
+          type: "standard", theme: "filled_blue", size: "large",
+          text: "continue_with", shape: "pill", logo_alignment: "left"
+        });
+      }
+    });
+    googleState = "ready";
+    showMsg(lastTarget, "Google sign-in is ready. Tap Continue with Google to finish.");
+  }
+  document.querySelectorAll(".g-signin-placeholder").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      lastTarget = btn.dataset.gTarget;
+      if (googleState === "loading") return;
+      if (window.google && google.accounts && google.accounts.id) { renderGoogleButtons(); return; }
+      googleState = "loading";
+      btn.disabled = true;
+      btn.querySelector("span").textContent = "Loading Google sign-in\u2026";
+      var s = document.createElement("script");
+      s.src = "https://accounts.google.com/gsi/client";
+      s.async = true;
+      s.onload = function () {
+        if (window.google && google.accounts && google.accounts.id) renderGoogleButtons();
+        else { googleState = "failed"; showMsg(lastTarget, "Google sign-in could not load. Please use the email form instead."); }
+      };
+      s.onerror = function () {
+        googleState = "failed";
+        btn.disabled = false;
+        btn.querySelector("span").textContent = "Continue with Google";
+        showMsg(lastTarget, "Google sign-in could not load. Please use the email form instead.");
+      };
+      document.head.appendChild(s);
+    });
+  });
+})();
+</script>
 </body>
 </html>

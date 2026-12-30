@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 252 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 257 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -45,6 +45,11 @@
 - [LightPDF](https://thetoolstackreviews.com/tools/lightpdf.html): PDF tools with AI chat and credits, free plan and monthly, yearly and lifetime prices checked 30 December 2026.
 - [Evernote](https://thetoolstackreviews.com/tools/evernote.html): Searchable notes and web clipping, current free limits and Starter and Advanced prices checked 30 December 2026.
 - [OneNote](https://thetoolstackreviews.com/tools/onenote.html): Microsoft digital notebook, free app limits and storage and Microsoft 365 prices checked 30 December 2026.
+- [Beautiful.ai](https://thetoolstackreviews.com/tools/beautiful-ai.html): Auto-formatting Smart Slides, 50 free slides route and Pro and Team prices checked 30 December 2026.
+- [SlidesAI](https://thetoolstackreviews.com/tools/slidesai.html): Text to presentation in Google Slides and PowerPoint, free credits and Pro prices checked 30 December 2026.
+- [Pitch](https://thetoolstackreviews.com/tools/pitch.html): Team presentation workspace, free plan limits and per-seat prices checked 30 December 2026.
+- [Presentations.AI](https://thetoolstackreviews.com/tools/presentations-ai.html): Prompt to deck maker, free Starter credits and Standard, Pro and Gold prices checked 30 December 2026.
+- [Decktopus](https://thetoolstackreviews.com/tools/decktopus.html): AI presentation maker with Loop rehearsal, no free plan and Pro prices checked 30 December 2026.
 
 - [Gemini](https://thetoolstackreviews.com/tools/gemini.html): Google AI chatbot, free plan and Google AI bundles checked 30 December 2026.
 - [Elicit](https://thetoolstackreviews.com/tools/elicit.html): AI research assistant for papers, Basic free, checked 30 December 2026.

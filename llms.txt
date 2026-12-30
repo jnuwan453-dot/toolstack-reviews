@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 281 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 295 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -79,6 +79,22 @@
 - [Topaz AI](https://thetoolstackreviews.com/tools/topaz-ai.html): Sharpen, denoise, face recovery and upscale for photo and video, no free plan, web from $19 a month. Checked 30 December 2026.
 - [Viesus](https://thetoolstackreviews.com/tools/viesus.html): Automatic photo correction and upscaling for catalogs and APIs, free starter credits to confirm, Basic $10 a month for 400 credits. Checked 30 December 2026.
 - [Meshy](https://thetoolstackreviews.com/tools/meshy.html): Text and image to 3D with texturing, rigging and animation, free 100 credits monthly, Pro $20 a month. Checked 30 December 2026.
+
+- [LanguageTool](https://thetoolstackreviews.com/tools/languagetool.html): Grammar, spelling and style checking in 30 plus languages, free on the website, Premium adds the browser extension and long texts. Checked 30 December 2026.
+- [Compose AI](https://thetoolstackreviews.com/tools/compose-ai.html): Chrome extension that autocompletes sentences and drafts text where you type, free plugin stated on compose.ai, premium for advanced features. Checked 30 December 2026.
+- [Rytr](https://thetoolstackreviews.com/tools/rytr.html): AI relationship manager Engage: remembers people, promises and follow ups across email, chat and calendar. Free, Personal $19, Pro $49 a month. Checked 30 December 2026.
+- [Claude Code](https://thetoolstackreviews.com/tools/claude-code.html): Anthropic coding agent in your terminal and editor. No free plan, included with Claude Pro at $20 a month, Max $100, Ultra $200. Checked 30 December 2026.
+- [CodeGPT](https://thetoolstackreviews.com/tools/codegpt.html): AI coding assistant with free Economy models and bring your own keys, Professional $10 a month, Teams $30 a seat. Checked 30 December 2026.
+- [Trae](https://thetoolstackreviews.com/tools/trae.html): AI IDE with free limited usage and 5,000 autocompletions a month, Lite $8 in selected countries, Pro $20, Pro+ $60, Ultra $200. Checked 30 December 2026.
+- [Websim](https://thetoolstackreviews.com/tools/websim.html): Create games and apps from a prompt, free to start with free models, credits and plan prices sit behind sign in. Checked 30 December 2026.
+- [LangChain](https://thetoolstackreviews.com/tools/langchain.html): Open source agent framework, free to build on. LangSmith tracing free for 1 seat, Plus $39 a seat a month plus usage. Checked 30 December 2026.
+- [Google Colab](https://thetoolstackreviews.com/tools/google-colab.html): Browser notebooks with GPU access when capacity allows, Pro $9.99 a month for 100 compute units, Pro+ $49.99 for 600. Checked 30 December 2026.
+- [Hugging Face Spaces](https://thetoolstackreviews.com/tools/hugging-face-spaces.html): Host ML demos: static Spaces free, 2 free ZeroGPU Spaces, PRO $9 a month enables Gradio and Docker compute Spaces. Checked 30 December 2026.
+- [Bugasura](https://thetoolstackreviews.com/tools/bugasura.html): Bug tracking and test management free for unlimited users, projects and reports, with 50 GB storage. Custom for enterprise. Checked 30 December 2026.
+- [Eraser.io](https://thetoolstackreviews.com/tools/eraser-io.html): AI technical diagrams from prompts, files and repos. Free 3 files and 3 credits, Business $45 a member billed yearly. Checked 30 December 2026.
+- [Glif](https://thetoolstackreviews.com/tools/glif.html): Creative agent in chat: one brief, images, video and audio out. No free plan, 50 bonus credits once, plans from $10 a month. Checked 30 December 2026.
+- [Perplexity Comet](https://thetoolstackreviews.com/tools/perplexity-comet.html): Free AI browser for Mac, Windows, iOS and Android. Cited answers and tab assistant free, agent tasks need Pro from $17 a month billed annually. Checked 30 December 2026.
+- [AI Browsers](https://thetoolstackreviews.com/categories/ai-browsers.html): AI browsers compared honestly, starting with Perplexity Comet, free browser, agent on Pro. Checked 30 December 2026.
 
 ## Popular guides
 

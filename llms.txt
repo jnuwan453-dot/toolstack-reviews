@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 295 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 301 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -167,3 +167,9 @@
 - [AI Video & Audio Creator](https://thetoolstackreviews.com/ai-video-audio-creator.html): Free creator learning path, planning, scripting, voice, editing and publishing.
 - [AI Coding Starter](https://thetoolstackreviews.com/ai-coding-starter.html): Free beginner coding learning path, choosing tools, reading code and testing.
 - [Free Tools Starter](https://thetoolstackreviews.com/free-tools-starter.html): Free tools learning path, writing, design, notes and search with useful free plans.
+- [iLovePDF](https://thetoolstackreviews.com/tools/ilovepdf.html): Merge, compress, convert and sign PDFs in your browser. Free plan caps files per task, Premium from $5 a month billed annually. Checked 30 December 2026.
+- [PDF24](https://thetoolstackreviews.com/tools/pdf24.html): Fully free online PDF tools with no artificial limits, plus a free offline Creator app for Windows. Files deleted within an hour. Checked 30 December 2026.
+- [VLC](https://thetoolstackreviews.com/tools/vlc.html): Free open source media player for almost any file, disc or stream. No ads, no tracking, no codec packs, no paid tier. Checked 30 December 2026.
+- [Speedtest by Ookla](https://thetoolstackreviews.com/tools/speedtest.html): Check download, upload, ping and jitter free in your browser or the apps. Ads support the free test, ad removal is $0.99 in app stores. Checked 30 December 2026.
+- [WeTransfer](https://thetoolstackreviews.com/tools/wetransfer.html): Send large files with a download link, no recipient sign up. Free is 10 transfers or 3 GB per 30 days, Starter from $10 a month. Checked 30 December 2026.
+- [VirusTotal](https://thetoolstackreviews.com/tools/virustotal.html): Check files, links and domains with 70+ antivirus scanners free. Warning: uploads are shared with the security community. Checked 30 December 2026.

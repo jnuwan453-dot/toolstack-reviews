@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 246 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 252 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -39,6 +39,12 @@
 - [Undermind](https://thetoolstackreviews.com/tools/undermind.html): Deep AI literature search, Academic and Industry prices checked 30 December 2026.
 - [SciSpace](https://thetoolstackreviews.com/tools/scispace.html): AI paper reader and research assistant, free Basic and Premium prices checked 30 December 2026.
 - [Zotero](https://thetoolstackreviews.com/tools/zotero.html): Free reference manager, storage plan prices checked 30 December 2026.
+- [Trello](https://thetoolstackreviews.com/tools/trello.html): Boards, lists and cards for tasks and projects, free plan limits and paid prices checked 30 December 2026.
+- [Any.do](https://thetoolstackreviews.com/tools/any-do.html): Daily task lists and reminders, free plan and Premium and Family prices checked 30 December 2026.
+- [Reclaim](https://thetoolstackreviews.com/tools/reclaim.html): AI calendar for focus time and habits, free Lite plan and paid prices checked 30 December 2026.
+- [LightPDF](https://thetoolstackreviews.com/tools/lightpdf.html): PDF tools with AI chat and credits, free plan and monthly, yearly and lifetime prices checked 30 December 2026.
+- [Evernote](https://thetoolstackreviews.com/tools/evernote.html): Searchable notes and web clipping, current free limits and Starter and Advanced prices checked 30 December 2026.
+- [OneNote](https://thetoolstackreviews.com/tools/onenote.html): Microsoft digital notebook, free app limits and storage and Microsoft 365 prices checked 30 December 2026.
 
 - [Gemini](https://thetoolstackreviews.com/tools/gemini.html): Google AI chatbot, free plan and Google AI bundles checked 30 December 2026.
 - [Elicit](https://thetoolstackreviews.com/tools/elicit.html): AI research assistant for papers, Basic free, checked 30 December 2026.

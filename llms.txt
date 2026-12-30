@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 257 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 263 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -50,6 +50,12 @@
 - [Pitch](https://thetoolstackreviews.com/tools/pitch.html): Team presentation workspace, free plan limits and per-seat prices checked 30 December 2026.
 - [Presentations.AI](https://thetoolstackreviews.com/tools/presentations-ai.html): Prompt to deck maker, free Starter credits and Standard, Pro and Gold prices checked 30 December 2026.
 - [Decktopus](https://thetoolstackreviews.com/tools/decktopus.html): AI presentation maker with Loop rehearsal, no free plan and Pro prices checked 30 December 2026.
+- [Clockify](https://thetoolstackreviews.com/tools/clockify.html): Time tracking and timesheets, free for up to 5 users, Basic from $3.99 a seat. Checked 30 December 2026.
+- [Toggl Track](https://thetoolstackreviews.com/tools/toggl-track.html): One-click time tracking, free for up to 3 users, Starter from $9 a user. Checked 30 December 2026.
+- [RescueTime](https://thetoolstackreviews.com/tools/rescuetime.html): Automatic activity tracking with free Lite history, Solo from $7 a month billed yearly. Checked 30 December 2026.
+- [Forest](https://thetoolstackreviews.com/tools/forest.html): Focus timer that grows trees, free with ads, Plus from $5.99 a month. Checked 30 December 2026.
+- [Pomofocus](https://thetoolstackreviews.com/tools/pomofocus.html): Free browser Pomodoro timer with tasks, estimates and reports, ads on free. Checked 30 December 2026.
+- [Focus To-Do](https://thetoolstackreviews.com/tools/focus-to-do.html): Pomodoro timer plus task lists, free app with a $11.99 lifetime Premium option. Checked 30 December 2026.
 
 - [Gemini](https://thetoolstackreviews.com/tools/gemini.html): Google AI chatbot, free plan and Google AI bundles checked 30 December 2026.
 - [Elicit](https://thetoolstackreviews.com/tools/elicit.html): AI research assistant for papers, Basic free, checked 30 December 2026.

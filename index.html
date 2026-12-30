@@ -62,8 +62,8 @@
       s.defer = true;
       document.head.appendChild(s);
     };
-    if ("requestIdleCallback" in window) requestIdleCallback(loadOneSignal, { timeout: 4000 });
-    else setTimeout(loadOneSignal, 2500);
+    if ("requestIdleCallback" in window) setTimeout(function () { requestIdleCallback(loadOneSignal, { timeout: 4000 }); }, 8000);
+    else setTimeout(loadOneSignal, 8000);
   });
   OneSignalDeferred.push(async function(OneSignal) {
     await OneSignal.init({
@@ -378,7 +378,6 @@
 <h2>Before you pay for another AI tool, check the free stack first</h2>
 <p>Join free and we will send the one-page starter checklist plus a heads-up whenever a new review lands, so you can compare the free plan before a subscription renews.</p>
 <span class="magnet">Inside the checklist: the first six jobs to set up, in order, website, leads, bookings, email, content, then automation, with the free option named for each.</span>
-<style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1795166");</style>
     <style type="text/css">
     /* LOADER */
     .ml-form-embedSubmitLoad {
@@ -1179,6 +1178,10 @@
     if (mailerLiteState !== "idle") return;
     mailerLiteState = "loading";
     fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205678626873542074/takel").catch(function () {});
+    var fontLink = document.createElement("link");
+    fontLink.rel = "stylesheet";
+    fontLink.href = "https://assets.mlcdn.com/fonts.css?version=1795166";
+    document.head.appendChild(fontLink);
     var s = document.createElement("script");
     s.src = "https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519";
     s.defer = true;

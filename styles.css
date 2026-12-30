@@ -308,7 +308,7 @@ main>.breadcrumb{max-width:var(--max);margin:10px auto 6px;padding:0 20px;box-si
   .main-nav a{white-space:nowrap;padding:7px 6px;font-size:.8rem;border-bottom:0;border-radius:999px}
   .main-nav a:hover{background:rgba(34,211,238,.12)}
   /* Hero: deepen the overlay so the copy stays crisp over the photo */
-  .hero{background-image:radial-gradient(560px 300px at 82% 18%,rgba(124,58,237,.35),rgba(124,58,237,0) 70%),radial-gradient(520px 320px at 12% 110%,rgba(6,182,212,.28),rgba(6,182,212,0) 70%),linear-gradient(100deg,rgba(7,13,31,.97) 30%,rgba(7,13,31,.93) 62%,rgba(11,21,51,.88) 100%),url("images/hero-new.webp")}
+  .hero{background-image:radial-gradient(560px 300px at 82% 18%,rgba(124,58,237,.35),rgba(124,58,237,0) 70%),radial-gradient(520px 320px at 12% 110%,rgba(6,182,212,.28),rgba(6,182,212,0) 70%),linear-gradient(100deg,rgba(7,13,31,.97) 30%,rgba(7,13,31,.93) 62%,rgba(11,21,51,.88) 100%),url("images/hero-new-800w.webp")}
   /* Tables scroll inside their own card instead of stretching the page */
   table.data,.quick-picks{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
   table.data th,table.data td,.quick-picks th,.quick-picks td{padding:9px 10px;font-size:.9rem}
@@ -379,7 +379,7 @@ main>.breadcrumb{max-width:var(--max);margin:10px auto 6px;padding:0 20px;box-si
 .site-header{background:#ffffff;border-bottom:1px solid #e2e0ea;box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .site-footer{background:#171321;border-top:3px solid #6d28d9;border-image:none}
 .hero{background-image:linear-gradient(100deg,rgba(23,19,33,.95) 26%,rgba(23,19,33,.80) 55%,rgba(36,29,51,.45) 100%),url("images/hero-new.webp");background-size:cover,cover;background-position:center,center right}
-@media (max-width:760px){.hero{background-image:linear-gradient(100deg,rgba(23,19,33,.95) 30%,rgba(23,19,33,.88) 62%,rgba(36,29,51,.72) 100%),url("images/hero-new.webp")}} 
+@media (max-width:760px){.hero{background-image:linear-gradient(100deg,rgba(23,19,33,.95) 30%,rgba(23,19,33,.88) 62%,rgba(36,29,51,.72) 100%),url("images/hero-new-800w.webp")}} 
 .search-bar button,.btn,.chip.active,.editor-avatar,.cta-form button{background:#171321;color:#ffffff;box-shadow:0 8px 22px rgba(0,0,0,.22)}
 .search-bar button:hover,.btn:hover{background:#6d28d9;color:#ffffff;filter:none}
 .btn.secondary{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.55);box-shadow:none}

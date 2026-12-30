@@ -13,9 +13,8 @@
 <meta name="p:domain_verify" content="099a0b49fda1e12170192bc40eefadbf">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="preconnect" href="https://cdn.onesignal.com">
-<link rel="preconnect" href="https://groot.mailerlite.com">
-<link rel="preconnect" href="https://accounts.google.com">
+<link rel="preload" as="image" href="images/hero-new-800w.webp" type="image/webp" fetchpriority="high" media="(max-width: 760px)">
+<link rel="preload" as="image" href="images/hero-new.webp" type="image/webp" fetchpriority="high" media="(min-width: 761px)">
 <title>ToolStack Reviews - AI Tools, Automation &amp; SaaS Reviews</title>
 <meta name="description" content="Independent reviews, comparisons and tutorials for AI tools, automation platforms and SaaS, research-based reviews, verified pricing, honest pros and cons.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -54,9 +53,18 @@
   "sameAs": ["https://www.youtube.com/@TheToolStackReviews", "https://x.com/janakagx5n", "https://www.pinterest.com/Toolstackreviews/"]
 }
 </script>
-<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
   window.OneSignalDeferred = window.OneSignalDeferred || [];
+  window.addEventListener("load", function () {
+    var loadOneSignal = function () {
+      var s = document.createElement("script");
+      s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+      s.defer = true;
+      document.head.appendChild(s);
+    };
+    if ("requestIdleCallback" in window) requestIdleCallback(loadOneSignal, { timeout: 4000 });
+    else setTimeout(loadOneSignal, 2500);
+  });
   OneSignalDeferred.push(async function(OneSignal) {
     await OneSignal.init({
       appId: "108c26e9-43e4-4669-af7b-4e314b6247fd",
@@ -238,10 +246,7 @@
     }
       </script>
 
-      <script defer src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
-        <script>
-            fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205678626873542074/takel")
-        </script>
+
 
     <style type="text/css">
       /* ToolStack CTA-box fit, overrides for the MailerLite embed */
@@ -1094,9 +1099,7 @@
       $('.ml-subscribe-form-49336128 .row-form').hide();
     }
       </script>
-        <script>
-            fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205678626873542074/takel")
-        </script>
+
 
     <style type="text/css">
       /* ToolStack CTA-box fit, overrides for the MailerLite embed */
@@ -1169,9 +1172,33 @@
 <script src="share.js" defer></script>
 
 <script>
-/* Speed sample: load reCAPTCHA and Google sign-in only when needed.
-   GA4 and OneSignal are untouched. */
+/* Speed: load MailerLite, reCAPTCHA and Google sign-in only when needed. GA4 untouched. */
 (function () {
+  var mailerLiteState = "idle";
+  function loadMailerLite() {
+    if (mailerLiteState !== "idle") return;
+    mailerLiteState = "loading";
+    fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205678626873542074/takel").catch(function () {});
+    var s = document.createElement("script");
+    s.src = "https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519";
+    s.defer = true;
+    s.onload = function () { mailerLiteState = "ready"; };
+    s.onerror = function () { mailerLiteState = "failed"; };
+    document.head.appendChild(s);
+  }
+  document.querySelectorAll("form.ml-block-form input[type=\"email\"]").forEach(function (email) {
+    email.addEventListener("focus", loadMailerLite, { once: true });
+    email.addEventListener("input", loadMailerLite, { once: true });
+  });
+  if ("IntersectionObserver" in window) {
+    var mlObserver = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.isIntersecting; })) {
+        loadMailerLite();
+        mlObserver.disconnect();
+      }
+    }, { rootMargin: "0px" });
+    document.querySelectorAll(".ml-form-embedContainer").forEach(function (el) { mlObserver.observe(el); });
+  }
   var recaptchaState = "idle"; // idle | loading | ready | failed
   window.__lazyRecaptchaReady = function () {
     recaptchaState = "ready";

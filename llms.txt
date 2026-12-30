@@ -12,11 +12,13 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 234 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 237 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
 
+- [AI Chatbots & Assistants](https://thetoolstackreviews.com/categories/ai-chatbots-assistants.html)
+- [AI Research & Study Tools](https://thetoolstackreviews.com/categories/ai-research-study-tools.html)
 - [AI Coding, Web & App Builders](https://thetoolstackreviews.com/categories/ai-coding-web-app-builders.html)
 - [AI Video, Audio & Content Creation](https://thetoolstackreviews.com/categories/ai-video-audio-content.html)
 - [AI Dance & Photo Animation](https://thetoolstackreviews.com/categories/ai-dance-photo-animation.html)
@@ -26,6 +28,12 @@
 - [Free Everyday Tools](https://thetoolstackreviews.com/categories/free-everyday-tools.html)
 - [Startup AI Tools](https://thetoolstackreviews.com/categories/startup-ai-tools.html)
 - [In-Depth Reviews & Comparisons](https://thetoolstackreviews.com/categories/reviews-comparisons.html)
+
+## New tool reviews
+
+- [Gemini](https://thetoolstackreviews.com/tools/gemini.html): Google AI chatbot, free plan and Google AI bundles checked 30 December 2026.
+- [Elicit](https://thetoolstackreviews.com/tools/elicit.html): AI research assistant for papers, Basic free, checked 30 December 2026.
+- [Todoist](https://thetoolstackreviews.com/tools/todoist.html): Task manager, free Beginner plan and Pro $5 a month billed yearly, checked 30 December 2026.
 
 ## Popular guides
 

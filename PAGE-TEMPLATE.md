@@ -36,3 +36,11 @@ queue change and fails red naming defects. Publish-time guard is last line only.
 No em-dash character anywhere on either site: visible text, title, meta,
 alt or JSON-LD schema. Use a comma in sentences, a colon in headings, a
 hyphen separator in titles. The guard rejects any page containing one.
+
+## Batch builds (2026-12-30, Page Guard red on d4f6683/96f334b)
+Building pages from a template page: replace the template head, never
+prepend a second one. Every finished page has exactly one title, one meta
+description and one canonical, all its own, title 15-65 chars. Before
+pushing ANY batch, run page_guard locally on EVERY page in the batch
+(not only --changed) plus queue_guard, and push only on PASS. A red
+Page Guard email means fix the same day, never ignore (rule 109).

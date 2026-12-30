@@ -25,10 +25,10 @@ Usage when building a new article/tool/guide:
      attribute strings are printed by:
          python3 scripts/srcset_variants.py --snippet images/<slug>-hook.webp
      Sizes by slot (measured display widths, 2026-12-19 sample):
-       hero / tool profile : (max-width: 700px) 92vw, 778px
-       hub/homepage card   : (max-width: 700px) 92vw, 346px
-       150px strip banner  : (max-width: 700px) 92vw, 1305px
-       signup tile         : (max-width: 700px) 43vw, 427px
+       hero / tool profile : (max-width: 700px) 240px, 778px
+       hub/homepage card   : (max-width: 700px) 160px, 346px
+       150px strip banner  : (max-width: 700px) 240px, 1305px
+       signup tile         : (max-width: 700px) 160px, 427px
   4. width/height stay as they are; heroes keep fetchpriority="high",
      below-the-fold cards keep loading="lazy".
 
@@ -45,10 +45,10 @@ QUALITY = 85
 MIN_WIDTH = 1000
 
 SIZES = {
-    "hero": "(max-width: 700px) 92vw, 778px",
-    "card": "(max-width: 700px) 92vw, 346px",
-    "strip": "(max-width: 700px) 92vw, 1305px",
-    "tile": "(max-width: 700px) 43vw, 427px",
+    "hero": "(max-width: 700px) 240px, 778px",
+    "card": "(max-width: 700px) 160px, 346px",
+    "strip": "(max-width: 700px) 240px, 1305px",
+    "tile": "(max-width: 700px) 160px, 427px",
 }
 
 

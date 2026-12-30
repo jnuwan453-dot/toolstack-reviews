@@ -193,7 +193,7 @@ def retrofit(path, hero_map=None):
         alt = f"Illustration for {h1} on ToolStack Reviews, with its real logo and pricing hook."
         hero_html = (f'<figure class="tool-shot" style="margin:0"><img src="../{new_hero}" '
                      f'srcset="../{new_hero[:-5]}-480w.webp 480w, ../{new_hero[:-5]}-800w.webp 800w, ../{new_hero} 1600w" '
-                     f'sizes="(max-width: 700px) 92vw, 778px" alt="{html.escape(alt)}" '
+                     f'sizes="(max-width: 700px) 240px, 778px" alt="{html.escape(alt)}" '
                      f'width="1600" height="900" fetchpriority="high"></figure>')
         # og:image + preload + signup strip -> new hero
         s = re.sub(r'(<meta property="og:image" content="https://thetoolstackreviews\.com/)[^"]+(")',
@@ -201,9 +201,9 @@ def retrofit(path, hero_map=None):
         s = re.sub(r'<link rel="preload" as="image"[^>]*>',
                    f'<link rel="preload" as="image" href="../{new_hero}" fetchpriority="high" '
                    f'imagesrcset="../{new_hero[:-5]}-480w.webp 480w, ../{new_hero[:-5]}-800w.webp 800w, ../{new_hero} 1600w" '
-                   f'imagesizes="(max-width: 700px) 92vw, 778px">', s, count=1)
+                   f'imagesizes="(max-width: 700px) 240px, 778px">', s, count=1)
         # signup strip: first remaining 1305px-sizes img
-        s = re.sub(r'(<img src=")[^"]+(" srcset=")[^"]+(" sizes="\(max-width: 700px\) 92vw, 1305px")',
+        s = re.sub(r'(<img src=")[^"]+(" srcset=")[^"]+(" sizes="\(max-width: 700px\) 240px, 1305px")',
                    r'\g<1>../' + new_hero + r'\g<2>../' + new_hero[:-5] + '-480w.webp 480w, ../' + new_hero[:-5] +
                    '-800w.webp 800w, ../' + new_hero + ' 1600w' + r'\g<3>', s, count=1)
     else:
@@ -213,8 +213,8 @@ def retrofit(path, hero_map=None):
             hero_html = re.sub(r'\s*style="[^"]*"', '', hero_html)
         else:
             hero_html = re.sub(r'<figure class="tool-shot"[^>]*>', '<figure class="tool-shot" style="margin:0">', hero_html, count=1)
-        hero_html = hero_html.replace('sizes="(max-width: 700px) 92vw, 346px"',
-                                      'sizes="(max-width: 700px) 92vw, 778px"')
+        hero_html = hero_html.replace('sizes="(max-width: 700px) 160px, 346px"',
+                                      'sizes="(max-width: 700px) 240px, 778px"')
         if 'fetchpriority' not in hero_html:
             hero_html = hero_html.replace('<img ', '<img fetchpriority="high" ', 1)
 

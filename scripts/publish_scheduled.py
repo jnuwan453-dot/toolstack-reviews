@@ -367,7 +367,7 @@ def build_latest_card(e) -> str:
     return (
         f'  <div class="card has-img"><img class="card-img" '
         f'src="images/{img_name}"'
-        f'{srcset_attrs(img_name, "(max-width: 700px) 92vw, 346px")}'
+        f'{srcset_attrs(img_name, "(max-width: 700px) 160px, 346px")}'
         f' style="aspect-ratio:16/9" '
         f'alt="{esc(kind + " cover: " + title)}" width="800" height="600" '
         f'loading="lazy"><div class="card-body">'

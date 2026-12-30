@@ -37,6 +37,15 @@ for name in ["index.html", "best-tools.html", "compare-tools.html",
     s = re.sub(r"\d+ guides &amp; reviews live", f"{guides} guides &amp; reviews live", s)
     if s != o:
         p.write_text(s); print("synced", name)
+# Total-count claim can appear on any page (path pages carried a stale
+# "209 reviewed tools" card, Page Guard failed 2026-12-30). Sweep every
+# HTML file for that exact total-claim pattern only.
+for p in root.rglob("*.html"):
+    if "_queue" in p.parts or "queue" in p.parts: continue
+    s = p.read_text(errors="ignore")
+    s2 = re.sub(r"\d+ reviewed tools", f"{actual} reviewed tools", s)
+    if s2 != s:
+        p.write_text(s2); print("synced reviewed-tools claim", p.relative_to(root))
 sm = root / "sitemap.xml"
 s = sm.read_text(errors="ignore")
 added = []

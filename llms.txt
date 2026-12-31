@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 338 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 353 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -222,3 +222,19 @@
 - [Privacy Badger](https://thetoolstackreviews.com/tools/privacy-badger.html): Free EFF extension that learns to block invisible trackers as you browse. Checked 30 December 2026.
 - [Ente Auth](https://thetoolstackreviews.com/tools/ente-auth.html): Free open source two-factor app with encrypted backup and sync. Checked 30 December 2026.
 - [Cryptomator](https://thetoolstackreviews.com/tools/cryptomator.html): Free desktop encryption for files you store in the cloud, open source. Checked 30 December 2026.
+
+- [Retouchia](https://thetoolstackreviews.com/tools/retouchia.html): Retouchia edits, restores and upscales photos in your browser from a plain description. It is new and small, so we label that plainly, but t Checked December 31, 2026.
+- [Photopea](https://thetoolstackreviews.com/tools/photopea.html): Photopea is a full photo editor in your browser with layers, masks and PSD support, and every editing feature is free with ads. For most peo Checked December 31, 2026.
+- [Photoroom](https://thetoolstackreviews.com/tools/photoroom.html): Photoroom turns phone photos into clean product shots with background removal, AI backgrounds and shadows. Free is for personal use only, an Checked December 31, 2026.
+- [Recraft](https://thetoolstackreviews.com/tools/recraft.html): Recraft generates images and editable SVG vectors, icons and logos from text, which most image tools cannot do. Free images are public with  Checked December 31, 2026.
+- [Hemingway Editor](https://thetoolstackreviews.com/tools/hemingway-editor.html): Hemingway highlights hard sentences, passive voice and weak words so your writing gets clearer fast. The free web editor needs no account, a Checked December 31, 2026.
+- [HyperWrite](https://thetoolstackreviews.com/tools/hyperwrite.html): HyperWrite suggests sentences as you type and bundles hundreds of writing tools. Free credits are limited and the exact number is not publis Checked December 31, 2026.
+- [Adobe Podcast Enhance](https://thetoolstackreviews.com/tools/adobe-podcast-enhance.html): Adobe Podcast Enhance cleans noise and echo from voice recordings so a phone recording sounds closer to a studio. Free is audio only, one fi Checked December 31, 2026.
+- [AIVA](https://thetoolstackreviews.com/tools/aiva.html): AIVA composes tracks in more than 250 styles for videos and games. Free downloads are non-commercial with credit required, and copyright sta Checked December 31, 2026.
+- [NaturalReader](https://thetoolstackreviews.com/tools/naturalreader.html): NaturalReader reads PDFs, documents and webpages aloud for study and accessibility. Personal audio is private use only, so YouTube and comme Checked December 31, 2026.
+- [Substack](https://thetoolstackreviews.com/tools/substack.html): Substack lets you publish a newsletter, podcast and paid subscriptions with no monthly fee. It earns when you earn, taking 10 percent plus c Checked December 31, 2026.
+- [Metricool](https://thetoolstackreviews.com/tools/metricool.html): Metricool schedules social posts and shows analytics for one brand free forever. The free plan is honest but tight, with 20 posts a month an Checked December 31, 2026.
+- [Anki](https://thetoolstackreviews.com/tools/anki.html): Anki uses spaced repetition so flashcards return right before you forget them. Desktop, Android and web sync are free, and only the iPhone a Checked December 31, 2026.
+- [Photomath](https://thetoolstackreviews.com/tools/photomath.html): Photomath scans a math problem and shows step-by-step solutions, so you learn the method instead of copying an answer. Core solutions stay f Checked December 31, 2026.
+- [Duck.ai](https://thetoolstackreviews.com/tools/duck-ai.html): Duck.ai gives private chat with several AI models and no account needed. The exact daily limit is not published, so heavy users will hit a w Checked December 31, 2026.
+- [AnythingLLM](https://thetoolstackreviews.com/tools/anythingllm.html): AnythingLLM lets you chat with your own documents privately on your computer or self-hosted server. Local use is free, and cloud model costs Checked December 31, 2026.

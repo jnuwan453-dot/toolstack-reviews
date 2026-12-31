@@ -161,7 +161,14 @@
 - [GPT-Ada Voyager](https://thetoolstackreviews.com/tools/gpt-ada-voyager.html): OpenAI's invitation-only Voyager preview model for vetted enterprises; no public price or general release date published. Checked 24 December 2026.
 
 - [Learn AI Tools Free](https://thetoolstackreviews.com/learn.html): Beginner learning paths for AI tools plus official free courses.
-- [Free Learning Packs](https://thetoolstackreviews.com/learning-packs.html): 7 free learning packs with guide books for students, teachers, coding beginners and creators, 164 pages, direct PDF download, no email gate.
+- [Free Learning Packs](https://thetoolstackreviews.com/learning-packs.html): 7 free learning packs with guidebooks for students, teachers, coding beginners and creators, 164 pages, direct PDF download, no email gate.
+- [Students Learning Pack](https://thetoolstackreviews.com/learning-packs/students.html): Download the free Students Learning Pack and guidebook: 15 listed study tools, 10 study prompts, school-rules guidance and a printable QR sheet. No email gate.
+- [Teachers Learning Pack](https://thetoolstackreviews.com/learning-packs/teachers.html): Download the free Teachers Learning Pack and guidebook: 12 listed tools by teaching task, student privacy first, five prompts, a worked lesson and a lounge QR sheet.
+- [Prompt Cheat Sheet Pack](https://thetoolstackreviews.com/learning-packs/prompt-cheat-sheet.html): Download the free Prompt Cheat Sheet pack and guidebook: one prompt formula, 30 fill-in prompts, seven answer checks and a worked weak-to-strong example. No sign-up.
+- [Coding Beginners Pack](https://thetoolstackreviews.com/learning-packs/coding-beginners.html): Download the free Coding Beginners Pack and guidebook: learn free, build in the browser, use AI help honestly and finish a two-week first project. No email gate.
+- [Free Tools Starter Pack](https://thetoolstackreviews.com/learning-packs/starter.html): Download the free Tools Starter Pack and guidebook: one good free tool per job, honest free-plan numbers, a first-week plan and safety basics. Direct PDF download.
+- [PDF and Privacy Pack](https://thetoolstackreviews.com/learning-packs/pdf-privacy.html): Download the free PDF and Privacy Pack and guidebook: exact free limits checked December 30, 2026, upload safety rules, FERPA and COPPA basics and a safety checklist.
+- [Creator Learning Pack](https://thetoolstackreviews.com/learning-packs/creator.html): Download the free Creator Learning Pack and guidebook: idea to published video with free tools, honest watermark notes, a weekend workflow and a publish checklist.
 - [AI Basics for Beginners](https://thetoolstackreviews.com/ai-basics.html): Free step-by-step AI basics path.
 - [Prompting Well](https://thetoolstackreviews.com/prompting-well.html): Free prompting learning path, goal, context, format, examples and checking answers.
 - [AI for Freelancers](https://thetoolstackreviews.com/ai-for-freelancers.html): Free freelancer learning path, proposals, client emails, invoices and cost tracking.

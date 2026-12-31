@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 301 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 323 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -173,3 +173,25 @@
 - [Speedtest by Ookla](https://thetoolstackreviews.com/tools/speedtest.html): Check download, upload, ping and jitter free in your browser or the apps. Ads support the free test, ad removal is $0.99 in app stores. Checked 30 December 2026.
 - [WeTransfer](https://thetoolstackreviews.com/tools/wetransfer.html): Send large files with a download link, no recipient sign up. Free is 10 transfers or 3 GB per 30 days, Starter from $10 a month. Checked 30 December 2026.
 - [VirusTotal](https://thetoolstackreviews.com/tools/virustotal.html): Check files, links and domains with 70+ antivirus scanners free. Warning: uploads are shared with the security community. Checked 30 December 2026.
+- [Brave](https://thetoolstackreviews.com/tools/brave.html): Free browser that blocks ads and trackers by default, with optional Rewards crypto. Checked 30 December 2026.
+- [uBlock Origin Lite](https://thetoolstackreviews.com/tools/ublock-origin-lite.html): Free Manifest V3 ad and tracker blocker for Chrome, by the uBlock Origin maker. Checked 30 December 2026.
+- [DuckDuckGo](https://thetoolstackreviews.com/tools/duckduckgo.html): Private search and browser with no stored search history and no account needed. Checked 30 December 2026.
+- [Have I Been Pwned](https://thetoolstackreviews.com/tools/have-i-been-pwned.html): Check if your email or password was in a data breach, free for individuals. Checked 30 December 2026.
+- [Audacity](https://thetoolstackreviews.com/tools/audacity.html): Free open source audio recorder and editor for Windows, Mac and Linux. Checked 30 December 2026.
+- [Internet Archive](https://thetoolstackreviews.com/tools/internet-archive.html): Free nonprofit library and Wayback Machine, with public domain downloads. Checked 30 December 2026.
+- [Proton VPN](https://thetoolstackreviews.com/tools/proton-vpn.html): Free VPN with no data limit, one device and random country servers. Checked 30 December 2026.
+- [Google Authenticator](https://thetoolstackreviews.com/tools/google-authenticator.html): Free offline two-factor codes on your phone, with optional account sync. Checked 30 December 2026.
+- [FreeConvert](https://thetoolstackreviews.com/tools/freeconvert.html): Convert documents, images, audio and video online, 20 free minutes a day and files up to 1 GB. Checked 30 December 2026.
+- [CloudConvert](https://thetoolstackreviews.com/tools/cloudconvert.html): Convert unusual file formats online with 10 free credits a day and 1 GB files. Checked 30 December 2026.
+- [Sejda](https://thetoolstackreviews.com/tools/sejda.html): Edit, merge and compress PDFs free, or pay only for a busy week. Checked 30 December 2026.
+- [iLoveIMG](https://thetoolstackreviews.com/tools/iloveimg.html): Compress, resize and convert up to 30 photos at once, free. Checked 30 December 2026.
+- [TinyPNG](https://thetoolstackreviews.com/tools/tinypng.html): Make images lighter before you publish, 20 free per session. Checked 30 December 2026.
+- [Squoosh](https://thetoolstackreviews.com/tools/squoosh.html): Shrink one photo privately in your browser, nothing uploaded. Checked 30 December 2026.
+- [Excalidraw](https://thetoolstackreviews.com/tools/excalidraw.html): Free hand-drawn style whiteboard for diagrams, with live collaboration. Checked 30 December 2026.
+- [W3Schools](https://thetoolstackreviews.com/tools/w3schools.html): Free web development tutorials and references, with optional paid Spaces and certificates. Checked 30 December 2026.
+- [MDN Web Docs](https://thetoolstackreviews.com/tools/mdn-web-docs.html): Free Mozilla documentation for HTML, CSS and JavaScript, no account needed. Checked 30 December 2026.
+- [freeCodeCamp](https://thetoolstackreviews.com/tools/freecodecamp.html): Completely free coding courses and verified certifications from a nonprofit. Checked 30 December 2026.
+- [Raindrop.io](https://thetoolstackreviews.com/tools/raindrop-io.html): Free bookmark manager with unlimited bookmarks, collections and devices. Checked 30 December 2026.
+- [Privacy Badger](https://thetoolstackreviews.com/tools/privacy-badger.html): Free EFF extension that learns to block invisible trackers as you browse. Checked 30 December 2026.
+- [Ente Auth](https://thetoolstackreviews.com/tools/ente-auth.html): Free open source two-factor app with encrypted backup and sync. Checked 30 December 2026.
+- [Cryptomator](https://thetoolstackreviews.com/tools/cryptomator.html): Free desktop encryption for files you store in the cloud, open source. Checked 30 December 2026.

@@ -12,7 +12,7 @@
 - [Deals](https://thetoolstackreviews.com/deals.html): Current software deals and discounts.
 - [Tool Finder](https://thetoolstackreviews.com/tool-finder.html): A short quiz that matches tools to your job, team size, and budget.
 - [Free prompt library](https://thetoolstackreviews.com/free-library.html): 566 copy-paste prompts in 24 categories, free for members.
-- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 323 reviewed tools have a free plan, with starting prices where shown.
+- [Free Plan Finder](https://thetoolstackreviews.com/free-plan-finder.html): Which of the 338 reviewed tools have a free plan, with starting prices where shown.
 - [Shop](https://thetoolstackreviews.com/shop.html): Practical ToolStack guides and starter stacks.
 
 ## Categories
@@ -30,6 +30,21 @@
 - [In-Depth Reviews & Comparisons](https://thetoolstackreviews.com/categories/reviews-comparisons.html)
 
 ## New tool reviews
+- [Poe](https://thetoolstackreviews.com/tools/poe.html): Many AI models in one account, daily free points, paid plans from $4.99 a month. Checked December 31, 2026.
+- [Qwen Chat](https://thetoolstackreviews.com/tools/qwen-chat.html): Chat, Deep Research, image and video tools, no published free cap or consumer price. Checked December 31, 2026.
+- [Dia](https://thetoolstackreviews.com/tools/dia.html): Free browser with no AI, paid AI from $10 a month for tab answers and a morning brief. Checked December 31, 2026.
+- [MagicSchool](https://thetoolstackreviews.com/tools/magicschool.html): 80 plus teacher tools, 20 free generations a week, Plus from $8.33 a month billed yearly. Checked December 31, 2026.
+- [Khan Academy](https://thetoolstackreviews.com/tools/khan-academy.html): Free courses for every grade, teacher tools free forever, Khanmigo learners $4 a month in the US. Checked December 31, 2026.
+- [Quizlet](https://thetoolstackreviews.com/tools/quizlet.html): Flashcards and study sets with per set free caps, Plus $35.99 a year billed yearly. Checked December 31, 2026.
+- [WolframAlpha](https://thetoolstackreviews.com/tools/wolframalpha.html): Computation answers free for personal use, step by step solutions on Pro. Checked December 31, 2026.
+- [Suno](https://thetoolstackreviews.com/tools/suno.html): Songs from a prompt, reported free daily credits, reported Pro from $10 a month. Checked December 31, 2026.
+- [Kapwing](https://thetoolstackreviews.com/tools/kapwing.html): Browser video editor, free watermarked exports to 4 minutes, Pro from $16 a member billed yearly. Checked December 31, 2026.
+- [DaVinci Resolve](https://thetoolstackreviews.com/tools/davinci-resolve.html): Free professional editor to Ultra HD, Studio listed at $295. Checked December 31, 2026.
+- [DeepL](https://thetoolstackreviews.com/tools/deepl.html): Natural translation, free account includes one document a month, paid prices vary by country. Checked December 31, 2026.
+- [QuillBot](https://thetoolstackreviews.com/tools/quillbot.html): Paraphrasing and grammar help, free 125 words, Premium $8.33 a month billed yearly. Checked December 31, 2026.
+- [beehiiv](https://thetoolstackreviews.com/tools/beehiiv.html): Newsletter platform free to 2,500 subscribers, Lite from $49 a month billed yearly. Checked December 31, 2026.
+- [Vidu](https://thetoolstackreviews.com/tools/vidu.html): Photo to video generation, free 540p, Standard from $8.25 a month billed yearly. Checked December 31, 2026.
+- [Typeform](https://thetoolstackreviews.com/tools/typeform.html): Forms people finish, free 10 responses a month, Basic from $28 a month billed yearly. Checked December 31, 2026.
 - [Grok](https://thetoolstackreviews.com/tools/grok.html): AI chatbot for live-topic answers, free limited plan and X Subscription prices checked 30 December 2026.
 - [DeepSeek](https://thetoolstackreviews.com/tools/deepseek.html): Free AI chatbot, paid use only through the developer API, checked 30 December 2026.
 - [Microsoft Copilot](https://thetoolstackreviews.com/tools/microsoft-copilot.html): Microsoft AI assistant, free chat and Microsoft 365 bundle prices checked 30 December 2026.

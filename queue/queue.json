@@ -1038,12 +1038,13 @@
     "article_file": "calendly-pricing.html",
     "hub": "best-tools.html",
     "image": "calendly-pricing-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "category_hub": "categories/productivity-workspace.html",
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 1 articles, 2026-12-29 16:10 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 1 articles, 2026-12-29 16:10 Asia/Colombo.",
+    "published_on": "2027-01-01"
   },
   {
     "date": "2027-01-01",
@@ -1052,12 +1053,13 @@
     "article_file": "heygen-vs-synthesia.html",
     "hub": "best-tools.html",
     "image": "heygen-vs-synthesia-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "category_hub": "categories/ai-video-audio-content.html",
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 1 articles, 2026-12-29 16:10 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 1 articles, 2026-12-29 16:10 Asia/Colombo.",
+    "published_on": "2027-01-01"
   },
   {
     "date": "2027-01-02",

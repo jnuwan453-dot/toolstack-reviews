@@ -161,6 +161,7 @@
 - [GPT-Ada Voyager](https://thetoolstackreviews.com/tools/gpt-ada-voyager.html): OpenAI's invitation-only Voyager preview model for vetted enterprises; no public price or general release date published. Checked 24 December 2026.
 
 - [Learn AI Tools Free](https://thetoolstackreviews.com/learn.html): Beginner learning paths for AI tools plus official free courses.
+- [Free Learning Packs](https://thetoolstackreviews.com/learning-packs.html): 7 free learning packs with guide books for students, teachers, coding beginners and creators, 162 pages, direct PDF download, no email gate.
 - [AI Basics for Beginners](https://thetoolstackreviews.com/ai-basics.html): Free step-by-step AI basics path.
 - [Prompting Well](https://thetoolstackreviews.com/prompting-well.html): Free prompting learning path, goal, context, format, examples and checking answers.
 - [AI for Freelancers](https://thetoolstackreviews.com/ai-for-freelancers.html): Free freelancer learning path, proposals, client emails, invoices and cost tracking.

@@ -1068,12 +1068,13 @@
     "article_file": "claude-pricing.html",
     "hub": "best-tools.html",
     "image": "claude-pricing-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "category_hub": "categories/reviews-comparisons.html",
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 2 articles, 2026-12-29 16:14 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 2 articles, 2026-12-29 16:14 Asia/Colombo.",
+    "published_on": "2027-01-02"
   },
   {
     "date": "2027-01-02",
@@ -1082,12 +1083,13 @@
     "article_file": "what-is-airtable.html",
     "hub": "best-tools.html",
     "image": "what-is-airtable-hook.webp",
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "category_hub": "categories/productivity-workspace.html",
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 2 articles, 2026-12-29 16:14 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero images + 390px phone screenshots in chat and approved both Jan 2 articles, 2026-12-29 16:14 Asia/Colombo.",
+    "published_on": "2027-01-02"
   },
   {
     "date": "2027-01-03",

@@ -6,16 +6,36 @@
     <description>Honest AI tool reviews, comparisons and practical guides, real pricing, no hype.</description>
     <language>en-us</language>
     <atom:link href="https://thetoolstackreviews.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 02 Jan 2027 01:40:10 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:30:29 +0530</lastBuildDate>
     <item>
       <title>Blood Programming Language Tutorial for Beginners | ToolStack</title>
       <link>https://thetoolstackreviews.com/guides/blood-programming-language.html</link>
       <guid isPermaLink="true">https://thetoolstackreviews.com/guides/blood-programming-language.html</guid>
-      <pubDate>Sat, 02 Jan 2027 01:40:10 +0530</pubDate>
+      <pubDate>Sat, 02 Jan 2027 04:30:29 +0530</pubDate>
       <dc:creator>Nuwan Janaka</dc:creator>
       <description>Learn the Blood programming language step by step: what Blood is, Blood vs Rust, how to install it safely, a worked example, exercises with answers, and honest pre-alpha warnings. Free and MIT licensed, checked 1 January 2027. What is the Blood programming language, how is it different from Rust, Go, and Python, and how do you try it without putting real work at risk? This guide walks you through your first project, one worked example, and five</description>
       <media:content url="https://thetoolstackreviews.com/images/blood-hero-og-1200x630.webp" medium="image"/>
       <enclosure url="https://thetoolstackreviews.com/images/blood-hero-og-1200x630.webp" length="63816" type="image/webp"/>
+    </item>
+    <item>
+      <title>Claude Pricing: Is Claude Free, and Is Claude Pro Worth It After Sonnet 5.6?</title>
+      <link>https://thetoolstackreviews.com/guides/claude-pricing.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/guides/claude-pricing.html</guid>
+      <pubDate>Sat, 02 Jan 2027 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>Claude pricing explained after Sonnet 5.6 became the free default: Free $0, Pro $20 or $17 billed yearly, Max $100, Ultra $200, Team and Enterprise. Checked Dec 29, 2026. Yes, Claude is free, and free accounts now answer with Sonnet 5.6. Pro costs $20 a month, or $17 billed yearly. About this guide: Every price and limit below comes from Anthropic's own pricing page, launch announcement, and help pages, Checked Dec 29, 2026. We have not run our</description>
+      <media:content url="https://thetoolstackreviews.com/images/claude-pricing-hook-og-1200x630.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/claude-pricing-hook-og-1200x630.webp" length="64254" type="image/webp"/>
+    </item>
+    <item>
+      <title>What Is Airtable? Airtable Pricing and Free Plan Limits Explained</title>
+      <link>https://thetoolstackreviews.com/guides/what-is-airtable.html</link>
+      <guid isPermaLink="true">https://thetoolstackreviews.com/guides/what-is-airtable.html</guid>
+      <pubDate>Sat, 02 Jan 2027 04:30:00 +0530</pubDate>
+      <dc:creator>Nuwan Janaka</dc:creator>
+      <description>What Airtable is, how bases, tables, records and views work, and what it costs: Free limits, Team $20 and Business $45 per seat billed yearly. Checked Dec 29, 2026. Airtable is a database you can use like a spreadsheet. It is free to start, Team is $20 per seat, and Business is $45, billed yearly. About this guide: Prices and limits here come from Airtable's own pricing page and help center, Checked Dec 29, 2026. This is research from published</description>
+      <media:content url="https://thetoolstackreviews.com/images/what-is-airtable-hook-og-1200x630.webp" medium="image"/>
+      <enclosure url="https://thetoolstackreviews.com/images/what-is-airtable-hook-og-1200x630.webp" length="78572" type="image/webp"/>
     </item>
     <item>
       <title>Calendly Pricing: Is Calendly Free, and What Do Standard and Teams Cost per User?</title>

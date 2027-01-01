@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<title>Blood Programming Language Tutorial for Beginners | ToolStack</title>
+<meta name="description" content="Learn the Blood programming language step by step: what Blood is, Blood vs Rust, how to install it safely, a worked example, exercises with answers, and honest pre-alpha warnings. Free and MIT licensed, checked 1 January 2027.">
+<link rel="canonical" href="https://thetoolstackreviews.com/guides/blood-programming-language.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ToolStack Reviews">
+<meta property="og:title" content="Blood Programming Language Tutorial for Beginners | ToolStack">
+<meta property="og:description" content="Learn the Blood programming language step by step: what Blood is, Blood vs Rust, how to install it safely, a worked example, exercises with answers, and honest pre-alpha warnings. Free and MIT licensed, checked 1 January 2027.">
+<meta property="og:url" content="https://thetoolstackreviews.com/guides/blood-programming-language.html">
+<meta property="og:image" content="https://thetoolstackreviews.com/images/blood-hero-og-1200x630.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blood Programming Language Tutorial for Beginners | ToolStack">
+<meta name="twitter:description" content="Learn the Blood programming language step by step: what Blood is, Blood vs Rust, how to install it safely, a worked example, exercises with answers, and honest pre-alpha warnings. Free and MIT licensed, checked 1 January 2027.">
+<meta name="twitter:image" content="https://thetoolstackreviews.com/images/blood-hero-og-1200x630.webp">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"><link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GM4CMYG7D"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4GM4CMYG7D');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Blood programming language tutorial for beginners", "image": "https://thetoolstackreviews.com/images/blood-hero-og-1200x630.webp", "description": "Learn the Blood programming language step by step: what Blood is, Blood vs Rust, how to install it safely, a worked example, exercises with answers, and honest pre-alpha warnings. Free and MIT licensed, checked 1 January 2027.", "url": "https://thetoolstackreviews.com/guides/blood-programming-language.html", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "inLanguage": "en-US", "author": {"@type": "Person", "name": "Nuwan Janaka", "url": "https://thetoolstackreviews.com/author.html", "jobTitle": "Founder & Editor"}, "publisher": {"@type": "Organization", "name": "ToolStack Reviews", "url": "https://thetoolstackreviews.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetoolstackreviews.com/"}, {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://thetoolstackreviews.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Blood programming language tutorial", "item": "https://thetoolstackreviews.com/guides/blood-programming-language.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Blood free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Blood is open source under the MIT license, with no paid plan and no account needed."}}, {"@type": "Question", "name": "Is Blood ready for production apps?", "acceptedAnswer": {"@type": "Answer", "text": "No. The makers call it early pre-alpha, with no backward compatibility before 1.0, known gaps in the ownership checker, and unaudited native crypto and TLS. Use it for learning and experiments with test data."}}, {"@type": "Question", "name": "Do I need to know Rust before learning Blood?", "acceptedAnswer": {"@type": "Answer", "text": "No. Rust experience helps you recognize ownership ideas, and Blood removes the lifetime marks Rust asks for. A little code in any language is enough to start."}}, {"@type": "Question", "name": "Can Blood build web apps?", "acceptedAnswer": {"@type": "Answer", "text": "It can generate an HTTP router and client from one definition, compile to WebAssembly for the browser, and an experimental framework builds pages without JavaScript. Keep all of it at prototype level while the language is pre-alpha."}}, {"@type": "Question", "name": "Where do I check facts about Blood?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the official repository and its guide, then compare with independent write-ups. Sources used for this page are listed below, checked 1 January 2027."}}]}]}</script>
+
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#172b3a;background:#f6f9fb;line-height:1.65}
+header{background:#0f2a43;color:#fff;padding:18px 0}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none}nav a{color:#cfe0ea;margin-left:18px;text-decoration:none;display:inline-block;padding:10px 4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#0f2a43,#0b3b4f);color:#fff;padding:48px 0 56px}
+.hero h1{font-size:2.75rem;line-height:1.08;margin:14px 0;max-width:900px}.hero p{font-size:1.13rem;color:#d7e6ef;max-width:800px}
+.pill{display:inline-block;background:#0a5f5e;color:#fff;border-radius:999px;padding:7px 16px;font-weight:700;font-size:.85rem}
+.pill.red{background:#991b1b}
+figure{margin:28px 0 0}figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block}
+figcaption{color:#5b6b7f;font-size:.92rem;margin-top:10px}.hero figcaption{color:#cfe0ea}
+section{padding:52px 0}h2{font-size:2rem;line-height:1.2;margin:0 0 12px}h3{margin:0 0 8px;font-size:1.3rem}
+.lead{max-width:860px;color:#334e63;font-size:1.06rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;margin-top:28px}
+.card{background:#fff;border:1px solid #dce6ee;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(15,42,67,.07);display:flex;flex-direction:column}
+.card img{width:100%;height:200px;object-fit:cover;object-position:center;display:block}.card .pad{padding:22px;display:flex;flex-direction:column;flex:1}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tag{background:#e6f4f4;color:#0b5f5e;border-radius:999px;padding:4px 11px;font-size:.82rem;font-weight:700}
+.tag.red{background:#fee2e2;color:#991b1b}
+.btns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:14px}
+.btn{display:inline-block;background:#0a5f5e;color:#fff!important;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn.ghost{background:#fff;color:#0b5f5e!important;border:2px solid #0e7c7b}
+.small{color:#3d5568;font-size:.95rem}a{color:#0b6b6a}.alt{background:#eaf2f7}
+.note{background:#fff7e6;border:1px solid #f0d9a8;border-radius:14px;padding:20px 24px}
+.danger{background:#fef2f2;border:1px solid #fecaca;border-radius:14px;padding:20px 24px}
+.steps{counter-reset:step;list-style:none;padding:0;margin:24px 0}
+.steps li{background:#fff;border:1px solid #dce6ee;border-radius:14px;padding:18px 22px 18px 74px;margin:12px 0;position:relative}
+.steps li:before{counter-increment:step;content:counter(step);position:absolute;left:20px;top:18px;width:36px;height:36px;border-radius:50%;background:#991b1b;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+pre{background:#0f2a43;color:#e6f4f4;border-radius:14px;padding:20px 22px;overflow-x:auto;font-size:.95rem;line-height:1.55}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+p code,li code{background:#e6f4f4;border-radius:6px;padding:1px 6px}
+pre code{background:transparent;color:inherit;padding:0;border-radius:0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(15,42,67,.07)}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid #dce6ee;vertical-align:top}th{background:#0f2a43;color:#fff}
+.faq details,.ex details{background:#fff;border:1px solid #dce6ee;border-radius:14px;padding:18px 22px;margin:12px 0}
+.faq summary,.ex summary{font-weight:800;cursor:pointer}
+.check{list-style:none;padding:0}.check li{background:#fff;border:1px solid #dce6ee;border-radius:12px;padding:13px 18px;margin:9px 0}
+.check li:before{content:"✓ ";color:#0a5f5e;font-weight:800}
+footer{background:#0f2a43;color:#cfe0ea;padding:36px 0}footer a{color:#fff;margin-right:16px;display:inline-block;padding:8px 2px}
+@media(max-width:820px){.hero h1{font-size:2.05rem}nav a{margin:0 12px 0 0}table{font-size:.92rem}}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="https://thetoolstackreviews.com/">ToolStack Reviews</a>
+<nav><a href="https://thetoolstackreviews.com/">Home</a><a href="https://thetoolstackreviews.com/tools.html">Tools</a><a href="https://thetoolstackreviews.com/categories.html">Categories</a><a href="https://thetoolstackreviews.com/learn.html">Learn</a><a href="https://thetoolstackreviews.com/learning-packs.html">Learning Packs</a><a href="https://thetoolstackreviews.com/free-library.html">Free Library</a><a href="https://thetoolstackreviews.com/about.html">About</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="small" style="color:#cfe0ea;margin:0 0 14px"><a href="../index.html" style="color:#fff">Home</a> / <a href="../learn.html" style="color:#fff">Learning</a> / Blood programming language tutorial</p>
+<span class="pill">Learning</span> <span class="pill red">Early pre-alpha, learn with test data only</span>
+<h1>Blood programming language tutorial for beginners</h1>
+<p>What is the Blood programming language, how is it different from Rust, Go, and Python, and how do you try it without putting real work at risk? This guide walks you through your first project, one worked example, and five short exercises with answers.</p>
+<p>By Nuwan Janaka, Founder and Editor, ToolStack Reviews. Facts checked against the official Blood repository and two independent write-ups on 1 January 2027. Blood is free and MIT licensed. It is also early pre-alpha software, so read the warning box before you install anything.</p>
+<figure><img src="../images/blood-hero-800w.webp" srcset="../images/blood-hero-480w.webp 480w, ../images/blood-hero-800w.webp 800w, ../images/blood-hero.webp 1600w" sizes="(max-width:820px) 92vw, 1080px" alt="A glowing red droplet above a compiler chip, with the words New language? Learn it safely" width="1600" height="900">
+<figcaption>Illustrative image made for this guide. It is not the Blood logo and not a screenshot of Blood.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+<h2>What is the Blood programming language, in one minute?</h2>
+<p class="lead">Blood is a new programming language from Anomaly, the team behind the OpenCode coding agent. The repository was created on 12 December 2026 and the first public release, v0.0.19, came out on 22 December 2026. The compiler is written in Blood itself, and the project says its own codebase runs to about 3.6 million lines.</p>
+<div class="grid">
+<article class="card"><div class="pad"><h3>Free to use</h3><p>Blood is MIT licensed. There is no paid plan to check and no account to open. The code, the compiler, and the libraries are public in one repository.</p></div></article>
+<article class="card"><div class="pad"><h3>Fast native programs</h3><p>Blood compiles to native code and to WebAssembly, with no garbage collector. That puts it in the same family as Rust and C++, not Python or JavaScript.</p></div></article>
+<article class="card"><div class="pad"><h3>Not ready for real work</h3><p>The makers call it early pre-alpha. Code can break between versions, the memory checker still has known gaps, and its own crypto and TLS are unaudited. Learn with it, do not ship payments or customer data on it.</p></div></article>
+</div>
+<div class="danger" style="margin-top:26px"><h3>Read this before you install</h3>
+<p>There is no promise that code written today will still compile in the next release before version 1.0. Keep every Blood experiment in its own folder, use test data only, and pin the compiler version your project uses. If a tutorial example fails, check your Blood version first. The language is changing fast, and version mismatch is the most common reason examples break.</p></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Start here: your first week with Blood</h2>
+<p class="lead">You do not need Rust, Go, or C first. A little code in any language helps, because words like function, variable, and test will already mean something to you. Follow the path in order and finish each step before moving on.</p>
+<figure><img loading="lazy" src="../images/blood-start-here-800w.webp" srcset="../images/blood-start-here-480w.webp 480w, ../images/blood-start-here-800w.webp 800w, ../images/blood-start-here.webp 1600w" sizes="(max-width:820px) 92vw, 1080px" alt="A learner desk at dusk with a laptop, notebook, and a cup of tea" width="1600" height="900">
+<figcaption>Illustrative image. Start small, in one folder, with test data only.</figcaption></figure>
+<ol class="steps">
+<li><h3>Check your computer first</h3><p>Prebuilt Blood toolchains cover macOS 15 or newer on Apple Silicon, Linux x86-64 and arm64 with Clang 16 or newer, and Windows 10 or 11 as an experimental target. If you are on Windows, expect rough edges, or use the Linux steps inside WSL.</p></li>
+<li><h3>Install from the official source only</h3><p>Use the installer linked from the official repository, not a copy on a random site. On macOS and Linux the official README gives this command. Read the official page first so you know what the script does before you run it.</p>
+<pre><code>curl -fsSL https://blood-lang.org/install.sh | sh
+export PATH="$HOME/.blood/bin:$PATH"
+blood --version</code></pre>
+<p>The last command should print a version number. Write that number down. Every example you try should be checked against it.</p></li>
+<li><h3>Create and run your first project</h3>
+<pre><code>blood new hello
+cd hello
+blood test
+blood run</code></pre>
+<p><code>blood new</code> makes the project, <code>blood test</code> runs its tests, and <code>blood run</code> builds and starts the program. One more command matters every day: <code>blood check</code> looks for type and ownership mistakes without running anything.</p></li>
+<li><h3>Read the built-in guide</h3><p>Run <code>blood guide</code> for the language rules on your own machine, offline. The repository also ships a skill file written for coding agents, which is a sign of who this language was designed for: people and AI agents writing code together, with the compiler checking the result fast.</p></li>
+<li><h3>Change one small thing, then test again</h3><p>Edit one line, run <code>blood check</code>, then <code>blood test</code>. The project says checking a one-line change in its own 3.6 million lines took about 0.2 seconds. That is the makers' own measurement, not an independent benchmark, but the habit is the point: small change, fast check, every time.</p></li>
+</ol>
+</div></section>
+
+<section><div class="wrap">
+<h2>A worked example: a function that says what it touches</h2>
+<p class="lead">This example comes from the official Blood README. It is the clearest way to see the idea that makes Blood different.</p>
+<pre><code>fn page_size() -&gt; u64 needs { std.sys.Fs } {
+    let text = std.sys.Fs.read_text("page_size.txt") ?? ""
+    std.num.parse_u64(text.trim()) ?? 25
+}
+
+test "read the page size from a file" {
+    provide { std.sys.MemFs } {
+        std.sys.write_text("page_size.txt", "50\n")?
+        assert page_size() == 50
+    }
+}</code></pre>
+<p>Read it line by line. The function <code>page_size</code> returns a whole number. The words <code>needs { std.sys.Fs }</code> declare that it uses the file system. That declaration is not a comment. Leave it out and the compiler refuses the code. Inside, the function reads a text file, and the <code>??</code> parts supply a safe fallback when the file is missing or the number does not parse.</p>
+<p>The test is the interesting part. <code>provide { std.sys.MemFs }</code> hands the function a file system that lives only in memory. The test writes a file, checks the answer is 50, and your real disk is never touched. In most languages you would need a mocking library or a temporary folder to test the same thing. In Blood, swapping the service is built into the language, because the function had to declare the service in the first place.</p>
+<p>Errors work the same way. A function lists the errors it can return with a <code>fails</code> clause, so callers know what they may have to handle before the program runs.</p>
+<h3>One more idea: tests that hunt for bugs</h3>
+<p>Blood tests can also run with generated inputs. The official README shows a pagination helper, <code>rows / 25</code>, that rounds down when the last page is partly full. A property test tries many row counts, finds a failure, and shrinks it to the smallest failing case, one row, with a replay command so you can run that exact failure again. Regular tests only check the examples you remembered to write. This kind of test goes looking for the ones you forgot.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Blood vs Rust, Go, and Python: what is actually different?</h2>
+<p class="lead">Short version: Blood tries to keep Rust-level speed and memory checking, remove the parts beginners find hardest, and make a function's side effects visible before you run it.</p>
+<table>
+<tr><th>Question</th><th>Blood</th><th>Rust</th><th>Go</th><th>Python and JavaScript</th></tr>
+<tr><td>How does memory get freed?</td><td>Ownership checked at compile time, no garbage collector</td><td>Ownership checked at compile time, no garbage collector</td><td>Garbage collector</td><td>Garbage collector</td></tr>
+<tr><td>Do you write lifetime marks?</td><td>No. The compiler works out where a borrowed view came from</td><td>Yes, in cases like returning the longer of two strings</td><td>No lifetimes</td><td>No lifetimes</td></tr>
+<tr><td>Can a function hide file or network use?</td><td>No. Services are declared with needs, errors with fails</td><td>Yes, unless your own design prevents it</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>How mature is it?</td><td>Early pre-alpha, breaking changes expected before 1.0</td><td>Stable and used in production for years</td><td>Stable and used in production for years</td><td>Stable, huge libraries and job market</td></tr>
+<tr><td>Best use today</td><td>Learning, experiments, small tools with test data</td><td>Production systems work</td><td>Production servers and tools</td><td>Websites, automation, data, AI work</td></tr>
+</table>
+<p class="small" style="margin-top:14px">Two more Blood ideas are worth knowing by name. Refinement types let a value carry its own rule, for example a month that can only be 1 to 12, so an invalid month cannot exist inside your logic. Linear types mean a file handle or a task must be used exactly once, so forgetting to close it becomes a compile error instead of a quiet bug.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>What can you build with Blood?</h2>
+<p class="lead">The repository ships libraries for native GPU user interfaces, SQL databases including a SQLite written in Blood, a PostgreSQL client, Redis, HTTP and gRPC, JSON and other data formats, compression, images, and audio. One definition can generate both an HTTP router and a typed client with the derive system.</p>
+<p>People have already built a browser engine without Chromium, a tool that turns web pages into Markdown, an HTTP server that serves React pages, an experimental web framework that needs no JavaScript, and a programmatic video renderer. Treat all of these as young experiments, the same age as the language itself. They show what is possible, not what is proven.</p>
+<p>For a learner, the honest first projects are smaller: a command line tool that reads a text file and totals numbers by group, a word counter, or a tiny HTTP API you test without opening a socket. Finish one small tool before you look at the big libraries.</p>
+</div></section>
+
+<section class="alt ex"><div class="wrap">
+<h2>Exercises: try these, then check the answers</h2>
+<figure><img loading="lazy" src="../images/blood-exercises-800w.webp" srcset="../images/blood-exercises-480w.webp 480w, ../images/blood-exercises-800w.webp 800w, ../images/blood-exercises.webp 1600w" sizes="(max-width:820px) 92vw, 1080px" alt="Three checklist cards with a red pencil and a magnifying glass" width="1600" height="900">
+<figcaption>Illustrative image. Do each exercise before you open its answer.</figcaption></figure>
+<details><summary>Exercise 1. Your first project runs. Which three commands did you use, and what does each one do?</summary>
+<p><strong>Answer.</strong> <code>blood new hello</code> creates the project folder. <code>blood test</code> runs the tests. <code>blood run</code> builds and starts the program. A fourth command, <code>blood check</code>, looks for mistakes without running anything.</p></details>
+<details><summary>Exercise 2. In the worked example, what happens if you delete the needs clause?</summary>
+<p><strong>Answer.</strong> The code no longer compiles. The function uses the file system, so it must declare that service. That refusal is the feature: hidden side effects are not allowed.</p></details>
+<details><summary>Exercise 3. Why does the test use MemFs instead of your real disk?</summary>
+<p><strong>Answer.</strong> MemFs is an in-memory file system supplied by the provide block. The test can write and read files, and even simulate failures, without touching real files. The function itself does not change between the test and the real program.</p></details>
+<details><summary>Exercise 4. A friend wants to build a payment page in Blood this month. What do you tell them?</summary>
+<p><strong>Answer.</strong> Do not. Blood is early pre-alpha, code can break between versions, the ownership checker has known gaps, and its own crypto and TLS are unaudited. Use a stable language for payments, and keep Blood for learning with test data.</p></details>
+<details><summary>Exercise 5. Your copied example fails to compile. What do you check first?</summary>
+<p><strong>Answer.</strong> Your Blood version, with <code>blood --version</code>, against the version the example was written for. The language changes quickly before 1.0, so version mismatch is the first suspect, ahead of your own code.</p></details>
+</div></section>
+
+<section><div class="wrap">
+<h2>Checklist before you call a Blood experiment done</h2>
+<ul class="check">
+<li>The experiment lives in its own folder and uses test data only.</li>
+<li>You wrote down the Blood version you used, and the project pins it.</li>
+<li><code>blood check</code> passes with no errors.</li>
+<li><code>blood test</code> passes, including one test that swaps a real service for a test one.</li>
+<li>Every function that touches files, the clock, or the network declares it with needs.</li>
+<li>No real passwords, customer data, or payment details anywhere in the project.</li>
+<li>You can explain, in your own words, one thing Blood does that your usual language does not.</li>
+</ul>
+<h2 style="margin-top:40px">Common mistakes new Blood learners make</h2>
+<p><strong>Treating stars as proof.</strong> Blood passed 33,000 GitHub stars within days of launch, checked 1 January 2027. That shows interest, not production readiness. The makers say the same thing in their own README.</p>
+<p><strong>Copying examples without checking the version.</strong> Tutorials written against one 0.0.x release can fail on the next. Pin your version and read the release notes before you upgrade.</p>
+<p><strong>Starting with the big libraries.</strong> The GPU interface and database packages are tempting. Finish a small command line tool first, so ownership and effects make sense before the surface area grows.</p>
+<p><strong>Reaching for the built-in crypto.</strong> The native Blood crypto and TLS packages are unaudited and marked for tests and experiments. For a real app that needs TLS today, the project points to an audited library option and still warns that its own wrapper is new. The safe learner answer is simpler: no real secrets in Blood experiments at all.</p>
+<p><strong>Expecting imports.</strong> There are no import statements yet. Code uses full paths such as <code>std.sys.Fs</code>. If an example looks verbose, that is why.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Free guidebook: learn Blood step by step</h2>
+<p class="lead">The full guidebook goes deeper than this page: a five-step first-week path, safe install steps, the worked example explained line by line, a Blood vs Rust comparison, a small first project plan, six exercises with answer keys, a checklist, common mistakes, and sources checked 1 January 2027.</p>
+<div class="grid">
+<article class="card"><img loading="lazy" src="../images/blood-hero-800w.webp" srcset="../images/blood-hero-480w.webp 480w, ../images/blood-hero-800w.webp 800w" sizes="(max-width:820px) 92vw, 540px" alt="A glowing red droplet above a compiler chip, with the words New language? Learn it safely" width="800" height="450"><div class="pad">
+<h3>Blood Programming Language Guidebook for Beginners</h3><div class="meta"><span class="tag">PDF guidebook</span><span class="tag">22 pages</span><span class="tag">0.9 MB</span><span class="tag red">Pre-alpha warning inside</span></div>
+<p>Direct download, no email gate. US Letter, printable, with contents page numbers, exercises, and answer keys. Facts checked 1 January 2027.</p>
+<div class="btns"><a class="btn" href="../downloads/learning-packs/blood-programming-language-guidebook.pdf" download>Download the free guidebook (PDF, 0.9 MB)</a></div>
+</div></article>
+</div>
+</div></section>
+
+<section><div class="wrap"><h2>Keep learning on ToolStack Reviews</h2>
+<p class="lead">New to coding itself? Start with the <a href="../learning-packs/coding-beginners.html">Coding Beginners Learning Pack</a>, then come back here. Browse the <a href="../learn.html">Learn hub</a> for beginner paths, the <a href="../learning-packs.html">free learning packs</a> for printable guides, and <a href="../categories/developer-tools.html">Developer Tools</a> for checked developer tool pages.</p>
+</div></section>
+<section class="alt faq"><div class="wrap">
+<h2>Questions people ask about learning Blood</h2>
+<details><summary>Is Blood free?</summary><p>Yes. Blood is open source under the MIT license, with no paid plan and no account needed.</p></details>
+<details><summary>Is Blood ready for production apps?</summary><p>No. The makers call it early pre-alpha, with no backward compatibility before 1.0, known gaps in the ownership checker, and unaudited native crypto and TLS. Use it for learning and experiments with test data.</p></details>
+<details><summary>Do I need to know Rust before learning Blood?</summary><p>No. Rust experience helps you recognize ownership ideas, and Blood removes the lifetime marks Rust asks for. A little code in any language is enough to start.</p></details>
+<details><summary>Can Blood build web apps?</summary><p>It can generate an HTTP router and client from one definition, compile to WebAssembly for the browser, and an experimental framework builds pages without JavaScript. Keep all of it at prototype level while the language is pre-alpha.</p></details>
+<details><summary>Where do I check facts about Blood?</summary><p>Start with the official repository and its guide, then compare with independent write-ups. Sources used for this page are listed below, checked 1 January 2027.</p></details>
+<div class="note" style="margin-top:26px"><h3>Sources, checked 1 January 2027</h3>
+<p>Official Blood repository and README: <a href="https://github.com/anomalyco/blood">github.com/anomalyco/blood</a><br>
+Independent deep dive, Flavio Copes: <a href="https://flaviocopes.com/blood/">flaviocopes.com/blood</a><br>
+Independent explainer, Vercel: <a href="https://vercel.com/i/what-is-blood-programming-language">vercel.com/i/what-is-blood-programming-language</a></p>
+<p class="small">The worked example and the pagination test idea are from the official README, credited here. Speed and WebAssembly size figures are the project's own measurements, labeled as such in the text.</p></div>
+</div></section>
+
+</main>
+<footer><div class="wrap"><p><strong>ToolStack Reviews</strong> · Independent reviews and guides for AI and everyday tools.</p>
+<p><a href="https://thetoolstackreviews.com/">Home</a><a href="https://thetoolstackreviews.com/tools.html">Tools Directory</a><a href="https://thetoolstackreviews.com/learn.html">Learn</a><a href="https://thetoolstackreviews.com/learning-packs.html">Learning Packs</a><a href="https://thetoolstackreviews.com/free-library.html">Free Library</a><a href="https://thetoolstackreviews.com/about.html">About</a><a href="https://thetoolstackreviews.com/privacy.html">Privacy Policy</a></p>
+<p>By Nuwan Janaka, Founder and Editor, ToolStack Reviews. Facts checked 1 January 2027 against the sources listed above.</p>
+<p>&copy; 2027 ToolStack Reviews. All rights reserved.</p></div></footer>
+</body></html>
